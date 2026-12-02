@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T10:29:01+00:00",
-  "fetched_this_run": 1668,
-  "records_total": 18289,
-  "graph_nodes": 1070,
-  "graph_links": 3937,
+  "generated_at": "2026-12-02T17:18:31+00:00",
+  "fetched_this_run": 2959,
+  "records_total": 18500,
+  "graph_nodes": 1032,
+  "graph_links": 3807,
   "graph_papers": 180,
   "sources": [
     "arxiv",
