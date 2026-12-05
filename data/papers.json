@@ -26,6 +26,28 @@
     "query": "\"earth observation\" pretraining"
   },
   {
+    "id": "10.1007/978-3-032-45494-2_18",
+    "source": "Crossref",
+    "title": "Enhancing Brain Tumor Classification: A Comprehensive Study of Transfer Learning Techniques and Model Efficiency Using Hyperspectral Imaging Dataset",
+    "authors": [
+      "Raj Bahadur Singh",
+      "Aloke Datta"
+    ],
+    "published": "2027-01-01",
+    "updated": "2026-12-04",
+    "venue": "Lecture Notes in Networks and Systems Proceedings of the 12th International Conference on Mathematics and Computing",
+    "url": "https://doi.org/10.1007/978-3-032-45494-2_18",
+    "pdf_url": "",
+    "doi": "10.1007/978-3-032-45494-2_18",
+    "abstract": "",
+    "topics": [
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
     "id": "10.1007/s10457-026-01766-3",
     "source": "Crossref",
     "title": "Classification of agroforestry systems by photo-interpretation of satellite imagery",
@@ -3728,6 +3750,760 @@
     "query": "\"remote sensing\" \"masked autoencoder\""
   },
   {
+    "id": "10.1002/9781394202850.ch19",
+    "source": "Crossref",
+    "title": "Mixed Pixel Hyperspectral Image Classification",
+    "authors": [],
+    "published": "2026-12-09",
+    "updated": "2026-12-04",
+    "venue": "Statistical Hyperspectral Target and Anomaly Detection",
+    "url": "https://doi.org/10.1002/9781394202850.ch19",
+    "pdf_url": "",
+    "doi": "10.1002/9781394202850.ch19",
+    "abstract": "",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.1117/12.3121746",
+    "source": "Crossref",
+    "title": "WALC-IRSR: efficient window attention meets large-kernel convolution for infrared image super-resolution",
+    "authors": [
+      "Chen Wang",
+      "Xindan Zhang",
+      "Lei Deng"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3121746",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121746",
+    "abstract": "Image super-resolution (SR) reconstructs high-resolution images from low-resolution observations. Infrared imaging is widely used under low-light and adverse conditions, but detector and optical constraints often yield low-resolution images with weak contrast and sparse textures. These characteristics provide few cues for recovering fine structures and make it difficult to balance long-range context, local detail, and efficiency. To address this problem, we propose WALC-IRSR, a Window Attention and Large-Kernel Convolution network that first aggregates broad context and then performs local refinement. Within its attention–convolution fusion units, spatial-structure modeling and content-adaptive detail refinement are functionally decoupled into a block-shared large-kernel convolution branch and a local window-attention branch, respectively. Experiments show that WALC-IRSR ranks first in PSNR and SSIM across all six settings on three IR700 test splits at ×2 and ×4, improving PSNR by up to 0.43 dB over the runner-up. It also achieves competitive results on IR100, FLIR, and Results-C under the same bicubic degradation protocol. In a unified IR70005 ×2 benchmark, WALC-IRSR attains 46.52 dB with the lowest peak GPU memory (654.97 MB) among all compared methods.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.1117/12.3120710",
+    "source": "Crossref",
+    "title": "UAV visual monitoring: real-time small-object detection in aerial images based on RT-DETR",
+    "authors": [
+      "Yabo He",
+      "Qingshan Chen",
+      "Xueqiong Bai",
+      "Junjie Cao"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3120710",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120710",
+    "abstract": "Small objects in UAV aerial images are prone to losing local structure during downsampling, whereas shallow high-resolution features and dense self-attention increase computational cost. Using RT-DETR-R18 as the baseline, we develop the lightweight detector SLF-RTDETR. C2f-LFEM strengthens weak textures, BSOEP injects P2 details into P3, and LRSA-AIFI compresses high-level interactions. On the VisDrone validation set, the model obtains mAP50 and mAP50-95 values of 0.3916 and 0.2291, respectively, improving over the baseline by 3.06 and 2.08 percentage points while reducing the parameter count by 20.14%.",
+    "topics": [
+      "Segmentation",
+      "Detection",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"visual geo-localization\""
+  },
+  {
+    "id": "10.1117/12.3121055",
+    "source": "Crossref",
+    "title": "Towards an AI-driven framework for predictive maintenance of reinforced concrete bridges using remote sensing data",
+    "authors": [
+      "Elia A. Tantele",
+      "Renos A. Votsis",
+      "Nicholas Kyriakides"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121055",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121055",
+    "abstract": "Reinforced concrete (RC) bridges are increasingly exposed to environmental and climate-related stressors that accelerate deterioration processes and increase maintenance requirements. Conventional bridge management practices rely mainly on periodic inspections and condition assessments, often providing limited information regarding future deterioration and maintenance needs. Previous research has demonstrated the potential of probabilistic deterioration modelling, Bayesian updating and Genetic Algorithm (GA)-based optimization for improving maintenance planning under uncertainty. This paper proposes a conceptual framework for the predictive maintenance of RC bridges through the integration of remote sensing, environmental sensing, geoinformatics, artificial intelligence (AI), Bayesian updating and maintenance optimization methodologies. Environmental and structural information derived from satellite observations, UAV surveys, thermal imaging, monitoring systems and inspection records is integrated within a geospatial environment to support deterioration assessment and prediction. AI techniques are employed to identify relationships between environmental exposure and structural deterioration, while Bayesian updating and GA optimization support maintenance planning and decision-making. The proposed framework extends established maintenance methodologies towards proactive, reliability-oriented and climate-resilient bridge management.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "10.1117/12.3125547",
+    "source": "Crossref",
+    "title": "Towards a defence-grade annotation engineering framework for multimodal Earth observation and synthetic aperture radar imagery",
+    "authors": [
+      "Vyron Antoniou"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3125547",
+    "pdf_url": "",
+    "doi": "10.1117/12.3125547",
+    "abstract": "The increasing adoption of Artificial Intelligence (AI) and Geospatial Artificial Intelligence (GeoAI) within defence applications has created a growing demand for reliable multimodal annotation datasets derived from high-resolution Earth Observation (EO) and Synthetic Aperture Radar (SAR) imagery. While considerable research has focused on the development of benchmark datasets and learning algorithms, comparatively limited attention has been devoted to the engineering methodology required to produce defence-grade datasets that satisfy operational, semantic, and geospatial requirements. This paper proposes a Defence-Grade Annotation Engineering Framework that treats annotation as a structured engineering process rather than an image-labelling activity. The framework integrates defence domain expertise, ontology-driven annotation, geospatial engineering, integrated quality assurance, and continuous refinement within a technology-independent methodology for developing AI-ready multimodal datasets. The framework was developed and evaluated within the European Defence Fund (EDF) MARTINA project through the implementation of a geospatial annotation environment based on QGIS and PostgreSQL/PostGIS. The paper further analyses the principal engineering challenges encountered during the annotation process and discusses the lessons learned regarding multimodal interpretation, ontology evolution, geospatial integrity, and quality assurance. The results demonstrate that reliable defence-grade annotation depends not only on the quality of the resulting data but also on the robustness of the engineering process and the effective integration of defence domain expertise. The proposed framework provides a practical and extensible foundation for the systematic development of future multimodal EO and SAR annotation datasets supporting defence AI applications.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Data",
+    "query": "\"Earth observation foundation model\""
+  },
+  {
+    "id": "10.1117/12.3120518",
+    "source": "Crossref",
+    "title": "Statistical modelling of urban objects from noisy and low-resolution satellite imagery",
+    "authors": [
+      "Thomas Krauß"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3120518",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120518",
+    "abstract": "In this article we present an approach for modelling urban areas based only on high resolution satellite stereo data of lesser quality like oblique Pl´eiades or WorldView scenes or old Ikonos and Quickbird scenes with ground sampling distances (GSD) of 50 cm to 1 m. In such stereo scenes the derived digital surface models (DSMs) are rather noisy with a vertical resolution of also about 50 cm to 1 m. Orthorectification of the satellite imagery to the noisy DSM creates also blurred and smeared out ortho images. In the presented approach we introduce different methods for extracting urban objects from such noisy and blurred data based on statistical approaches for e.g. trees, buildings and roads. Since also the acquisition date of the single stereo scene is often in a season where trees and other vegetation can barely be detected by using the normalized difference vegetation index (NDVI) first a time series of Sentinel-2 scenes of the area is used to derive vegetated areas. Based on this vegetation information, the DSM derived from the panchromatic stereo images and the blurred ortho image in a first step a combined spectral and height classification to the classes road, soil, vegetation and water (all low) as well as trees and buildings (high) is made. In combination with the DSM trees can be detected and modelled using a statistic approach based on the local maxima of the DSM in the classified tree areas by setting up and refining a Voronoi diagram on such areas. The buildings are modelled by deriving statistical main directions from slope and aspect of the DSM and also the outlines of different separable building levels together with detected ridges, flat roofs and break lines. For extraction of the roads the digital terrain model derived from the digital surface model is used in combination with a spectral classification from the projected ortho image to detect flat road segments and their boundaries. Combining these in a statistical model together with a network graph gives the road network. The method is manually evaluated and compared to existing ground truth data using random sampling.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1117/12.3124042",
+    "source": "Crossref",
+    "title": "Scene-aware adversarial camouflage generation for intelligent optoelectronic image processing",
+    "authors": [
+      "Yiming Chen",
+      "Chunhui Niu"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3124042",
+    "pdf_url": "",
+    "doi": "10.1117/12.3124042",
+    "abstract": "The rapid development of camouflaged object detection (COD) poses a challenge to conventional digital camouflage in complex scenes. The key problem is how to suppress detector responses while preserving visual naturalness. To address this issue, this paper proposes a scene-aware adversarial attack framework, termed SA-Attack, which integrates background inpainting, camouflage generation, and multi-detector adversarial optimization. In the first stage, a mask-aware transformer (MAT) is used to inpaint the target region, and dominant color clustering, Gram-matrix-based texture-frequency estimation, and Gabor-based orientation analysis are performed on the inpainted background to reduce the influence of target pixels on scene statistics and generate a background-coordinated digital camouflage pattern. In the second stage, this pattern is used as the initialization for joint adversarial optimization against SINet, CamoFormer, and ZoomNeXt, with adaptive attack loss, VGG perceptual consistency loss, and total variation regularization. Experiments on CAMO, CHAMELEON, COD10K, and NC4K show that SA-Attack reduces the average detection target response (DTR) to 0.0648, outperforming the original image, digital-camouflage-only, and adversarial-optimization-only settings, while maintaining a low CIEDE2000 color difference of 5.2028.",
+    "topics": [
+      "Detection",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.1117/12.3120728",
+    "source": "Crossref",
+    "title": "SAR-based change detection of the February 2026 Evros floods (Greece) in Google Earth engine with PlanetScope integration for agricultural impact assessment",
+    "authors": [
+      "Christos Theocharidis",
+      "Christiana Papoutsa",
+      "Marios Hadjipanayi",
+      "Afroditi Athanasiou",
+      "Antonis Mavroeidis",
+      "Panagiotis Trivellas",
+      "Nikolaos Nikoloudakis",
+      "Andreas Katsiotis"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3120728",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120728",
+    "abstract": "In February 2026, the transboundary Evros/Maritsa river system in northeastern Greece experienced a major flood episode, with floodwaters persisting across the lowland agricultural plain through late February. This study presents a multi-sensor Earth Observation framework, implemented entirely in Google Earth Engine, for mapping flood extent and quantifying agricultural and human exposure. Sentinel-1 C-band Synthetic Aperture Radar imagery is used in a bi-temporal change-detection scheme, in which a median composite of pre-event scenes (September–December 2025) serves as a stable reference against post-event acquisitions of 19 and 25 February 2026. A dB difference image is thresholded using Otsu auto-thresholding, with a physics-based −3 dB fallback for skewed histograms. The flood mask is refined using stacked filters that address permanent water, minimum mapping unit, slope, Height Above Nearest Drainage, and absolute elevation. Cropland and urban exposure are quantified using ESA WorldCover, population exposure using the Global Human Settlement Layer, and PlanetScope surface reflectance imagery complements the radar maps at finer spatial detail. The flood extent grew from 134.84 km² on 19 Feb to 178.66 km² on 25 Feb (+32%), while cropland exposure rose from 79.68 to 118.20 km² (+48%). The proposed pipeline demonstrates a transferable, scalable, and weather-independent framework for operational flood mapping and food-security impact assessment in transboundary cropland basins.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Flood",
+      "Agriculture",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"Earth observation foundation model\""
+  },
+  {
+    "id": "10.1117/12.3123709",
+    "source": "Crossref",
+    "title": "Research on far-ultraviolet diffuse-calibrator technology for spatial calibration",
+    "authors": [
+      "Guangwei Sun",
+      "Guoao Zhou",
+      "Jidong Du",
+      "Zhigang Zhou"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optical Metrology and Inspection for Industrial Applications XIII",
+    "url": "https://doi.org/10.1117/12.3123709",
+    "pdf_url": "",
+    "doi": "10.1117/12.3123709",
+    "abstract": "With the rapid advancement of vacuum ultraviolet (VUV) space detection technology, the application of VUV optical payloads has become increasingly widespread. These instruments typically operate in orbit for several years or even decades, and regular calibration is performed during orbital operations to ensure the accuracy and reliability of measurement data. The calibration of VUV space payloads is divided into two main stages: laboratory calibration and onorbit calibration. Laboratory calibration is conducted on the ground, and on-orbit calibration is performed when necessary after the payload is deployed into orbit. After prolonged orbital operation, the performance of optical components and detectors degrades due to various space environmental factors, such as solar radiation. Consequently, the original laboratory calibration coefficients become inapplicable, necessitating on-orbit calibration to provide updated coefficients. On-orbit calibration is crucial for the long-term operation and quantitative measurement of optical remote sensing payloads. In China, a common method for achieving on-orbit calibration involves combining the Sun and stars with a diffuse calibrator. The diffuse calibrator serves as a core component for the on-orbit calibration of VUV instruments. Solar spectral signals are relatively stable VUV sources. When reflected by a standard diffuse calibrator, these signals are converted into standard radiance for calibrating VUV space payloads. The reflection and radiation-resistant properties of the vacuum ultraviolet optical diffuse calibrator, as a core component, directly impact the accuracy of on-orbit calibration. Research on VUV optical diffuse calibrators in China started relatively late. This study aims to enhance the reflectance and radiation resistance of the diffuse calibrator through targeted design improvements, thereby ensuring the long-term effective operation of VUV space payloads. In this paper, a more efficient vacuum ultraviolet optical diffuse calibrator has been developed. It underwent space radiation tests to verify the relative attenuation rate and demonstrated relatively lower relative attenuation rates and ideal stability while ensuring coverage of the 120nm~200 nm wavelength band.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.1117/12.3122139",
+    "source": "Crossref",
+    "title": "Research on a deep-learning-based carbon-footprint graph model",
+    "authors": [
+      "Rongteng Wu"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3122139",
+    "pdf_url": "",
+    "doi": "10.1117/12.3122139",
+    "abstract": "Current methods for forest carbon sink classification typically rely on empirical thresholds and field measurements, which are labor-intensive and difficult to apply over large areas. To address these limitations, this study proposes a deep learning approach based on satellite imagery for classifying forest carbon sink levels. The proposed method substantially reduces the workload of field measurements and enables large-scale coverage of forest carbon sink assessment across different regions. The proposed method uses Sentinel-2, Landsat-8, and BIOMASS satellite images as data sources, from which multiple forest carbon feature channels are extracted after preprocessing. A fuzzy C-means clustering algorithm is then employed to achieve a five-level classification: extremely weak, weak, moderate, strong, and extremely strong. Finally, ResNet is used for training and testing to complete the construction of the classification model. Experimental results demonstrate that the model exhibits high sensitivity, with an average accuracy exceeding 95%, making it suitable for automated detection of forest carbon sink levels.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1117/12.3121777",
+    "source": "Crossref",
+    "title": "Multi-scale encoding with modality-gated fusion for infrared-visible image registration",
+    "authors": [
+      "Shuwang Chen",
+      "Dongxue Yan",
+      "Caixin Wang"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3121777",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121777",
+    "abstract": "Infrared and visible images exhibit modality discrepancies due to their fundamentally different imaging mechanisms, making it challenging to establish reliable cross-modal correspondences and degrading image registration accuracy. To address the limitations of conventional convolutional networks in multi-scale structural representation and cross-source feature fusion, this paper proposes a Multi-Scale Encoding and Gated Fusion Registration Network (MEGF-Reg). Before registration, the visible image is translated into the pseudo-infrared domain and used as the fixed image, while the deformed real infrared image is treated as the moving image. First, a Multi-Scale Receptive-field Encoder (MSRE) is introduced into three deep encoding stages. Three parallel depthwise convolution branches, including a 7×7 convolution and two 3×3 convolutions with dilation rates of 3 and 5, are constructed at multiple feature scales to capture local target boundaries and large-area thermal distributions. Subsequently, a Pixel-wise Modality-Gated Fusion (PMGF) module is introduced to estimate the spatial reliability of warped real-infrared and fixed pseudo-infrared features. By dynamically modulating their spatial responses before aggregation, the module suppresses unreliable information caused by translation errors and residual misalignment. Finally, a Multi-Scale Edge Consistency (MSEC) loss constrains Laplacian edge alignment at three resolutions. Combined with bidirectional feature consistency and deformation smoothness constraints, it improves structural alignment while maintaining deformation continuity.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.1117/12.3121048",
+    "source": "Crossref",
+    "title": "Monitoring olive orchard phenology (cv. ‘Koroneiki’) using high-resolution satellite time series and machine learning",
+    "authors": [
+      "Thrasos Stylianou",
+      "Ashish Kallikkattil Kuruvila",
+      "Marianna Hadjichristodoulou",
+      "Volha Dubovic",
+      "Eleni Loulli",
+      "Francisco Rovira-Más",
+      "Loukas Kanetis",
+      "Menelaos Stavrinides",
+      "Diofantos G. Hadjimitsis",
+      "Christiana Papoutsa"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121048",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121048",
+    "abstract": "Precise phenological monitoring is essential for optimizing precision agriculture in olive (<i>Olea europaea L.</i>) orchards; however, traditional field observations remain highly demanding and difficult to scale. This study introduces a scalable framework for tracking the phenology of the ‘Koroneiki’ cultivar utilizing high-resolution PlanetScope satellite time series and machine learning. By integrating in-situ BBCH assessments with cloud-free imagery, a comprehensive feature set comprising eight multispectral bands and four vegetation indices, namely the Normalized Difference Vegetation Index (NDVI), Green Chlorophyll Index (GCI), Enhanced Vegetation Index (EVI), and Normalized Difference Red Edge (NDRE), was derived to train a Random Forest classifier. The model attained an overall out-of-fold accuracy of 63.48%, exhibiting good reliability in identifying the initial fruit development (BBCH 71; 82.6%) and final ripening stages (BBCH 89; 76.1%), whereas misclassifications were largely confined to adjacent intermediate phases. A key focus is placed on the transferability of the algorithm across diverse groves. The proposed methodology lays the groundwork for future research aimed at establishing a phenological signature for the cv. ‘Koroneiki’ variety, which could serve as a reference baseline for monitoring crop development and identifying deviations associated with biotic or abiotic stress.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.1117/12.3121016",
+    "source": "Crossref",
+    "title": "Monitoring cropland recovery after flooding using multi-sensor satellite time series: case study for the Lake Karla basin, Greece",
+    "authors": [
+      "Marios Hadjipanagi",
+      "Christos Theocharidis",
+      "Christiana Papoutsa",
+      "Afroditi Athanasiou",
+      "Antonis Mavroeidis",
+      "Panagiotis Trivellas",
+      "Nikolaos Nikoloudakis",
+      "Andreas Katsiotis"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121016",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121016",
+    "abstract": "Extreme flooding events can significantly disrupt agricultural production and threaten food security by delaying or preventing the cultivation of cropland. In September 2023, Storm Daniel caused severe flooding across the Thessaly region in Greece, leading to prolonged inundation of large agricultural areas in the former Lake Karla basin. Many fields remained waterlogged for more than a year following the event, creating uncertainty regarding the resumption of farming activities and the potential abandonment of cropland, in a region of which its contribution to the national agricultural production is deemed important. This study presents a preliminary remote sensing analysis aimed at monitoring post-flood cropland recovery using multi-sensor satellite imagery. Time-series observations from Sentinel-2 and Landsat 8 optical data are used to examine the vegetation dynamics through spectral vegetation indices, capturing seasonal variability and crop growth patterns before and after the flood event. These observations are complemented by Sentinel-1 Synthetic Aperture Radar (SAR) data, which provide additional information on surface moisture conditions and flood persistence independent of cloud coverage. By analyzing vegetation trajectories and multi-sensor signals across the periods before and after the flooding event, the study investigates how differences in crop phenology and surface conditions can reveal whether agricultural parcels have returned to active cultivation or remain unused. The analysis also explores the spatial extent of flood-affected cropland and examines recovery patterns in selected agricultural fields throughout the Lake Karla basin. Attention is given to identifying parcels that show delayed vegetation recovery, or persistently low vegetation activity, which may signal prolonged disruption of agricultural practices. The results provide an initial framework for monitoring post-disaster agricultural activities using Earth Observation time series and establish the foundation for future data-driven methods aimed at automated parcel-level detection of cultivation dynamics following extreme events. This information can support the assessment of the impact of floods on agricultural land use and contribute to understanding how extreme climatic events can influence regional food production and long-term food security.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Flood",
+      "Agriculture",
+      "Disaster"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1117/12.3121043",
+    "source": "Crossref",
+    "title": "High-resolution satellite mapping of citrus orchards: tree detection and canopy cover assessment",
+    "authors": [
+      "Ashish Kallikkattil Kuruvila",
+      "Marianna Hadjichristodoulou",
+      "Thrasos Stylianou",
+      "Diofantos Hadjimitsis",
+      "Eleni Loulli",
+      "Menelaos Stavrinides",
+      "Volha Dubovik",
+      "Iason Tsardanidis",
+      "Ilias Tsoumas",
+      "Christiana Papoutsa"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121043",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121043",
+    "abstract": "Accurate information on tree distribution and canopy structure is essential for efficient orchard management, precision agriculture, and large-scale monitoring of perennial crops. This study presents an automated workflow for detecting citrus tree centers and estimating canopy cover from high-resolution SkySat satellite imagery. The method combines NDVI-based canopy segmentation with morphological filtering, Euclidean distance transformation, Gaussian smoothing, and local maxima extraction to identify individual tree centers within two citrus orchards in Phassouri, Limassol, Cyprus. The workflow was evaluated under contrasting canopy conditions: a fragmented Clemenules block with canopy gaps and missing trees, and a more regular citrus Valencia block with uniform row alignment. Evaluation was separated into canopy-segmentation performance, conditional center-detection performance for trees represented in the canopy mask, and overall end-to-end performance using all manually identified trees. In Study Area 1, the canopy mask represented 353 of 500 ground-truth trees (70.6%). Conditional center detection yielded precision, recall, and F1-score values of 0.84, 0.56, and 0.68, respectively, whereas the overall end-to-end evaluation yielded 0.87, 0.41, and 0.56. In Study Area 2, the canopy mask represented 420 of 424 ground-truth trees (99.1%). Conditional precision, recall, and F1-score were 0.74, 0.89, and 0.80, while the corresponding end-to-end values were 0.74, 0.88, and 0.80. The results show that canopy structure strongly controls detection behavior: fragmented canopies reduced canopy capture and produced substantial omission errors, whereas regular, dense canopies enabled high tree recovery but increased commission errors. The proposed satellite-based workflow also generated plot-level canopy metrics, including canopy area and canopy cover percentage, demonstrating its potential for orchard inventories while highlighting the need for further validation across additional orchards and acquisition conditions.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1117/12.3124241",
+    "source": "Crossref",
+    "title": "Full-field residual stress measurement in thin plates via a fusion of digital holography and digital image correlation",
+    "authors": [
+      "Sihan Chen",
+      "Wenjing Zhou",
+      "Huiling Zhang",
+      "Yingjie Yu"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Holography, Diffractive Optics, and Applications XVI",
+    "url": "https://doi.org/10.1117/12.3124241",
+    "pdf_url": "",
+    "doi": "10.1117/12.3124241",
+    "abstract": "Severe residual stress concentration within the precision components of complex assemblies frequently precipitates microcracks and fatigue failure, posing a critical threat to structural integrity. However, conventional detection techniques present distinct limitations, such as their destructive nature, narrow material applicability, and restriction to single-dimensional deformation data, thereby failing to meet the demand for high-precision, full-field stress measurement. To address these challenges, this paper proposes a non-contact, full-field residual stress measurement method utilizing a single-path digital holographic speckle interferometry system. By implementing diverse multimodal excitation modes on test specimens, the system captures holograms and extracts phase features. The in-plane and out-of-plane displacement components are precisely resolved via digital image correlation (DIC) and phase unwrapping algorithms, which are subsequently integrated through spatial registration and data fusion to reconstruct a comprehensive three-dimensional (3D) deformation field. Concurrently, a deformation-strain-stress inversion model is established, which works in conjunction with a thermal excitation stress-release mechanism to achieve the quantitative evaluation of full-field internal residual stresses within the components. Validation is performed via COMSOL finite element simulations utilizing a defective aluminum plate model. The results demonstrate that the proposed method accurately calculates both in-plane and out-of-plane displacements with an error of less than 0.3 μm, enabling high-precision, real-time stress and strain characterization. Furthermore, by synergistically acquiring the geometric topography of structural defects and the dynamic parameters of micro-deformations, the system achieves the synchronous, non-destructive detection of micrometer-scale 3D deformations and full-field residual stresses. Consequently, this work offers a novel and efficient optical metrology solution for the non-destructive, precision characterization of residual stresses in thin plates.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.1117/12.3121511",
+    "source": "Crossref",
+    "title": "Fuel type mapping using multi-source Earth observation and machine learning: a case study in Cyprus",
+    "authors": [
+      "Maria Prodromou",
+      "Marios Tzouvaras",
+      "Christodoulos Mettas",
+      "Ioannis Gitas",
+      "Diofantos Hadjimitsis"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121511",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121511",
+    "abstract": "Accurate characterization of fuel types is essential for understanding wildfire behavior and supporting effective fire management strategies, particularly in fire-prone Mediterranean ecosystems. This study presents a novel framework for fuel type mapping in Cyprus by integrating multi-source Earth Observation (EO) data with machine learning techniques. Building upon an existing habitat classification approach, dominant forest habitats were reclassified into ecologically meaningful fuel types based on vegetation structure, biomass, and expected fire behavior based on Scott and Burgan and Anderson. Th eanalysis was conducted in GEE where Sentinel-2 multispectral imagery, Sentinel-1 SAR data retrieve, spectral indices (e.g., NDVI, NDMI, NBR), topographic variables, and tree density layers were combined to capture both structural and biophysical properties of vegetation. A Random Forest classifier was employed due to its robustness and generalization capability, using a stratified training dataset derived from high-resolution imagery and expert interpretation. Model performance was evaluated using k-fold cross-validation and standard accuracy metrics. The results demonstrate that the integration of optical, radar, and ancillary data significantly improves the discrimination of fuel types compared to habitat-based classification alone. The produced fuel type map reveals distinct spatial patterns associated with vegetation structure and moisture conditions, highlighting areas of potentially higher fire susceptibility. Furthermore, the proposed approach provides a scalable and transferable framework for fuel characterization, supporting applications in wildfire risk assessment, fire behavior modeling, and post-fire management planning. This study contributes to bridging the gap between remote sensing-based land cover mapping and fire-relevant fuel characterization, offering a practical tool for enhancing wildfire preparedness and ecosystem resilience in Mediterranean environments.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Disaster",
+      "Ecology",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"Earth observation foundation model\""
+  },
+  {
+    "id": "10.1117/12.3120233",
+    "source": "Crossref",
+    "title": "Efficient tile-computing YOLOv8 model for near-real-time ship detection in a high-dimensional SAR imagery",
+    "authors": [
+      "Muhammad Amjad Iqbal",
+      "Saqib Nazir",
+      "Mansoor Iqbal",
+      "Eleftheria Kalogirou",
+      "Christodoulos Mettas",
+      "Diofantos G. Hadjimitsis"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3120233",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120233",
+    "abstract": "Synthetic Aperture Radar (SAR), with the advancement of Machine Learning (ML) techniques in remote sensing, has become a topic of interest for automatic SAR Ship Detection (SSD). In this paper, a fine-tuned YOLOv8 model is employed through transfer learning with updated pretrained weights for autonomous ship detection in SAR imagery. The model is primarily trained and tested using epochs (80, 90, and 100) and batch sizes (8, 16, and 32) to improve its generalization capability and validate its performance. Standard evaluation shows that the model achieves high performance, with an mAP of 89%, precision of 93.5%, recall of 98%, and an F1-score of 91% using the iVision-MRSSD dataset. Practically, the SAR scene is high-dimensional (HD) compared with the images in the dataset used for model training and testing. To address this challenge, we propose a technique to achieve Near-Real-Time (NRT) SSD. This is accomplished by acquiring a Sentinel-1 SAR image (in this study, with a size of 35546 × 21389 pixels) near Cyprus. A fine-tuned YOLOv8 model is then integrated into a tile-computing mechanism, where a moving window (e.g., a tile of 512 × 512 pixels) traverses the HD SAR scene to detect ships in the live SAR image. This method provides high detection accuracy while preserving local spatial information. The detection results over the SAR scene are compared with the benchmark (YOLOv4) and the adaptive threshold algorithm implemented in Google Earth Engine (GEE). Compared with the benchmark, the integrated tile-based YOLOv8 model achieves 100% detection accuracy for VV-polarized SAR images and 95% for VH-polarized SAR images in terms of the number of ships detected.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1117/12.3121058",
+    "source": "Crossref",
+    "title": "Early detection of Septoria tritici blotch (STB) in wheat using UAV-based NDVI remote sensing",
+    "authors": [
+      "Errikos Theodoros Mplioukas",
+      "Georgios Kountios",
+      "Georgios Papadavid",
+      "Charis Kanari",
+      "Michael Chatzidimopoulos"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121058",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121058",
+    "abstract": "Septoria tritici blotch (STB), caused by Zymoseptoria tritici, is one of the most economically important foliar diseases of wheat worldwide, leading to significant losses in grain yield and quality under favorable environmental conditions. Early detection of the disease is essential for effective management; however, conventional monitoring methods based on field scouting and visual assessment are labor-intensive, time-consuming, and often fail to detect infection at early stages. Recent advances in precision agriculture and remote sensing technologies provide new opportunities for rapid and nondestructive monitoring of crop health. Unmanned aerial vehicles (UAVs) equipped with multispectral or RGB sensors enable the acquisition of high-resolution imagery and frequent observation of crop conditions over large agricultural areas. The Normalized Difference Vegetation Index (NDVI) is widely used to evaluate plant vigor, canopy density, and stress levels. Variations in NDVI values are associated with changes in chlorophyll content and photosynthetic activity, which can be affected by pathogen infection. This study investigates the potential of UAV-derived NDVI for the early detection of Septoria tritici blotch in wheat. The research was conducted in an experimental wheat field near Farsala in Thessaly region, Greece. A widely cultivated winter wheat variety, Maestrale, was monitored using UAV-based imaging, and NDVI values were extracted from the acquired aerial imagery to evaluate the relationship between spectral reflectance and disease severity. The results indicate that wheat areas affected by STB tend to exhibit lower NDVI values compared with healthy plants due to chlorosis, necrosis, and reduced photosynthetic efficiency caused by the pathogen. The NDVI showed a moderate correlation as an indicator of pathogen-induced stress, demonstrating moderate predictive capability for assessing septoria infection severity. Although NDVI alone cannot fully capture the complexity of disease development, it provides useful information for identifying potentially infected zones before severe visual symptoms become evident. The findings highlight that UAV-based NDVI monitoring can serve as a practical, cost-effective, and scalable tool for early disease detection in wheat. Such approaches can support precision agriculture practices by enabling more timely and targeted disease management strategies, contributing to improved crop protection and sustainable wheat production.",
+    "topics": [
+      "Remote Sensing",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "10.1117/12.3121695",
+    "source": "Crossref",
+    "title": "Dynamic pointing calibration for inter-satellite laser links: a physics-data fusion model based on STL-ARIMA",
+    "authors": [
+      "Xinyue Yu",
+      "Qianglin Xing",
+      "Shuiying Xiang",
+      "Haida Liu"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optical Metrology and Inspection for Industrial Applications XIII",
+    "url": "https://doi.org/10.1117/12.3121695",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121695",
+    "abstract": "In the engineering applications of space-based precision optomechanical payloads, high precision optical metrology and pointing control are critical for inter-satellite laser communication. However, installation errors and complex dynamic on-orbit disturbances introduce pointing errors that severely compromise acquisition efficiency. To address these challenges, this paper proposes a hybrid pointing calibration model that fuses physical mechanisms with data-driven algorithms. The core innovation lies in leveraging the Seasonal-Trend decomposition procedure based on Loess (STL) to extract error evolutionary patterns from historical closed-loop tracking data. This enables the decoupled analysis and predictive compensation of pointing errors through an integrated model that combines a physics-based model with an ARIMA forecasting model. The test results show that the proposed model achieves a one-step RMSE of 1.9188 μrad, the RMSE is reduced by 99.92% relative to the uncalibrated sequence and by 94.30% relative to static calibration alone, effectively improving capture and tracking efficiency and enhancing system robustness. This study not only provides a pointing error prediction and calibration scheme for inter-satellite links but also offers a new theoretical reference for error evolution research on space-based precision optomechanical payloads.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1117/12.3122229",
+    "source": "Crossref",
+    "title": "Detecting unauthorized constructions from aerial imagery using deep learning model and cadastral data",
+    "authors": [
+      "Mariam Petrosyan"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3122229",
+    "pdf_url": "",
+    "doi": "10.1117/12.3122229",
+    "abstract": "Unauthorised construction is a widespread challenge in land administration, particularly in regions where cadastral records are incomplete or poorly maintained. This study presents an automated pipeline for building footprint extraction from UAV orthophoto imagery and its application to the detection of unregistered structures. Four UAV image tiles covering the study area were used for manual annotation, resulting in approximately 3,000 digitized building footprints. Image chips of 256 × 256 pixels were subsequently generated using a sliding window approach for model training and evaluation. A U-Net architecture with a ResNet-50 encoder backbone was trained using a weighted combination of binary cross-entropy and Dice loss to address spatial class imbalance between building and background pixels. The model achieved a precision of 96.1%, a recall of 93.4%, an F1-score of 94.7%, and a mean Intersection over Union of 90.8% on the held-out test set, confirming reliable pixel-level building delineation. The extracted footprints were vectorised and spatially compared against the official cadastral register, with unmatched predictions flagged as candidate unregistered constructions. The cross-referencing step revealed that positional inaccuracies present in the cadastral data can cause correctly detected buildings to be incorrectly flagged, introducing uncertainty into the final output. These findings highlight the importance of geometric quality assessment of cadastral records as a prerequisite for automated compliance monitoring. The proposed approach provides a scalable and reproducible framework for building inventory monitoring and has direct practical relevance for land administration agencies operating in areas where cadastral data are outdated or spatially inconsistent.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1117/12.3122166",
+    "source": "Crossref",
+    "title": "Deep-learning-enabled optical scanning holography for multimaterial nanoplastic identification",
+    "authors": [
+      "Yongwei Yao",
+      "Lanqing Zhao",
+      "Yaping Zhang",
+      "Ting-Chung Poon"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Holography, Diffractive Optics, and Applications XVI",
+    "url": "https://doi.org/10.1117/12.3122166",
+    "pdf_url": "",
+    "doi": "10.1117/12.3122166",
+    "abstract": "Nanoplastic identification remains challenging because nanoplastics exhibit weak scattering, low contrast, and subtle morphological differences under conventional intensity-based microscopy. In this work, we propose a label-free nanoplastic identification method that integrates optical scanning holographic microscopy (OSHM) with deep learning. The method targets multi-material nanoplastic particles in the 300–800 nm size range. By leveraging the phase-sensitive and three-dimensional information recording capabilities of OSHM, we acquire hologram of representative nanoplastics, including poly (methyl methacrylate) (PMMA), polystyrene (PS), polyhydroxyalkanoate (PHA), polyethylene (PE), polypropylene (PP), and polyethylene terephthalate (PET). Complex holograms are acquired and numerically reconstructed, after which particle regions of interest (ROIs) are extracted at a fixed spatial scale. A support vector machine (SVM) based on 82 descriptors characterizing reconstructed morphology, phase, and scattering features is combined with a pretrained ResNet18 that takes amplitude and phase representations of the raw complex holograms as input. All ROIs originating from the same source field are assigned to a single data subset. The training set comprises 321 ROIs from 83 source fields, while the validation set contains 95 ROIs from 17 fields. ROI-level outputs are aggregated to obtain field-level predictions. The fusion model achieves a field-level validation accuracy of 88.2% (15 of 17 fields). To the best of our knowledge, this study represents one of the earliest attempts to combine OSHM-based hologram acquisition with lightweight deep learning for multi-material nanoplastic identification in the 300–800 nm range. The method offers a promising route toward compact, label-free, and intelligent optical detection of nanoplastic pollutants.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.1117/12.3121059",
+    "source": "Crossref",
+    "title": "Deep learning-based building change detection from very high resolution orthophotos in urban and peri-urban environments",
+    "authors": [
+      "T. Roustanis",
+      "P. Patias",
+      "Ch. Georgiadis",
+      "S. Chalkidou"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121059",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121059",
+    "abstract": "Rapid urban expansion in tourist destinations and peri-urban areas has increased the need for systematic building-change monitoring. This study presents a methodology for detecting newly constructed buildings from very-high-resolution orthophotos and satellite imagery using deep learning techniques. The investigation was carried out in two regions of Greece, which exhibit substantial differences in landscape morphology and architectural characteristics. The objective is to identify buildings’ changes through the comparison of their footprints extracted from two acquisition periods (t0 and t1). In the first area, separate models were developed for the two observation periods and applied the Mask R-CNN instance segmentation algorithm on ArcGIS Learn [2] platform. Data training included polygonal digitization of buildings and images with the resolution of 25–30 cm. For the New Kallikrateia t0 case, an intersection-over-union (IoU) value of approximately 0.74 was reported between predicted and reference building polygons. In the second area, where precise instance annotations were not provided, the U-Net semantic segmentation model with labeling based on manual digitization, DEM/DSM data, and vegetation filtering was applied. As an additional source of alternative building polygons, the Segment Anything Model (SAM) was evaluated. The potential contribution of SAM to building-boundary delineation was assessed qualitatively. The results demonstrated the capability of the proposed workflow to identify newly constructed buildings through the comparison of building footprints extracted from different time periods, by comparing polygons across different time points, specifically in areas that lie beyond officially defined urban zones or are poorly developed. Nevertheless, the accuracy of this process depends on several factors, such as the complexity of architecture and density of built objects, among others. Therefore, this approach serves as a proof of concept for automating change detection in built environments using remote sensing technologies and AI techniques.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.1117/12.3120856",
+    "source": "Crossref",
+    "title": "Cross-border cooperation for monitoring and evaluation of maritime spatial planning (MSP): (THAL-CHOR 3)",
+    "authors": [
+      "E. Kalogirou",
+      "M. Prodromou",
+      "P. Antoniou",
+      "D. Makri",
+      "E. Evagorou",
+      "K. Aliouris",
+      "G. Kokkosis",
+      "A. Hadjikyriacou",
+      "E. Lalou",
+      "A. Spyropoulou",
+      "P. Manetos",
+      "M. Vaitis",
+      "N. Soulakellis",
+      "G. Tsilimigkas",
+      "G. Tataris",
+      "S. Katsanevakis",
+      "G. Pavlogeorgatos",
+      "C. Mettas",
+      "D. Hadjimitsis"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3120856",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120856",
+    "abstract": "Marine Spatial Planning (MSP) has emerged as a key policy instrument for the sustainable management of marine and coastal areas, supporting ecosystem-based management and the objectives of the Blue Economy within the European Union. Despite progress in MSP implementation, significant challenges remain regarding systematic monitoring, evaluation, and adaptive management due to the lack of integrated tools, harmonized indicators, and interoperable data systems. The THAL-CHOR III project aims to strengthen MSP implementation in Greece and Cyprus through the development of integrated methods, monitoring indicators, and decision-support tools. The project combines environmental, economic, social, and cultural parameters within a unified framework to support evidence-based decision-making by competent authorities. A centralized database is being developed using validated statistical and geospatial datasets from national and international organizations. In parallel, remote sensing technologies and Earth Observation data are utilized to monitor key marine environmental parameters, including biodiversity, sea surface temperature, ocean color, and coastal changes. These datasets are integrated into a Geographic Information System (GIS) to enhance marine ecosystem assessment, adaptive management, and early detection of environmental threats. The project also supports the development of MSP observatories in Greece and Cyprus, integrating data infrastructures with in situ coastal monitoring facilities for continuous environmental monitoring and early warning applications. Preliminary results demonstrate the added value of combining geospatial technologies, monitoring infrastructures, and policy-oriented indicators to support effective and evidence-based MSP in the Eastern Mediterranean.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Ecology",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"cross-view matching\" satellite"
+  },
+  {
+    "id": "10.1117/12.3119143",
+    "source": "Crossref",
+    "title": "Assessing aquatic vegetation from satellite imagery using drone derived reference data: a case study at Lake Maschsee",
+    "authors": [
+      "Janina Schneider",
+      "Christoph Manss",
+      "Frederic Stahl"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3119143",
+    "pdf_url": "",
+    "doi": "10.1117/12.3119143",
+    "abstract": "Excessive aquatic vegetation in inland water bodies such as lakes can influence water quality, ecosystem balance, management operations, and recreational accessibility. For efficient human intervention, a good understanding of vegetation development is necessary for further countermeasures. To enable a scalable and routine monitoring based on publicly available satellite data, we present a pixel-wise detection workflow for Lake Maschsee in Hanover, Germany. The study area was partially mapped during drone campaigns, providing high-resolution imagery both for generating a detailed ground truth (GT) and evaluating the overall workflow. First, we analyze how the drone imagery relates to satellite data. We define areas of interest according to flight coverage, manually label the RGB drone data, and classify the imagery using a Random Forest to produce a dense, high-resolution map of aquatic vegetation. We calculate a fractional value within each satellite pixel footprint, yielding a GT raster at Sentinel-2 (10 m) resolution that serves both as basis for model training and as evaluation standard. We quantify how well a spectral index reproduces the derived GT and we experiment with lightweight machine learning models to test whether data driven approaches provide meaningful improvements given the limited sample size. Evaluation is based on accuracy metrics and qualitative map comparison. This work narrows the gap between information needs and practical availability of suitable data. It shows in which situations learned spectral information offer potential advantages for continuous detection and operational planning, supporting practitioners who require explainable and transferable monitoring of (invasive) aquatic vegetation.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Ecology"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1117/12.3120942",
+    "source": "Crossref",
+    "title": "Application of satellite data for monitoring dynamics of the Huron glacier on Livingston Island over a period of 40 years",
+    "authors": [
+      "Andrey Stoyanov",
+      "Temenuzhka Spasova",
+      "Adlin Dancheva",
+      "Miroslav Y. Tsvetkov"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3120942",
+    "pdf_url": "",
+    "doi": "10.1117/12.3120942",
+    "abstract": "Optical satellite images obtained from Landsat 5 TM, Landsat 8-9 OLI TIRS and Sentinel-2 MSI covering a period of 40 years were used in the present study. The optical imagery were selected from the Austral summer on Livingston island, Antarctic, encompassing the period from December to March for each of the selected years. Normalized Snow Difference Index (NDSI) and Tasseled Cap Transformation (TCT) wetness component were generated and the spatial distribution of ice/snow covered areas was estimated using the values derived from the applied NDSI index and TCT-wetness component. Individual threshold values of each generated index were determined by visual analysis and applied to mask the glacier areas, change detection was performed and the ice shelf area loss was estimated over the entire time period. The results obtained in the presented study can be applied and integrated for ongoing observations, studies and scenarios regarding the impact of climate change and global warming on ice shelves, ice sheets and ice caps melting in Antarctic etc.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1117/12.3121010",
+    "source": "Crossref",
+    "title": "A method for reconstruction of leaf area index time series using Sentinel-2 data and the canopy structural dynamic model",
+    "authors": [
+      "Ilina Kamenova",
+      "Petar Dimitrov"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121010",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121010",
+    "abstract": "Continuous time series of crop biophysical variables are essential for monitoring development and supporting agricultural crop models. However, satellite observations are frequently interrupted by cloud cover and revisit limitations. This study presents a semi-mechanistic workflow for reconstructing daily Leaf Area Index (LAI) dynamics using the Canopy Structural Dynamic Model (CSDM). The method integrates empirical LAI estimations derived from sparse Sentinel-2 imagery with daily accumulated effective temperature sums. The approach was evaluated for winter wheat in Kneja, Bulgaria, during the 2017–2018 growing season. Satellite-derived LAI values were used for pixel-wise calibration of the CSDM model, while daily temperature data from the JRC MARS database were used to drive the reconstruction. The optimized framework successfully reconstructs missing observations, generating spatially explicit daily LAI surfaces with pixel-wise calibration fits generally exceeding R² = 0.88, while preserving field-scale variability. This retrospective post-season reconstruction method provides a practical workflow for compiling continuous temporal datasets required by advanced crop growth and yield prediction algorithms.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1117/12.3126623",
+    "source": "Crossref",
+    "title": "A lightweight detection algorithm for occluded human targets in UAV visible-light imagery for disaster-emergency optical reconnaissance",
+    "authors": [
+      "Chenxu Li",
+      "Yi Yang",
+      "Siwen Li",
+      "Xuefen Wan"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "url": "https://doi.org/10.1117/12.3126623",
+    "pdf_url": "",
+    "doi": "10.1117/12.3126623",
+    "abstract": "Focusing on aerial data acquired by UAV-borne optoelectronic imaging platforms, this paper conducts targeted image processing and intelligent analysis for disaster response scenarios. Although UAV optical imaging has become a vital tool for modern disaster response, severe occlusion caused by debris, vegetation, and other complex scenarios often significantly reduces the visibility of human targets in the captured images, posing great challenges to existing detectors. To address this problem, this paper proposes an enhanced YOLOv11n-based architecture specifically designed for severely occluded human detection in UAV optical scenes. Firstly, a parameter-free SimAM attention module is integrated into the backbone C3k2 block to enhance feature discrimination without adding parameters. Secondly, a multi-scale lightweight detection head is designed by adding a high-resolution P2 detection layer for capturing finegrained information of partially occluded bodies and reconstructing the original head with MBConv to reduce model complexity while maintaining accuracy. Thirdly, the Normalized Wasserstein Distance loss is adopted to reduce sensitivity to tiny positional deviations of occluded objects. Finally, the optimized model is converted into a TFLite model and deployed on a mobile device, where it is integrated into a lightweight disaster-response agent that performs victim detection locally on the device. Experimental results on a self-built UAV optical dataset show that the proposed algorithm achieves 93.5% precision, 91.6% recall, and 95.7% mAP50, improving by 2.4%, 2.4%, and 2.1% over the baseline YOLOv11n while reducing the model size from 5.5 MB to 4.9 MB. On the VisDrone and TinyPerson datasets, our method improves mAP50 by 5.9% and 4.6%, respectively. This work balances high accuracy, low computational cost, and practical deployability for optical disaster scenes.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Disaster",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"foundation model\" disaster"
+  },
+  {
+    "id": "10.1117/12.3121668",
+    "source": "Crossref",
+    "title": "A controlled isolation study of spatial resolution-context trade-off for shelter detection: evaluation within the THEIA project",
+    "authors": [
+      "Michalis Michalas",
+      "Dimitris Mantas",
+      "Ioannis Gasparatos",
+      "Elissavet Panagiotopoulou",
+      "Andreas Papageorgiou",
+      "Polychronis Kolokoussis",
+      "Vassiliki Charalampopoulou"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "venue": "Twelfth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2026)",
+    "url": "https://doi.org/10.1117/12.3121668",
+    "pdf_url": "",
+    "doi": "10.1117/12.3121668",
+    "abstract": "Within the THEIA project, this paper evaluates automated detection of temporary shelters and camp structures from aerial and satellite imagery for forced-population-displacement monitoring. These objects can indicate emerging or expanding temporary settlements, but their small size, visual heterogeneity, roof-material variation, and dense camp layouts make oriented localisation difficult. The study formulates shelter identification as an oriented object-detection task using very-high-resolution optical imagery. Because operational satellite imagery with reliable temporary-shelter annotations was not available for this stage, refugee-camp UAV imagery with mapped shelter and camp-structure footprints is used as a proxy dataset. The workflow converts humanitarian footprint data into oriented bounding-box annotations and evaluates a DOTA-pretrained YOLO26l-OBB detector across three prepared spatial-resolution settings under one fixed transfer-learning protocol. Validation results show the strongest performance at 0.3 m GSD, with mAP50-95 decreasing at 0.7 m and 1.0 m. These settings also differ in scene context per patch, so the results provide validation-stage evidence for an initial THEIA proxy-data benchmark rather than an isolated test of Ground Sampling Distance (GSD) alone.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.54878/9bv6m266",
+    "source": "Crossref",
+    "title": "Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges",
+    "authors": [
+      "Samir Khanji"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-10-24",
+    "venue": "International Journal of Information &amp; Digital Security",
+    "url": "https://doi.org/10.54878/9bv6m266",
+    "pdf_url": "",
+    "doi": "10.54878/9bv6m266",
+    "abstract": "Next-generation firewalls (NGFWs) sit on the critical path between public networks and production services. Their most consequential error is no longer a missed signature; it is the inability to tell a malicious flood from a genuine surge in legitimate demand. Flash crowds, seasonal campaigns, media-driven spikes, and elastic microservice fan-out can resemble distributed denial-of-service (DDoS) traffic in volume while remaining economically and operationally valid. Static access-control lists, fixed rate limits, and signature catalogs therefore produce an unacceptable trade-off: either they under-block stealthy application-layer attacks or they over-block paying users. This article reviews, compares, and synthesizes peer-reviewed evidence from 2020 onward on machine-learning and deep-learning methods that can be embedded in NGFW and software-defined enforcement points to discriminate attacks from legitimate service-intensity bursts. We organize the literature into statistical filters, classical classifiers, representation-learning hybrids, sequential models, and two-tier designs that first cheaply detect a burst and then classify its intent. Published detectors regularly report accuracy above 98% on CICDDoS2019 and related traces, yet most benchmarks omit a dedicated flash-event class, which inflates apparent performance and leaves the operationally hardest decision under-tested. Building on that gap, we propose AID-NGFW, a three-tier architecture that couples entropy and cumulative-sum screening with a calibrated three-class discriminator (benign, flash crowd, attack) and a policy engine that drops malicious flows while scaling or shaping legitimate surges. Comparative tables and figures compile reported accuracies, F1-scores, datasets, and latency–accuracy trade-offs. We argue that the scientific and engineering priority is no longer binary attack detection in isolation, but reliable, low-latency, and explainable discrimination under encrypted traffic, class imbalance, concept drift, and adversarial mimicry.",
+    "topics": [
+      "Remote Sensing",
+      "Flood",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
     "id": "10.21203/rs.3.rs-11445085/v1",
     "source": "Crossref",
     "title": "Visual attention across information categories in automated driving pedestrian-conflict scenes measured with BubbleView and eye tracking",
@@ -3780,6 +4556,89 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "10.21203/rs.3.rs-11021834/v1",
+    "source": "Crossref",
+    "title": "Scensory: Real-Time Robotic Olfactory Perception for Joint Identification and Source Localization",
+    "authors": [
+      "Yanbaihui Liu",
+      "Erica Babusci",
+      "Claudia Gunsch",
+      "Boyuan Chen"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11021834/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-11021834/v1",
+    "abstract": "Abstract Olfaction offers robots access to chemical information that is largely inaccessible to vision, touch, and audition, yet using airborne chemical signals for spatial perception remains challenging because local volatile organic compound (VOC) measurements are shaped by complex chemical transport and sensor dynamics. We introduce Scensory, a robotic olfaction framework that learns to jointly infer biological source identity and relative location from short temporal VOC measurements. Using a robot-automated data collection platform, we pair VOC dynamics from cross-sensitive gas sensor arrays with spatial supervision and train models to predict fungal identity, source direction, and distance. We show that a single sensor array can extract all three quantities from only 3 s of local measurements under ambient environmental conditions, achieving species classification accuracy of up to 80.13%, directional accuracy of up to 68.65%, and mean absolute distance errors of 0.110–0.131 m. Incorporating measurements from multiple spatial locations further reduces ambiguity, improving peak species and directional accuracies by 9.72 and 18.66 percentage points, respectively. We then embody this learned olfactory perception on a mobile robot, where successive local predictions acquired during motion are transformed into a world-frame evidence map, allowing observations from different positions and headings to reinforce persistent source hypotheses and guide closed-loop localization. Across eight selected indoor runs, the robot achieves a planar endpoint error of 0.606 ± 0.294 m. Our results establish airborne chemical dynamics as a viable perceptual signal for robots to recognize biological sources, reason about their spatial origin, and autonomously navigate toward them under ambient environments.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.21203/rs.3.rs-11731085/v1",
+    "source": "Crossref",
+    "title": "Satellite spectral measurements as an early indicator on the evolution of the climate trajectory",
+    "authors": [
+      "Stefano Della Fera",
+      "Federico Fabiano"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11731085/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-11731085/v1",
+    "abstract": "Abstract Observationally-based indicators on the evolution of the climate trajectory are essential to inform and sustain ambitious mitigation policies by providing timely evidence of their real-world impact. However, many commonly used indicators, such as the global mean surface temperature, are affected by both internal variability and climate inertia, making them not suited for an early assessment. Here, we propose that specific spectral channels in satellite measurements of infrared radiation could serve as such an indicator. To this end, we generate synthetic clear-sky radiances for two satellite-based infrared sounders, IASI and FORUM, using output from 16 CMIP6 models under the SSP2-4.5 and SSP5-8.5 scenarios. For each spectral channel, we estimate the Time of Emergence (ToE) of the differences between the two trajectories, quantifying the channel's effectiveness in distinguishing between them. While the atmospheric window, dominated by surface emission, and the highly opaque water vapour bands exhibit substantially later ToE, the CO2 and CH4 absorption bands stand out as the most effective spectral regions for the early detection of diverging climates. In the CO2 band core, they become distinguishable by 2030 in at least 50% of models and by 2032 in at least 75%, assuming records begin in 2015. Shifting the record start to 2025 delays emergence by only a few years, confirming that approximately a decade of observations suffices to detect scenario divergence.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.21203/rs.3.rs-11864126/v1",
+    "source": "Crossref",
+    "title": "Satellite observations of methane emissions from lit gas flares in Gulf countries",
+    "authors": [
+      "Ethan D. Kyzivat",
+      "James P. Williams",
+      "Sébastien Roche",
+      "Lulu Si",
+      "Jonathan E. Franklin",
+      "Christopher Chan Miller",
+      "Joshua Benmergui",
+      "Marvin Knapp",
+      "Maryann Sargent",
+      "Zhan Zhang",
+      "Marcus Russi",
+      "David J. Miller",
+      "Bingkun Luo",
+      "Luis Guanter",
+      "Mark Omara",
+      "Ritesh Gautam",
+      "Dustin Tingley",
+      "Steven C. Wofsy"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11864126/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-11864126/v1",
+    "abstract": "Abstract Flaring disposes of unwanted associated gas in oil and gas operations, releasing air pollutants and greenhouse gases including carbon dioxide, methane and nitrous oxide. Despite extensive satellite thermal monitoring of gas flaring, incidental methane emissions remain difficult to attribute with few studies outside of the U.S. We exploit high resolution MethaneSAT satellite observations (2024–2025) to estimate gas flaring efficiencies in six Arabian Gulf countries: Iran, Iraq, Kuwait, Oman, Saudi Arabia, and the United Arab Emirates. Iran and Iraq flare and emit the most methane. When evaluated against gas flaring rates estimated from VIIRS satellite thermal observations, Iran displays a lower destruction removal efficiency (92.5 [90.0, 96.6]%) than Iraq (98.5 [97.7, 99.5]%) and emits 12 times more methane from flares per unit energy production. In both countries, oilfields with completed flare gas reduction projects emit less than those with planned projects, highlighting some mitigation success. Based on detections from VIIRS and a new MethaneSAT flare detection product, most flared methane point sources (10 out of 12) stem from active, lit gas flares operating with low efficiency. Southern Gulf countries exhibited 10-60x less flared methane emissions per unit energy production than Iran. Our observations underscore the importance of improving flare efficiency as an option for emissions mitigation. Main Text",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
     "id": "10.12681/morf.10271",
     "source": "Crossref",
     "title": "Reframing Urban Resilience and Sustainability Policies through Artificial Intelligence",
@@ -3802,6 +4661,30 @@
     ],
     "category": "Downstream Task",
     "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.21203/rs.3.rs-11674508/v1",
+    "source": "Crossref",
+    "title": "Patient activation and associated sociodemographic and vision-related factors in people with visual impairment",
+    "authors": [
+      "Lee Jones",
+      "Doga Gulhan",
+      "Nikki Heinze",
+      "Mariya Moosajee"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11674508/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-11674508/v1",
+    "abstract": "Abstract Purpose Patient activation reflects an individual’s knowledge, skills, and confidence in managing their health and healthcare. This study examined levels of patient activation among adults with visual impairment and their associations with sociodemographic and vision-related characteristics. Methods A cross-sectional online survey was conducted between October 2024 and June 2025 among adults with self-reported visual impairment, recruited primarily through sight loss organisations and research networks in the United Kingdom and United States. Patient activation was assessed using the 13-item Patient Activation Measure (PAM-13). Associations with sociodemographic and vision-related characteristics were examined using Welch’s t-tests, Welch’s ANOVAs and Spearman’s rank correlation, with adjustment for multiple testing. Results Of 955 respondents, 921 had valid PAM scores ( M = 65.6, SD = 13.7). Most were classified at activation level 3 (50.4%) or 4 (30.6%). Lower activation was associated with greater difficulty covering living expenses ( p < .001), receiving informal caregiver support ( p = .005), and self-reported deterioration in vision during the preceding six months ( p = 0.002). PAM scores differed by geographical location ( p = .005), with higher scores among respondents from the United States than the United Kingdom. Diagnosis duration showed a small association with activation ( p = .042), without a consistent pattern across categories. Activation showed little relationship with primary eye condition, sight impairment registration status, sex or ethnicity. Conclusions Patient activation was generally high among respondents with visual impairment, but lower activation was associated with indicators of financial difficulty, informal care needs, and recent self-reported changes in vision. These findings suggest that patients’ current circumstances and support needs may be more relevant to activation than their underlying eye condition alone. Assessing patient activation may help identify individuals who could benefit from more personalised support throughout their eye care journey.",
+    "topics": [
+      "Geospatial AI",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"visual geo-localization\""
   },
   {
     "id": "https://openalex.org/W7117112910",
@@ -3827,6 +4710,28 @@
     ],
     "category": "Downstream Task",
     "query": "\"geographic foundation model\""
+  },
+  {
+    "id": "10.1007/s13534-026-00632-6",
+    "source": "Crossref",
+    "title": "Multimodal interfac​e design principles for assistive navigation for people with visual impairments",
+    "authors": [
+      "Anna Gelencsér-Horváth",
+      "Kristóf Karacs"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Biomedical Engineering Letters",
+    "url": "https://doi.org/10.1007/s13534-026-00632-6",
+    "pdf_url": "",
+    "doi": "10.1007/s13534-026-00632-6",
+    "abstract": "Abstract The effectiveness of visual assistive devices for visually impaired users depends not only on sensing and processing, but also on carefully designed input and output interfaces, since the final navigational action remains with the human user rather than the device itself. This paper examines visual assistive technology as a coupled human–device system. For input interfaces, we distinguish environment-to-device sensing—RGB cameras, depth sensors, LiDAR, and inertial measurements—from user-to-device interaction, which allows the system to be guided, queried, or constrained. For output interfaces, we consider speech, non-verbal audio, and haptic cues as device-to-user feedback supporting action, interpretation, mental representation, and decision-making. We synthesize six feedback design principles from adjacent safety-critical domains, formulate them as ordinal scales, and compare four major commercial assistive systems, revealing consistent gaps in safety-first prioritization and reliability cues. As a case study, we decompose Cybathlon vision assistance tasks into four perceptual variables—appearance, spatial layout, target localization, and heading—which turns sensor ​​​​and modality selection into a procedure for extracting action-relevant information​: identify the required variables, obtain each with an estimator, and map and convey them effectively. Our findings support a task-adaptive design principle: systems should communicate only the information required for effective action, if needed on demand, rather than describing the entire scene.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"visual geo-localization\""
   },
   {
     "id": "10.20944/preprints202612.0380.v1",
@@ -3974,6 +4879,56 @@
     "query": "\"spatial intelligence\" remote sensing"
   },
   {
+    "id": "10.3390/met16121348",
+    "source": "Crossref",
+    "title": "Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review",
+    "authors": [
+      "Chunxia Zhou",
+      "Liuyang Zhang",
+      "Cunzhan Fu",
+      "Xin Wang",
+      "Peter K. Liaw"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Metals",
+    "url": "https://doi.org/10.3390/met16121348",
+    "pdf_url": "",
+    "doi": "10.3390/met16121348",
+    "abstract": "Copper-conductor and solder-joint defects in printed circuit boards (PCBs) and printed circuit board assemblies (PCBAs) require different inspection evidence. This structured narrative review draws on database searches, documented initial screening, and targeted source verification to link defect features, sensing methods, model outputs, and validation endpoints to manufacturing decisions. Copper breaks and bridges require sufficient spatial detail and a layout reference. Optical views and three-dimensional imaging support assessment of accessible solder geometry, while concealed features may require X-ray imaging. Bounding boxes locate candidates, and segmentation masks delineate regions for calibrated measurement. Electrical continuity, joint strength, and durability require independent tests. Reliable deployment requires tests on held-out physical units and, for transfer claims, on held-out products or lines. Evaluation should report confidence calibration, class-specific misses and false calls, escapes estimated from independent checks of accepted units, review workload, and end-to-end inspection time. Predictions are tested against prespecified outcomes; selective inspection is evaluated by coverage, cycle time, and verified misses; and applied setting changes are evaluated by comparing measurements on affected units with a baseline. The mapped factory trials measured printing outcomes. Final joint quality and sustained production feedback require separate verification.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"visual geo-localization\""
+  },
+  {
+    "id": "10.32362/2500-316x-2026-14-6-70-89",
+    "source": "Crossref",
+    "title": "Integration of inertial and satellite navigation systems under conditions of unstable satellite signal reception",
+    "authors": [
+      "Vasily V. Nikitin",
+      "Saygid U. Uvaysov",
+      "Konstantin V. Shishakov"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Russian Technological Journal",
+    "url": "https://doi.org/10.32362/2500-316x-2026-14-6-70-89",
+    "pdf_url": "",
+    "doi": "10.32362/2500-316x-2026-14-6-70-89",
+    "abstract": "Objectives. The work is aimed at developing and analyzing an algorithm for integrating inertial (INS) and satellite (GNSS) navigation data adapted for use with two-wheeled vehicles. The algorithm should ensure continuous and accurate positioning in conditions typical for the operation of two-wheeled vehicles, including periodic deterioration or complete loss of the satellite signal. Special emphasis is placed on checking the system’s resistance to intentional and unintentional signal anomalies, which is crucial for ensuring the accuracy of the coordinates transmitted by the emergency call device in the event of an accident. Methods. The study conducted field tests using a comprehensive experimental stand, into which the proposed algorithm for navigation and integrity control was integrated. The developed software was used to perform a full cycle of navigation information processing in the device: synchronization of data streams from sensors, implementation of the extended Kalman filter algorithm for integrating INS and GNSS readings, as well as implementation of a zero-velocity detector for periodic correction of accumulated error when the vehicle stops. A key feature of the software consists in its integrity control modules, which ensure the consistency of the information received and processed by the device. Results. Testing the device on a two-wheeled vehicle confirmed the high efficiency of the algorithm. The experiment demonstrated accurate vehicle positioning even when the satellite signal is periodically lost. The algorithm also exhibited reliable operation in the presence of intentional interference. Conclusions. The experiment confirmed the feasibility of positioning a two-wheeled vehicle with unreliable GNSS signals using the proposed algorithm. Integration with INS and odometer minimizes accumulated errors, while a signal integrity verification system prevents false location detection in case of anomalies and spoofing. This forms a fault-tolerant navigation core, which is crucial for reliable transmission of the emergency call device’s coordinates in an emergency.",
+    "topics": [
+      "Remote Sensing",
+      "Urban",
+      "Disaster"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
     "id": "10.17485/ijst/v19i42.1305",
     "source": "Crossref",
     "title": "Integrated Satellite Remote Sensing and Agentic Retrieval-Augmented Generation Framework for Automated EUDR Compliance Monitoring",
@@ -4025,6 +4980,84 @@
     "query": "\"vision-language\" \"remote sensing\""
   },
   {
+    "id": "10.3390/app162312047",
+    "source": "Crossref",
+    "title": "Image-to-Map Absolute Visual Localization for UAVs: A Review of Advances and Approaches",
+    "authors": [
+      "Piotr Pawłowski",
+      "Zbigniew Piotrowski"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Applied Sciences",
+    "url": "https://doi.org/10.3390/app162312047",
+    "pdf_url": "",
+    "doi": "10.3390/app162312047",
+    "abstract": "This review analyzes image-to-map absolute Visual Localization (ItM AVL), focusing on how onboard imagery is matched to onboard reference maps to recover global position or pose. Representative solutions published since 2014 are examined at the pipeline level and analyzed within a three-axis Design Space covering Viewpoint Assumptions, Computational Approach, and integration with Relative Visual Localization (RVL). The analysis shows that ItM AVL has reached meter-level accuracy in many practical settings, while RVL integration improves trajectory consistency and supports long-range operation. Recent research is dominated by DL-enhanced systems, in which learned image representations, feature extraction, matching, and similarity prediction complement geometric estimation. Hierarchical coarse-to-fine pipelines have emerged as a common design pattern. However, comparison remains limited by custom datasets, heterogeneous experimental conditions, and inconsistent reporting. Future progress should therefore focus on standardized benchmarking, robustness to multiple environmental and appearance variations, multimodal reference data, and hybrid architectures that exploit deep learning primarily for perception while retaining interpretable geometric state estimation.",
+    "topics": [
+      "Vision-Language",
+      "Prediction",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1088/1361-6501/aeca6b",
+    "source": "Crossref",
+    "title": "HiGuard-LVIG: Hierarchical dynamic-interference suppression for LiDAR-visual-inertial-GNSS pose estimation",
+    "authors": [
+      "Jiaping Li",
+      "Wenfeng Fan",
+      "Yaolei Lyu",
+      "Feng Liu",
+      "Lihong Duan",
+      "Wei Quan"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Measurement Science and Technology",
+    "url": "https://doi.org/10.1088/1361-6501/aeca6b",
+    "pdf_url": "",
+    "doi": "10.1088/1361-6501/aeca6b",
+    "abstract": "Abstract Multi-sensor fusion navigation can provide more robust pose estimation than a single sensor by combining complementary camera, light detection and ranging (LiDAR), inertial measurement unit (IMU), and global navigation satellite system (GNSS) measurements. However, visual feature tracks and LiDAR point-to-plane constraints are easily disturbed by moving objects in urban scenes, which may introduce biased relative pose estimates. This study proposes HiGuard-LVIG, a hierarchically guarded LiDAR--visual--inertial--GNSS (LVIG) estimator for dynamic-interference suppression. The method combines multi-frame LiDAR static-confidence estimation, IMU-based stationary-state protection, and residual-level robust sliding-window optimization. Experiments on a self-collected dynamic dataset and the public i2Nav-Robot dataset show that HiGuard-LVIG improves accuracy and robustness over representative LVIG configurations. On the self-collected sequence, the root mean square error (RMSE) of absolute translation error (ATE) is reduced from 2.5386 m to 0.1144 m compared with the strongest complete baseline. On eight applicable i2Nav-Robot sequences, relative to the strongest competing average result, the average ATE RMSE and absolute rotation error (ARE) RMSE are reduced by 65.9% and 63.6%, respectively. These results demonstrate that the proposed hierarchical protection effectively suppresses dynamic interference in LVIG pose estimation.",
+    "topics": [
+      "Remote Sensing",
+      "Urban",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"visual geo-localization\""
+  },
+  {
+    "id": "10.1007/s10661-026-16255-4",
+    "source": "Crossref",
+    "title": "From detection to insights: remote sensing and emerging sensors for invasive alien plant mapping",
+    "authors": [
+      "Nuno Mouta",
+      "Patrícia Correia-Pinto",
+      "João F. Gonçalves",
+      "Joaquim M. Alonso",
+      "João A. Cabral",
+      "Joana R. Vicente"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Environmental Monitoring and Assessment",
+    "url": "https://doi.org/10.1007/s10661-026-16255-4",
+    "pdf_url": "",
+    "doi": "10.1007/s10661-026-16255-4",
+    "abstract": "",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"vision-language\" \"remote sensing\""
+  },
+  {
     "id": "https://openalex.org/W7242349199",
     "source": "OpenAlex",
     "title": "From Action to Intention: Deep Learning for Pedestrian Behavior Understanding in Autonomous Driving",
@@ -4046,6 +5079,33 @@
     ],
     "category": "Downstream Task",
     "query": "\"geographic foundation model\""
+  },
+  {
+    "id": "10.31223/x58g13",
+    "source": "Crossref",
+    "title": "First Assessment of IRIDE's Hawk for Earth Observation Multispectral Constellation",
+    "authors": [
+      "Gherardo Chirici",
+      "Costanza Borghi",
+      "Alessandro Montaghi",
+      "Giovanni D'Amico",
+      "Giancarlo Papitto",
+      "Matteo Ottoveggio",
+      "Elia Vangi"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.31223/x58g13",
+    "pdf_url": "",
+    "doi": "10.31223/x58g13",
+    "abstract": "Small-satellite constellations provide Earth Observation images with fine spatial resolution and frequent revisits, but operational use requires documenting their radiometric, geometric, and temporal quality. This paper presents the first assessment of the first eight Hawk for Earth Observation (HEO) multispectral satellites of IRIDE, the Italian national Earth Observation programme, using images acquired over Italy (they represent the 62% of the images acquired globally) from May to August 2026. The eight HEO satellites analysed acquire 2.5 m panchromatic, visible and near-infrared bands and 5 m red-edge bands, nominally almost identical to those of Sentinel-2. We analysed 6,983 IRIDE images and the metadata of 83,774 PlanetScope and 5,408 Sentinel-2 images used as a reference of known quality and characteristics. The median revisit of IRIDE was 11 days, against 1 day for PlanetScope and 2 days for Sentinel-2, and the area acquired per day was 58 and 52 times lower. Although seven of the eight IRIDE satellites acquire about 2.5 hours later than Sentinel-2 (and PlanetScope), the correlation with the top-of-atmosphere reflectance of Sentinel-2 remained high (median r = 0.91-0.98 in the red band), but with systematic differences among the IRIDE satellites. The planimetric displacement of IRIDE images had a median of 9.6 m (CE90 of 28.5 m), with substantial differences among the satellites. IRIDE, especially once the full constellation of 25 satellites is operational, can therefore complement existing missions where fine spatial resolution is needed. Radiometric cross-calibration, geometric correction, cloud detection and screening of defective images are priorities for operational use.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" pretraining"
   },
   {
     "id": "10.21203/rs.3.rs-11539341/v1",
@@ -4075,6 +5135,158 @@
     "query": "\"spatial intelligence\" remote sensing"
   },
   {
+    "id": "10.3390/electronics15235705",
+    "source": "Crossref",
+    "title": "FSTNet: Frequency–Spatial–Temporal Network for Remote Sensing Change Detection",
+    "authors": [
+      "Hengzhou Ye",
+      "Peikang Tang",
+      "Jincheng Tang",
+      "Haoxiang Wen",
+      "Guiju Yang"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Electronics",
+    "url": "https://doi.org/10.3390/electronics15235705",
+    "pdf_url": "",
+    "doi": "10.3390/electronics15235705",
+    "abstract": "Remote sensing change detection (RSCD) plays a vital role in environmental monitoring and urban planning. Nevertheless, it still faces practical challenges such as pseudo-changes caused by illumination and seasonal variations, loss of multi-scale features, and high computational complexity of models. To address these issues, this paper proposes FSTNet, an efficient change detection network that integrates frequency-domain enhancement with spatio-temporal features. The method constructs a frequency-domain enhancement module based on the Discrete Cosine Transform (DCT) to enhance the extraction of change-sensitive frequency components. Furthermore, a temporal feature fusion module with a cross-temporal gating mechanism is designed to suppress irrelevant changes in the evaluated benchmarks. Moreover, a cross-scale attention-based spatial feature fusion module is adopted to recover detailed information and improve boundary consistency. To reduce computational overhead, depthwise separable convolutions are extensively employed, achieving collaborative optimization of multi-dimensional features across the frequency, spatial, and temporal domains. Experimental results on three public datasets, WHU-CD, CLCD, and LEVIR-CD, show that FSTNet obtains the best F1-score and IoU on the within-scene split of WHU-CD (83.50% and 74.55%) and LEVIR-CD (93.63% and 88.57%), and the best Recall and F1-score on CLCD (85.92% and 79.47%), with a slightly lower overall accuracy than DDLNet on CLCD. With 12.23M parameters and 4.80G FLOPs, the model has the lowest FLOPs among the compared methods that exceed 93% F1-score on LEVIR-CD, whereas SNUNet (12.03M) and BIT (11.89M) have fewer parameters, indicating a favorable accuracy–efficiency trade-off rather than a uniform advantage on every metric.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Ecology",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.3390/s26237665",
+    "source": "Crossref",
+    "title": "FSL-DETR: An Enhanced RT-DETR Framework for Object Detection in Optical Remote Sensing Images",
+    "authors": [
+      "Yudi Huang",
+      "Tao Chen"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Sensors",
+    "url": "https://doi.org/10.3390/s26237665",
+    "pdf_url": "",
+    "doi": "10.3390/s26237665",
+    "abstract": "Weak object features, uneven training exposure, and uncertain boundaries hinder detection in optical remote sensing imagery. We propose FSL-DETR, an RT-DETR framework that combines feature calibration (F), selective augmentation (S), and optional two-view localization refinement (L). AIFI-Residual couples channel weighting with a separate spatial map for each channel through a learnable residual gate. Scale/Class-Aware Copy–Paste (SACP) combines donor-scale screening, dataset-specific class preferences, and constrained placement. Localization-Aware Mirror Refinement (LAMR) fuses aligned predictions from original and horizontally flipped views using shared detector weights. On DIOR, FSL-DETR achieves 0.5858 AP50:95, improving APs, AP75, and AP50:95 over RT-DETR-L by 2.76, 6.13, and 4.41 percentage points, respectively. The single-view configuration gains 3.75 AP50:95 points with 2565 additional parameters. SACP outperforms random Copy–Paste at the same added-image budget. FSL-DETR also improves aggregate AP50:95 by 1.83 points on RSOD and 3.56 points on NWPU-VHR-10. Small-object AP decreases on NWPU-VHR-10, indicating that scale-specific performance depends on the dataset.",
+    "topics": [
+      "Segmentation",
+      "Detection",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.22541/essoar.15013377/v1",
+    "source": "Crossref",
+    "title": "Evaluating Earth Observation Models: Sensitivity of Zero-Shot Land-Cover Mapping toReference Product Selection",
+    "authors": [
+      "Olena Kavats",
+      "Oleksandr Honcharov",
+      "Viktoria Hnatushenko"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.22541/essoar.15013377/v1",
+    "pdf_url": "",
+    "doi": "10.22541/essoar.15013377/v1",
+    "abstract": "Training-free segmentation of Sentinel-2 imagery, followed by vision-language model labeling, promises land-cover mapping without annotated training data. Its evaluation, however, usually treats a single global land-cover product as ground truth. We compared three widely used products (ESA WorldCover 2021, Esri Annual LULC, and GLC_FCS30D) on 77-80 Sentinel-2 scenes, resampled to a common 20 m grid and harmonized to six classes, and found that how well they agree depends strongly on how the score is computed. Macro mIoU over the classes present in the reference product gives 0.400-0.414 across the three 2021 pairs, and simply swapping which product plays the reference role moves a pair by up to 0.062. A symmetric convention over the union of present classes gives 0.327-0.383 on the same rasters, while pooling pixels across scenes before averaging over a fixed six classes gives 0.650-0.720. The same pair of maps can therefore agree at 0.33 or at 0.72 without a single pixel changing. The gap is mostly rare classes: averaging over classes weights a class covering a fraction of a percent like forest covering half the scene, while pooling pixels first lets it vanish. This is not an artifact of how we grouped the classes: under three alternative harmonizations the per-pair gap between the symmetric and pooled conventions stays between 0.20 and 0.36, narrowing only under a coarse four-class scheme, as the rare-class weighting predicts. Masking out class-boundary pixels raises agreement under every convention we tested (0.383 to 0.527 for one pair), which points at sub-pixel mixing at 20 m as a major source of the disagreement. Esri and GLC_FCS30D agree equally well in 2022 (delta +0.0004, CI [-0.0053, +0.0062]). Product disagreement also predicts where oracle-assigned training-free segmentations appear to fail (Kendall tau -0.58 to -0.63, directional covariate). For comparison, confirmed broad gains of improved training-free segmenters on these same scenes are around 0.01-0.02 mIoU, more than ten times smaller than the convention-induced spread. We therefore recommend: state reference role, class support, spatial unit and aggregation with every score; use at least two reference maps; and treat any improvement smaller than the spread these choices produce as unmeasured rather than real.",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
+    "id": "10.1177/03019233261496334",
+    "source": "Crossref",
+    "title": "Estimation of scrap steel composition for electric arc furnace charging based on image analysis",
+    "authors": [
+      "Jihu Yin",
+      "Pengcheng Xiao",
+      "Bixia Zhang",
+      "Liguang Zhu"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Ironmaking &amp; Steelmaking: Processes, Products and Applications",
+    "url": "https://doi.org/10.1177/03019233261496334",
+    "pdf_url": "",
+    "doi": "10.1177/03019233261496334",
+    "abstract": "Scrap steel is an important low-carbon raw material for electric arc furnace (EAF) steelmaking, but its heterogeneous composition and complex stacking conditions make rapid composition estimation challenging. This study proposes an image-based framework for estimating scrap steel composition. An improved UNet model, termed AFRB-UNet, integrates atrous spatial pyramid pooling, a fusion attention mechanism, and residual blocks to segment different scrap types. Visual features extracted from the segmentation results are then used to estimate elemental composition through regression. Experimental results show that AFRB-UNet achieves a mean intersection-over-union of 93.22%, mean pixel accuracy of 96.61%, and overall accuracy of 98.49%. Bayesian Ridge regression outperforms the comparative methods in composition estimation. The proposed framework demonstrates the feasibility of predicting scrap steel elemental content from image features under laboratory conditions simulating EAF charging, providing a basis for future intelligent scrap batching.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.3390/jmse14232350",
+    "source": "Crossref",
+    "title": "Dominant Source Identification in the Propagation of Upper-Ocean Observation Uncertainty to Underwater Detection Performance: A Differentiable End-to-End Framework",
+    "authors": [
+      "Shuangxin Wang",
+      "Zhen Yang",
+      "Xinmin Han"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Journal of Marine Science and Engineering",
+    "url": "https://doi.org/10.3390/jmse14232350",
+    "pdf_url": "",
+    "doi": "10.3390/jmse14232350",
+    "abstract": "Underwater detection performance is constrained by ocean observation uncertainties that propagate nonlinearly through sound speed profile (SSP) inversion, acoustic transmission-loss (TL) prediction, and sonar performance estimation. We develop a differentiable end-to-end framework that traces upper-ocean observation uncertainty through SSP inversion, acoustic propagation, and passive sonar detection probability (Pd), enabling a quantitative ranking of uncertainty sources under a stated observation-error budget. The framework comprises a Bayesian deep ensemble for SSP inversion, a physics-constrained Fourier neural operator for acoustic propagation, and an analytic sonar-equation module, all implemented in PyTorch 2.3 with automatic differentiation. Applied to the eddy-active northern South China Sea using the SCSORA reanalysis and validated against independent glider observations, Saltelli pick-freeze first-order indices show that satellite SST observation uncertainty is the leading source of detection-performance uncertainty in the studied deep-water cases, conditional on the upper-200 m water column and the fixed below-200 m profile: in the baseline prior, S1,SST ≈ 0.44–0.57 and S1,acoustic ≈ 0.15–0.23 across 100 Hz–1 kHz. When the acoustic structural-error prior standard deviation is enlarged to the conventional 8–9 dB TL-uncertainty range (σ = 9 dB), the SST and acoustic indices are statistically indistinguishable (0.36 vs. 0.35; difference 0.01, within estimator precision ±0.02–0.03 and bootstrap CIs about ±0.03), so the two contribute comparably at that setting. Exact Shapley effects coincide with the Saltelli first-order indices within ±0.01; total-order indices are close to the first-order values, indicating a near-additive decomposition within the tested configurations. A paired bootstrap test of a ranking-stability cross-training experiment indicates a small but statistically detectable sensitivity of the SST index to the training configuration (ΔS1 = 0.052; 95% CI [0.018, 0.086]), which does not alter the top rank. In shallow-shelf environments, seabed geoacoustic uncertainty prevails (S1,seabed ≈ 0.45). The framework operates on publicly available data and provides a quantitative basis for prioritizing environmental-observation resources in naval environmental support. The main limitations, including the absence of independent winter glider observations, the fixed below-200 m profile in deep water, and the satellite-to-inversion chain not including in situ profiling, are discussed in Section Limitations and Scope.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
+    "id": "10.21203/rs.3.rs-10923312/v1",
+    "source": "Crossref",
+    "title": "Data-driven multiscale spline-based modeling of neuronal dynamics under partial observation: forward prediction and inverse current reconstruction",
+    "authors": [
+      "Alexander Gonzalez Medina",
+      "Nestor Roqueiro",
+      "Cristian H. De Angelo"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-10923312/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-10923312/v1",
+    "abstract": "Abstract Empirical modeling of neuronal dynamics using single-layer architectures constructed from libraries of predefined, localized, compactly supported nonlinear functions provides an attractive alternative to more general neural architectures, as it enables nonlinear relationships to be represented while retaining linear dependence on the trainable parameters. However, when these representations are extended to multiple variables through tensor products, the number of candidate functions can grow rapidly with the dimension of the input vector. This limitation becomes particularly relevant under partial state observation, where incorporating delay coordinates of the measured signal may be necessary to represent the influence of unobserved variables or to address inverse problems involving input inference. This work proposes a multiscale library of localized functions generated from a quadratic spline prototype and locally normalized over nested grids, together with a data-driven selection strategy. Candidate functions are assessed according to two complementary criteria based, respectively, on their activation energy along the training trajectories and their participation in regions where the voltage exhibits pronounced dynamic variations. The proposed approach preserves localization, multiscale representation, and linearity with respect to the parameters while seeking to reduce the effective library size and the associated memory requirements. The methodology is evaluated on the Morris--Lecar and FitzHugh--Nagumo--Rinzel models considering two complementary tasks: forward modeling and inverse modeling. In the forward problem, the applied current and delayed voltage samples are used to predict voltage evolution, considering both one-step prediction and recursive free-run prediction. In the inverse problem, the applied current is reconstructed exclusively from a single observed voltage trace. Performance is assessed jointly in terms of predictive accuracy, library size, and memory requirements. The results show that the proposed strategy yields substantially reduced libraries while retaining, for the cases studied, high predictive capability, thereby extending its applicability to problems requiring higher-dimensional temporal embeddings.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
     "id": "10.61784/ejst3174",
     "source": "Crossref",
     "title": "DAMS-NET: A DYNAMIC ADAPTIVE MULTIMODAL SENTIMENT ANALYSIS MODEL FOR MODAL MISSING SCENES",
@@ -4095,6 +5307,33 @@
     ],
     "category": "Downstream Task",
     "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.1088/1361-6463/aeca5e",
+    "source": "Crossref",
+    "title": "Broadband Optically Transparent Absorbers for RCS Reduction of Satellite Solar Panels",
+    "authors": [
+      "Shengke Jiang",
+      "Zishan Chen",
+      "Yunfei Xia",
+      "Yixin Weng",
+      "Zhuo Cheng",
+      "Zhaowang Cao",
+      "Ling Miao",
+      "Jianjun Jiang"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Journal of Physics D: Applied Physics",
+    "url": "https://doi.org/10.1088/1361-6463/aeca5e",
+    "pdf_url": "",
+    "doi": "10.1088/1361-6463/aeca5e",
+    "abstract": "Abstract Solar panels are among the dominant scattering contributors of a satellite, and their large radar cross section (RCS) significantly compromises satellite survivability against radar detection. This letter proposes a three-layer optically transparent absorber with the indium tin oxide (ITO) film for RCS reduction. The design is based on multilayer impedance-matching theory, in which the influence of the frequency-selective surface (FSS) on optical transmittance is jointly taken into account, and the electromagnetic loss field distributions are presented. The fabricated prototype exhibits a −10 dB absorption bandwidth from 3.1–19.55 GHz (145.3%) with a thickness of 8.375 mm (0.086λ_L) and an optical transmittance of 74.14%. The good agreement between simulated and measured results demonstrates a practical approach for reducing the RCS of satellite solar panels while preserving their photovoltaic functionality.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
   },
   {
     "id": "10.21203/rs.3.rs-11041285/v1",
@@ -4119,6 +5358,33 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.71252/2177-34912026730027",
+    "source": "Crossref",
+    "title": "Assessing the effect of using stored spray solutions in weed control efficacy by remote sensing",
+    "authors": [
+      "Cleyton Batista de Alvarenga",
+      "Dalton Luiz Benz",
+      "Edson Aparecido dos Santos",
+      "George Deroco Martins",
+      "Paula Cristina Natalino Rinaldi",
+      "Jair Rocha do Prado",
+      "João Paulo Arantes Rodrigues da Cunha"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Revista Ceres",
+    "url": "https://doi.org/10.71252/2177-34912026730027",
+    "pdf_url": "",
+    "doi": "10.71252/2177-34912026730027",
+    "abstract": "The preparation and handling of herbicide spray mixtures, encompassing aspects like storage time and efficacy assessment methods, presents significant challenges in Brazilian agriculture. This study aimed to evaluate the impact of storage duration on the efficacy of spray mixtures containing dicamba and glyphosate, assessed through both remote sensing and conventional visual methods. The experiment was conducted in a randomized block design with four replicates, in a split-split-plot arrangement in time (4 × 8 × 7). Main plots received the four spray mixtures, subplots received the eight storage periods, and sub-subplots corresponded to the seven assessment times, evaluated as repeated measures. Results indicated that glyphosate and dicamba spray mixtures maintained their herbicide efficacy even after being stored for up to 28 days. While efficacy varied across the tested rate, one specific combination (1.400 g ha-1 glyphosate + 624 g ha-1 dicamba) consistently provided the highest weed control. The peak efficacy of the glyphosate and dicamba mixture was observed at approximately fourteen days after application. Furthermore, the Normalized Difference Vegetation Index (NDVI) proved advantageous by providing earlier detection of new weed emergence compared to visual assessment.",
+    "topics": [
+      "Remote Sensing",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"vision-language\" \"remote sensing\""
   },
   {
     "id": "10.21203/rs.3.rs-11097632/v1",
@@ -4274,6 +5540,58 @@
     ],
     "category": "Downstream Task",
     "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.3390/en19235910",
+    "source": "Crossref",
+    "title": "A UHF Gen2 RFID System for Tag Localization and Augmented-Reality Visualization",
+    "authors": [
+      "Przemyslaw Mazurek",
+      "Wojciech Chlewicki",
+      "Maciej Bystranowski",
+      "Dominik Pluta",
+      "Kamil Wichrowski",
+      "Jarosław Fastowicz"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Energies",
+    "url": "https://doi.org/10.3390/en19235910",
+    "pdf_url": "",
+    "doi": "10.3390/en19235910",
+    "abstract": "This paper introduces a novel prototype system leveraging Augmented Reality (AR) to fuse real-time camera imagery with spatial radio data obtained from localizing UHF Gen2 RFID tags in Battery-Assisted Passive (BAP) mode using DoA (Direction of Arrival). By applying the MUSIC algorithm to the tag’s backscatter signal (868 MHz UHF band), the system overcomes the critical challenge of extracting precise spatial information from inherently weak signals—a direct consequence of the tag’s radio circuitry relying solely on energy harvested from the interrogator’s antenna. To achieve this, we present the architecture of a coherent receiver utilizing two Software Defined Radio (SDR) modules in a 2 × 2 MIMO receive antenna configuration (obtained inter-channel phase drift over time: RMS = 2.27°, max drift = 5.97°, 10 MSps), paired with a dedicated BAP tag (EM4325) test setup (BLF = 640 kHz, Miller-8) featuring a microcontroller interface. Advanced digital signal processing algorithms tailored for weak backscatter signals are detailed and validated through exemplary measurement results. The backscatter signal from the tag was obtained using a partially cooperative RFID illuminator—an RFID interrogator—located next to the MIMO Rx antenna. To simplify calibration and registration, a camera positioned in the center (along the axis) of the MIMO antenna was used. Furthermore, system constraints in range and spatial resolution (best results for distances <180 cm, with the detection threshold set at 90% of the MUSIC algorithm’s maximum value) were evaluated. The article outlines the technical limitations of the current solution, as well as potential techniques for improving its parameters and functionality. Monitoring hydrogen infrastructure is one example of a potential application for the system.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/s26237673",
+    "source": "Crossref",
+    "title": "3F-CALIB: Initial-Pose-Free Camera–LiDAR Calibration via Local Visual Geometry",
+    "authors": [
+      "Jiaqi Liu",
+      "Weikai Wang",
+      "Yonghua Li",
+      "Fusong Wei",
+      "Jianming Wei"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "venue": "Sensors",
+    "url": "https://doi.org/10.3390/s26237673",
+    "pdf_url": "",
+    "doi": "10.3390/s26237673",
+    "abstract": "Camera–LiDAR extrinsic calibration establishes spatial alignment between visual and range measurements in vehicle sensing systems. We present 3F-CALIB, a targetless camera–LiDAR calibration pipeline that estimates extrinsics from a single image–scan pair without a user-supplied initial pose or calibration-specific training. Fixed pretrained models generate local visual geometry for registration against progressively reduced LiDAR regions. Pixel–point remapping associates image pixels with measured LiDAR coordinates, and RANSAC-PnP estimates the LiDAR-to-camera extrinsics using calibrated intrinsics scaled to the image resolution. Experiments on nuScenes and a self-collected dataset compare 3F-CALIB with Calib Anything under seven initialization settings. On 1967 matched nuScenes observations, the median and mean geodesic rotation errors were 8.411∘ and 46.347∘, respectively, with approximately one quarter of observations having rotation errors of 86.0∘ or greater. The corresponding translation error norms had a median of 1.042m and a mean of 3.096m. In a separate experiment on 205 front-camera observations, the 75th percentile of the within-frame rotation difference was 146.16∘. Although some estimates differ substantially from the reference pose and estimates for the same frame can vary considerably across runs, the method can still provide a coarse pose estimate without a user-supplied initial extrinsic estimate.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"visual geo-localization\""
   },
   {
     "id": "10.1126/sciadv.aek3615",
@@ -9512,6 +10830,38 @@
     ],
     "category": "Benchmark",
     "query": "\"satellite\" \"vision-language\""
+  },
+  {
+    "id": "2612.04607v1",
+    "source": "arXiv",
+    "title": "Variable stars in Local Group galaxies VIII. A new look into the dSph galaxy Canes Venatici I",
+    "authors": [
+      "P. J. Pérez-García",
+      "M. Monelli",
+      "M. Marengo",
+      "C. E. Martínez-Vázquez",
+      "P. B. Stetson",
+      "M. Sánchez-Benavente",
+      "C. Gallart",
+      "G. Bono",
+      "S. Cassisi",
+      "G. Fiorentino",
+      "M. Dall'Ora",
+      "J. P. Mullen"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.04607v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04607v1",
+    "doi": "10.1051/0004-6361/202662365",
+    "abstract": "Canes Venatici I (CVnI) is a distant dwarf spheroidal galaxy (dSph) satellite of the Milky Way (MW). Recent estimates of its size and luminosity suggest that it does not belong to the ultra-faint class, but rather is similar to the classical MW dSph satellites. The aim of this work is to explore the variable stars of CVnI, as unambiguous tracers for reconstructing the evolutionary and chemical characteristics of potentially old and metal-poor systems. We analyse ground-based $BVI$ wide-field images of CVnI covering the main body of the galaxy, out to 3 times r$_h$. We provide a new distance estimate based on the reddening free period-Wesenheit relation of RR Lyrae stars (RRLs). In addition, the early chemical evolution of CVnI is studied using their iron distribution, obtained by employing inverse PL relations in the I band. We have found a total of 111 variable stars. 87 are new detections, of which 82 are RRLs, one is an anomalous Cepheid (AC), one is a field star, and three were initially identified as 'peculiar'. We derived a true distance modulus of \\textit{${(m - M)_o}$} = 21.69 ${\\pm}$ 0.05 mag (218 $\\pm$ 7 kpc). We also derived a metallicity distribution of RRLs that is in substantial agreement with those derived spectroscopically from red giant branch stars (RGB) and photometrically by the star formation history (SFH). Furthermore, we analyse in detail the three newly found peculiar variable stars. We analysed various scenarios that might explain their true nature, but none of them proved sufficiently robust, so we ultimately left their classification as uncertain.",
+    "topics": [
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
   },
   {
     "id": "10.21203/rs.3.rs-9833307/v1",
@@ -63475,38 +64825,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" visual question answering"
-  },
-  {
-    "id": "https://openalex.org/W7225252662",
-    "source": "OpenAlex",
-    "title": "Variable stars in Local Group galaxies. VIII. A new look into the dSph galaxy Canes Venatici I",
-    "authors": [
-      "P. J. Pérez-García",
-      "M. Monelli",
-      "M. Marengo",
-      "Clara E. Martínez-Vázquez",
-      "Peter B. Stetson",
-      "M. Sánchez-Benavente",
-      "C. Gallart",
-      "G. Bono",
-      "S. Cassisi",
-      "G. Fiorentino",
-      "Massimo Dall’Ora",
-      "J. P. Mullen"
-    ],
-    "published": "2026-11-04",
-    "updated": "2026-11-05",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662365",
-    "pdf_url": "",
-    "doi": "10.1051/0004-6361/202662365",
-    "abstract": "Canes Venatici I (CVnI) is a distant dwarf spheroidal galaxy (dSph) satellite of the Milky Way (MW). Recent estimates of its size and luminosity suggest that it does not belong to the ultra-faint class, but rather is similar to the classical MW dSph satellites. The aim of this work is to explore the variable stars of CVnI, as unambiguous tracers for reconstructing the evolutionary and chemical characteristics of potentially old and metal-poor systems. We analyse ground-based BVI wide-field images of CVnI covering the main body of the galaxy, out to 3 times r_h. We provide a new distance estimate based on the reddening free period-Wesenheit relation of RR Lyrae stars (RRLs). In addition, the early chemical evolution of CVnI is studied using their iron distribution, obtained by employing inverse PL relations in the I band. We have found a total of 111 variable stars. 87 are new detections, of which 82 are RRLs, one is an anomalous Cepheid (AC), one is a field star, and three were initially identified as 'peculiar'. We derived a true distance modulus of = 21.69 ± 0.05 mag (218 ± 7 kpc). We also derived a metallicity distribution of RRLs that is in substantial agreement with those derived spectroscopically from red giant branch stars (RGB) and photometrically by the star formation history (SFH). Furthermore, we analyse in detail the three newly found peculiar variable stars. We analysed various scenarios that might explain their true nature, but none of them proved sufficiently robust, so we ultimately left their classification as uncertain. $ (m - M)_o $",
-    "topics": [
-      "Remote Sensing",
-      "Urban"
-    ],
-    "category": "Downstream Task",
-    "query": "\"ground to satellite\" image"
   },
   {
     "id": "https://openalex.org/W7171285523",
@@ -145370,6 +146688,32 @@
     "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
+    "id": "2609.20441v2",
+    "source": "arXiv",
+    "title": "Distilling a Geospatial Foundation Model into Compact Surface-Water Segmenters",
+    "authors": [
+      "Fabian Schmalstieg",
+      "Karsten Mueller",
+      "Wojciech Samek"
+    ],
+    "published": "2026-09-17",
+    "updated": "2026-11-18",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2609.20441v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.20441v2",
+    "doi": "",
+    "abstract": "Geospatial foundation models segment surface water accurately, but their size limits deployment on edge hardware. Therefore, we distill a 300-million-parameter Prithvi-EO-2.0 teacher, fine-tuned on the 252 hand-labeled Sen1Floods11 training images, into compact student models. The teacher labels 2,500 Sentinel-2 images around flood alerts and supervises the students via its labels and probability maps, without manual annotation. A 0.7-million-parameter EfficientViT-B0 student achieves the teacher's accuracy in water intersection over union (IoU) on WorldFloods-v2, STURM-Flood and 97 held-back WorldFloods events. Unlike prior work, we evaluate every model on four test sets from three public datasets and on two new dry-scene sets. Controlled comparisons show that teacher labels achieve human-level annotation quality for student training on the same images. The teacher's probability maps account for much of its value, and the full pipeline adds 5.7 IoU points on the held-back events over training on hand labels alone. All students, with parameter counts ranging from about 1,000 to 32.5 million, perform within 2 IoU points of the teacher on WorldFloods-v2 and STURM-Flood. On a Jetson Xavier NX, the main student runs as a 1.6-megabyte mixed 8-bit integer and 16-bit floating-point engine at 4.9 milliseconds per 512-by-512 image, and a 12,230-parameter student runs in full 8-bit integer format within 0.5 IoU points of its 32-bit version. The main student outperforms a fixed water index by 11.5 IoU points on the held-back events and raises false alarms on under 10\\% rather than 57.0\\% of water-free windows, as unattended use requires.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Geospatial AI",
+      "Flood",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geospatial foundation model\""
+  },
+  {
     "id": "https://openalex.org/W7214137198",
     "source": "OpenAlex",
     "title": "Towards Secure and Adaptive Healthcare AI: Intelligent Monitoring and Data Privacy",
@@ -221825,6 +223169,35 @@
     "query": "\"multimodal\" satellite"
   },
   {
+    "id": "2608.04106v2",
+    "source": "arXiv",
+    "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
+    "authors": [
+      "Siwei Yu",
+      "Han Guo",
+      "Zhenwei Shi",
+      "Zhengxia Zou"
+    ],
+    "published": "2026-08-04",
+    "updated": "2026-12-02",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2608.04106v2",
+    "pdf_url": "https://arxiv.org/pdf/2608.04106v2",
+    "doi": "10.1109/TPAMI.2026.3759282",
+    "abstract": "Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs may differ in acquisition time, season, viewpoint, spatial resolution, and land-cover state. The resulting large geometric offsets, partial overlap, and intrinsically unmatchable regions make direct dense correspondence prediction unreliable and inefficient. We thus reformulate dense matching as localization-and-registration: first localizing the matchable overlap and affine geometry, then refining dense residuals within the aligned frame. Based on this formulation, we propose LoRetta, a foundation model coupling matchability-aware affine localization with guided dense registration. We also introduce LEVIR-GM, a global-scale multi-temporal optical matching benchmark with dataset-native matchability labels (103K aligned, 827K augmented pairs, six continents, five years, 0.5-1024 m resolution). We further establish a unified evaluation protocol for sparse, semi-dense, and dense matchers. On LEVIR-GM, LoRetta achieves an area under the curve (AUC) of 83.3%, outperforming the strongest baseline RoMa v2 by 1.6 points, with larger percentage of correct keypoints (PCK) gains of 6.5 and 8.2 points at 1 and 2 pixels, while reducing inference latency by 47.8%. Astronaut-to-satellite and unmanned aerial vehicle (UAV)-to-satellite geolocalization and large-image registration experiments further demonstrate its transferability as a reusable geometric aligner.",
+    "topics": [
+      "Foundation Models",
+      "Geo-localization",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
     "id": "https://openalex.org/W7197053249",
     "source": "OpenAlex",
     "title": "How Usable Are Geospatial Foundation Models? A Systematic Evaluation of 89 Models",
@@ -224155,35 +225528,6 @@
     ],
     "category": "Benchmark",
     "query": "\"multimodal\" satellite"
-  },
-  {
-    "id": "2608.04106v1",
-    "source": "arXiv",
-    "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
-    "authors": [
-      "Siwei Yu",
-      "Han Guo",
-      "Zhenwei Shi",
-      "Zhengxia Zou"
-    ],
-    "published": "2026-08-04",
-    "updated": "2026-08-04",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2608.04106v1",
-    "pdf_url": "https://arxiv.org/pdf/2608.04106v1",
-    "doi": "",
-    "abstract": "Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs may differ in acquisition time, season, viewpoint, spatial resolution, and land-cover state. The resulting large geometric offsets, partial overlap, and intrinsically unmatchable regions make direct dense correspondence prediction unreliable and inefficient. We thus reformulate dense matching as localization-and-registration: first localizing the matchable overlap and affine geometry, then refining dense residuals within the aligned frame. Based on this formulation, we propose LoRetta, a foundation model coupling matchability-aware affine localization with guided dense registration. We also introduce LEVIR-GM, a global-scale multi-temporal optical matching benchmark with dataset-native matchability labels (103K aligned, 827K augmented pairs, six continents, five years, 0.5-1024 m resolution). We further establish a unified evaluation protocol for sparse, semi-dense, and dense matchers. On LEVIR-GM, LoRetta achieves an area under the curve (AUC) of 83.3%, outperforming the strongest baseline RoMa v2 by 1.6 points, with larger percentage of correct keypoints (PCK) gains of 6.5 and 8.2 points at 1 and 2 pixels, while reducing inference latency by 47.8%. Astronaut-to-satellite and unmanned aerial vehicle (UAV)-to-satellite geolocalization experiments further demonstrate its transferability as a reusable geometric aligner.",
-    "topics": [
-      "Foundation Models",
-      "Geo-localization",
-      "Prediction",
-      "Remote Sensing",
-      "Geospatial AI",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing foundation model\""
   },
   {
     "id": "2608.03826v1",
@@ -441602,6 +442946,28 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "source": "Semantic Scholar",
+    "title": "NGPS: GPS-Denied Aerial Geo-Localization and 2.5D Reconstruction via Deep Satellite Image Matching and Multi-Rate Sensor Fusion",
+    "authors": [
+      "Sanket Sharma"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+    "url": "https://www.semanticscholar.org/paper/f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "pdf_url": "https://arxiv.org/pdf/2607.18936",
+    "doi": "10.1109/IROS61738.2026.11776216",
+    "abstract": "We present NGPS (Next-Generation Positioning System), a visual geo-localization framework for high-altitude UAVs that provides GPS-free absolute positioning by matching down-facing images to georeferenced satellite imagery with deep features. The system combines (1) adaptive confidence-weighted UKF fusion, where NGPS covariance is modulated by RANSAC inlier ratio, reprojection error, and match confidence; (2) velocity-predictive kernel extraction, using VIO velocity to predict the satellite search region; and (3) an asynchronous multi-rate temporal priority queue that interleaves absolute position (1–2 Hz), VIO (10–20 Hz), and IMU (100–200 Hz) updates in chronological order. Globally optimized poses from VINS pose-graph optimization, anchored by NGPS corrections, further enable real-time 2.5D georeferenced orthomosaic reconstruction. On five flight sequences (60–150 m AGL), NGPS achieves 2.94 m position RMSE, with worst-case ATE 6.04 m at 150 m AGL and 2 m/s, yielding a 3.5× improvement over standalone monocular VIO. The system runs in real time on an NVIDIA Jetson Orin NX. Code will be open-sourced upon acceptance.",
+    "topics": [
+      "Geo-localization",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
     "id": "8548d256270e77cfa1b30421d11f5f50d8f28ff4",
     "source": "Semantic Scholar",
     "title": "Multimodal information fusion for intelligent disaster response systems",
@@ -443290,6 +444656,33 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "830946d7dbe88f6130c5ca41ff66becd91474037",
+    "source": "Semantic Scholar",
+    "title": "Ecological organisation revealed by Earth Observation foundation-model embeddings",
+    "authors": [
+      "D. Alexander",
+      "T. Waine",
+      "Simon T. Geikie",
+      "J. Harris",
+      "D. Simms"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Social Science Research Network",
+    "url": "https://www.semanticscholar.org/paper/830946d7dbe88f6130c5ca41ff66becd91474037",
+    "pdf_url": "https://doi.org/10.2139/ssrn.7287483",
+    "doi": "10.2139/ssrn.7287483",
+    "abstract": "Ecosystems are structured by continuous, multi-scale ecological gradients that are di ffi cult to represent using conventional Earth Observation (EO) approaches. Here, we investigate how the embedding spaces of EO foundation models (FMs) encode ecosystem organisation. Using 38,321 field observations from the European LUCAS survey, we show that continuous vegetation gradients emerge as coherent organisation within embedding space. Fractional woody, herbaceous, and bare ground cover align with interpretable directions in embedding space and can be recovered with strong agreement ( R 2 = 0.862, 0.768, and 0.628; MAE = 10.16, 13.96, and 8.24 pp, respectively). Beyond continuous gradients, neighbourhood analyses of woodland classes and biogeographic regions revealed coherent ecological organisation within the embedding spaces. Together, these findings indicate that local embedding-space geometry preserves ecosystem organisation beyond simple predictive recovery, with the potential to provide a common framework for understanding, monitoring and managing ecosystem organisation and change across scales.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Ecology"
+    ],
+    "category": "Foundation Model",
+    "query": "\"Earth observation foundation model\""
+  },
+  {
     "id": "21a90f810237cd69bc50365dab07434405f1ea41",
     "source": "Semantic Scholar",
     "title": "Earth Observation Foundation Models (EO-FMs): A Review of the Conditions for Transferable and Trustworthy Geospatial Representations",
@@ -443319,32 +444712,6 @@
     ],
     "category": "Foundation Model",
     "query": "\"Earth observation foundation model\""
-  },
-  {
-    "id": "69e10daa001deb369defd6e5d42df47dfd2d548a",
-    "source": "Semantic Scholar",
-    "title": "Distilling a Geospatial Foundation Model into Compact Surface-Water Segmenters",
-    "authors": [
-      "Fabian Schmalstieg",
-      "Karsten Mueller",
-      "W. Samek"
-    ],
-    "published": "2026-01-01",
-    "updated": "",
-    "venue": "",
-    "url": "https://www.semanticscholar.org/paper/69e10daa001deb369defd6e5d42df47dfd2d548a",
-    "pdf_url": "",
-    "doi": "",
-    "abstract": "Geospatial foundation models segment surface water accurately, but their size limits deployment on edge hardware. Therefore, we distill a 300-million-parameter Prithvi-EO-2.0 teacher, fine-tuned on the 252 hand-labeled Sen1Floods11 training images, into compact student models. The teacher labels 2,500 Sentinel-2 images around flood alerts and supervises the students via its labels and probability maps, without manual annotation. A 0.7-million-parameter EfficientViT-B0 student achieves the teacher's accuracy in water intersection over union (IoU) on WorldFloods-v2, STURM-Flood and 97 held-back WorldFloods events. Unlike prior work, we evaluate every model on four test sets from three public datasets and on two new dry-scene sets. Controlled comparisons show that teacher labels achieve human-level annotation quality for student training on the same images. The teacher's probability maps account for much of its value, and the full pipeline adds 5.7 IoU points on the held-back events over training on hand labels alone. All students, with parameter counts ranging from about 1,000 to 32.5 million, perform within 2 IoU points of the teacher on WorldFloods-v2 and STURM-Flood. On a Jetson Xavier NX, the main student runs as a 1.6-megabyte mixed 8-bit integer and 16-bit floating-point engine at 4.9 milliseconds per 512-by-512 image, and a 12,230-parameter student runs in full 8-bit integer format within 0.5 IoU points of its 32-bit version. The main student outperforms a fixed water index by 11.5 IoU points on the held-back events and raises false alarms on under 10\\% rather than 57.0\\% of water-free windows, as unattended use requires.",
-    "topics": [
-      "Foundation Models",
-      "Segmentation",
-      "Geospatial AI",
-      "Flood",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"geospatial foundation model\""
   },
   {
     "id": "9d16970daa0c0373a04de7e5ab232a75a19b419e",
@@ -444308,6 +445675,35 @@
     "query": "\"remote sensing\" visual question answering"
   },
   {
+    "id": "cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "source": "Semantic Scholar",
+    "title": "A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures",
+    "authors": [
+      "Timothy Agboada",
+      "Shikha V. Chandel",
+      "Yadav Raj Ghimire",
+      "L. Hashemi-Beni"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "pdf_url": "https://arxiv.org/pdf/2606.19277",
+    "doi": "10.1109/IGARSS60577.2026.11730619",
+    "abstract": "Visual Question Answering (VQA) in the Remote Sensing (RS) domain presents unique challenges due to the high resolution, multi-scale object distribution, and semantic complexity of aerial imagery. While general-domain Foundation Models have achieved remarkable success, their direct application to RS-VQA is hindered by massive domain shifts and the computationally prohibitive nature of full fine-tuning. This study presents a comparative analysis of RSAdapter, a Parameter-Efficient Fine-Tuning (PEFT) strategy, applied across three distinct Vision-Language Model (VLM) architectures: the Dual-Encoder CLIP, the Encoder-Decoder BLIP, and the Hybrid FLAVA. We introduce a unified \"architectural surgery\" pipeline that injects lightweight bottleneck adapters into the attention and MLP layers of frozen backbones, enabling rapid adaptation with less than 5% of trainable parameters. Experimental results on the high-resolution RSVQAx dataset demonstrate that while all adapted models achieve convergence, the Hybrid FLAVA architecture offers a superior balance of multimodal reasoning and retrieval capabilities compared to its unimodal counterparts. Our findings establish a new baseline for resource-efficient VQA in disaster assessment and urban monitoring.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing",
+      "Urban",
+      "Disaster",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
     "id": "8101765c78c35a4823ef94d857350b1ab12b9ddf",
     "source": "Semantic Scholar",
     "title": "A Systematic Study on Pretraining Strategies for Low-Label Remote Sensing Image Semantic Segmentation",
@@ -444810,7 +446206,7 @@
     "venue": "arXiv",
     "url": "http://arxiv.org/abs/2512.23903v2",
     "pdf_url": "https://arxiv.org/pdf/2512.23903v2",
-    "doi": "",
+    "doi": "10.1007/978-3-032-18474-0",
     "abstract": "We explore the scaling behaviors of artificial intelligence to establish practical techniques for training foundation models on high-resolution electro-optical (EO) datasets that exceed the current state-of-the-art scale by orders of magnitude. Modern multimodal machine learning (ML) applications, such as generative artificial intelligence (GenAI) systems for image captioning, search, and reasoning, depend on robust, domain-specialized encoders for non-text modalities. In natural image domains where internet-scale data is plentiful, well-established scaling laws help optimize the joint scaling of model capacity, training compute, and dataset size. Unfortunately, these relationships are much less well understood in high-value domains like remote sensing (RS). Using over a quadrillion pixels of commercial satellite EO data and MITRE's Federal AI Sandbox, we train progressively larger vision transformer (ViT) backbones, report successes and failure modes observed at peta-scale, and analyze implications for bridging domain gaps across additional RS modalities. We observe that even at this scale, performance is consistent with a data-limited regime rather than a model parameter-limited one. These practical insights are intended to inform data collection strategies, compute budgets, and optimization schedules that advance the future development of frontier scale RS foundation models.",
     "topics": [
       "Foundation Models",
@@ -444820,7 +446216,7 @@
       "Data"
     ],
     "category": "Foundation Model",
-    "query": "\"remote sensing foundation model\""
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "2512.23239v2",
@@ -461655,6 +463051,32 @@
     "query": "\"remote sensing foundation model\""
   },
   {
+    "id": "f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "source": "Semantic Scholar",
+    "title": "Redundancy-Aware Pretraining of Vision-Language Foundation Models in Remote Sensing",
+    "authors": [
+      "Mathis Jürgen Adler",
+      "Leonard W. Hackel",
+      "Gencer Sumbul",
+      "B. Demir"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "pdf_url": "https://arxiv.org/pdf/2505.11121",
+    "doi": "10.1109/IGARSS55030.2025.11243285",
+    "abstract": "The development of foundation models through pre-training of vision-language models (VLMs) has recently attracted great attention in remote sensing (RS). VLM pretraining aims to learn image and language alignments from a large number of image-text pairs. Each pretraining image is often associated with multiple captions with redundant information due to repeated or semantically similar phrases that result in increased pretraining and inference time of VLMs. To overcome this, we introduce a weighted feature aggregation (WFA) strategy for VLM pretraining in RS. Our strategy aims to extract and exploit complementary information from multiple captions per image, while reducing redundancies through feature aggregation with importance weighting. To calculate adaptive importance weights for different captions of each image, we propose two different techniques: i) non-parametric uniqueness; and ii) learning-based attention. In the first technique, importance weights are calculated based on the bilingual evaluation understudy (BLEU)-scores of the captions to emphasize unique sentences while removing the influence of repetitive sentences. In the second technique, importance weights are learned through an attention mechanism instead of relying on hand-crafted features. The effectiveness of the proposed WFA strategy with the two techniques is analyzed in terms of downstream performance on text-to-image retrieval in RS. Experimental results show that the proposed strategy enables efficient and effective pretraining of VLMs in RS. Based on the experimental analysis, we derive guidelines for the proper selection of techniques, considering downstream task requirements and resource constraints. The code of this work is publicly available at https://git.tu-berlin.de/rsim/redundacy-aware-rs-vlm.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
     "id": "3ed5b5b367e8ac68c142f87b58e29a6aeb98086f",
     "source": "Semantic Scholar",
     "title": "Recurrent Semantic Change Detection in VHR Remote Sensing Images Using Visual Foundation Models",
@@ -465544,6 +466966,34 @@
     "query": "\"vision-language\" geospatial"
   },
   {
+    "id": "015998f1dc216d1e9e950ea707093aac850cd273",
+    "source": "Semantic Scholar",
+    "title": "Geo3DVQA: Evaluating Vision-Language Models for 3D Geospatial Reasoning from Aerial Imagery",
+    "authors": [
+      "Mai Tsujimoto",
+      "Jun-Jue Wang",
+      "Weihao Xuan",
+      "Naoto Yokoya"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+    "url": "https://www.semanticscholar.org/paper/015998f1dc216d1e9e950ea707093aac850cd273",
+    "pdf_url": "https://arxiv.org/pdf/2512.07276",
+    "doi": "10.1109/WACV61042.2026.00485",
+    "abstract": "Three-dimensional geospatial analysis is critical to applications in urban planning, climate adaptation, and environmental assessment. Current methodologies depend on costly, specialized sensors (e.g., LiDAR and multispectral), which restrict global accessibility. Existing sensor-based and rule-driven methods further struggle with tasks requiring the integration of multiple 3D cues, handling diverse queries, and providing interpretable reasoning. We hereby present Geo3DVQA, a comprehensive benchmark for evaluating vision-language models (VLMs) in height-aware, 3D geospatial reasoning using RGB-only remote sensing imagery. Unlike conventional sensor-based frameworks, Geo3DVQA emphasizes realistic scenarios that integrate elevation, sky view factors, and land cover patterns. The benchmark encompasses 110k curated question–answer pairs spanning 16 task categories across three complexity levels: single-feature inference, multi-feature reasoning, and application-level spatial analysis. The evaluation of ten state-of-the-art VLMs highlights the difficulty of RGB-to-3D reasoning. GPT-4o and Gemini-2.5-Flash achieved only 28.6% and 33.0% accuracy respectively, while domain-specific fine-tuning of Qwen2.5-VL-7B achieved 49.6% (+24.8 points). These results reveal both the limitations of current VLMs and the effectiveness of domain adaptation. Geo3DVQA introduces a new frontier of challenges for scalable, accessible, and holistic 3D geospatial analysis. The dataset and code will be released upon publication at https://github.com/mm1129/Geo3DVQA.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
+  },
+  {
     "id": "731c1a7350b0283deb22057ea8d4ba8347f4a02c",
     "source": "Semantic Scholar",
     "title": "Geo-hallucination in urban analytics: What it is and why it matters",
@@ -468150,6 +469600,41 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "source": "Semantic Scholar",
+    "title": "CartoMapQA: A Fundamental Benchmark Dataset Evaluating Vision-Language Models on Cartographic Map Understanding",
+    "authors": [
+      "H. Q. Ung",
+      "Guillaume Habault",
+      "Yasutaka Nishimura",
+      "Hao Niu",
+      "R. Legaspi",
+      "Tomoki Oya",
+      "Ryoichi Kojima",
+      "Masato Taya",
+      "Chihiro Ono",
+      "Atsunori Minamikawa",
+      "Yan Liu"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "SIGSPATIAL/GIS",
+    "url": "https://www.semanticscholar.org/paper/da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3748636.3762755",
+    "doi": "10.1145/3748636.3762755",
+    "abstract": "The rise of Large Visual-Language Models (LVLMs) has unlocked new possibilities for seamlessly integrating visual and textual information. However, their ability to interpret cartographic maps remains largely unexplored. In this paper, we introduce CartoMapQA, a benchmark specifically designed to evaluate LVLMs' understanding of cartographic maps through question-answering tasks. The dataset includes over 2000 samples, each composed of a cartographic map, a question (with open-ended or multiple-choice answers), and a ground-truth answer. These tasks span key low-, mid- and high-level map interpretation skills, including symbol recognition, embedded information extraction, scale interpretation, and route-based reasoning. Our evaluation of both open-source and proprietary LVLMs reveals persistent challenges: models frequently struggle with map-specific semantics, exhibit limited geospatial reasoning, and are prone to Optical Character Recognition (OCR)-related errors. By isolating these weaknesses, CartoMapQA offers a valuable tool for guiding future improvements in LVLM architectures. Ultimately, it supports the development of models better equipped for real-world applications that depend on robust and reliable map understanding, such as navigation, geographic search, and urban planning. Our source code and data are openly available to the research community at: https://github.com/ungquanghuy-kddi/CartoMapQA.git",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
   },
   {
     "id": "5968ae5fb58f4c2e9b9731401c3a56d486d959ae",
@@ -487340,6 +488825,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "source": "Semantic Scholar",
+    "title": "FireRisk: A Remote Sensing Dataset for Fire Risk Assessment with Benchmarks Using Supervised and Self-supervised Learning",
+    "authors": [
+      "Shu-Chang Shen",
+      "Sachith Seneviratne",
+      "Xinye Wanyan",
+      "M. Kirley"
+    ],
+    "published": "2023-01-01",
+    "updated": "",
+    "venue": "International Conference on Digital Image Computing: Techniques and Applications",
+    "url": "https://www.semanticscholar.org/paper/d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "pdf_url": "https://arxiv.org/pdf/2303.07035",
+    "doi": "10.1109/DICTA60407.2023.00034",
+    "abstract": "In recent decades, wildfires have caused tremendous property losses, fatalities, and extensive damage to forest ecosystems. Inspired by the abundance of publicly available remote sensing projects and the burgeoning development of deep learning in computer vision, our research focuses on assessing fire risk using remote sensing imagery.In this work, we propose a novel remote sensing dataset, FireRisk, consisting of 7 fire risk classes with a total of 91872 labelled images for fire risk assessment. This dataset is labelled with the fire risk classes supplied by the Wildfire Hazard Potential (WHP) raster dataset [9], and remote sensing images are collected using the National Agriculture Imagery Program (NAIP) [27], a high-resolution remote sensing imagery program. On FireRisk, we present benchmark performance for supervised and self-supervised representations, with Masked Autoencoders (MAE) [16] pre-trained on ImageNet1k [8] achieving the highest classification accuracy, 65.29%.This remote sensing dataset, FireRisk, provides a new direction for fire risk assessment, and we make it publicly available on https://github.com/CharmonyShen/FireRisk.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Agriculture",
+      "Disaster",
+      "Ecology",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
     "id": "8ad7600c2f49291f8c4ed6a5119dd2fea2fc404f",
