@@ -80,6 +80,30 @@
     "query": "\"remote sensing foundation model\""
   },
   {
+    "id": "10.1007/978-3-032-47006-5_2",
+    "source": "Crossref",
+    "title": "A Hybrid Text–Emoji Based Multimodal Sarcasm Detection",
+    "authors": [
+      "Asmita Roy",
+      "Mousumi Bhattacharyya",
+      "Sadip Midya",
+      "Anupam Ghosh"
+    ],
+    "published": "2027-01-01",
+    "updated": "2026-12-12",
+    "venue": "Lecture Notes in Networks and Systems Applied Computing for Software and Smart Systems",
+    "url": "https://doi.org/10.1007/978-3-032-47006-5_2",
+    "pdf_url": "",
+    "doi": "10.1007/978-3-032-47006-5_2",
+    "abstract": "",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"multimodal\" satellite"
+  },
+  {
     "id": "10.1007/978-3-032-37985-6_5",
     "source": "Crossref",
     "title": "Patterns of Vegetation Distribution and Human Impact in the Kyrgyz Republic’s Walnut-Fruit Forests and Their Spatial and Temporal Dynamics",
@@ -4013,6 +4037,53 @@
     "query": "\"geo-localization\" satellite"
   },
   {
+    "id": "10.1145/3862739.3863320",
+    "source": "Crossref",
+    "title": "Open-Vocabulary Remote Sensing Image Segmentation With Low-frequency Noise Enhancement",
+    "authors": [
+      "Xin Niu",
+      "Ting Liu",
+      "Yingying Wu",
+      "Bing Su"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-12",
+    "venue": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863320",
+    "pdf_url": "",
+    "doi": "10.1145/3862739.3863320",
+    "abstract": "",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "10.1145/3862739.3863268",
+    "source": "Crossref",
+    "title": "Multimodal Class-Conditioned Correlation Learning for Open-Vocabulary Remote Sensing Segmentation",
+    "authors": [
+      "Jinghui Cong",
+      "Jinchun Piao"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-12",
+    "venue": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863268",
+    "pdf_url": "",
+    "doi": "10.1145/3862739.3863268",
+    "abstract": "",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
     "id": "10.17212/1994-6309-2026-28.4-162-176",
     "source": "Crossref",
     "title": "XGBoost-based machine learning model for flank wear progression in turning Inconel 718 using self-propelled rotary and conventional round tools",
@@ -4111,6 +4182,126 @@
     "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
+    "id": "10.70184/60mg1d39",
+    "source": "Crossref",
+    "title": "Digital Trademark Disputes for Indonesian MSMEs: Access Barriers and an Affordable Resolution Model",
+    "authors": [
+      "Nurhaedah Nurhaedah",
+      "Yuli Adha Hamzah"
+    ],
+    "published": "2026-12-13",
+    "updated": "2026-12-12",
+    "venue": "Vifada Assumption Journal of Law",
+    "url": "https://doi.org/10.70184/60mg1d39",
+    "pdf_url": "",
+    "doi": "10.70184/60mg1d39",
+    "abstract": "Purpose: This study examines how cost and legal knowledge barriers affect Indonesian MSMEs' access to justice in digital trademark disputes, arguing that the problem lies not in the absence of legal norms but in MSMEs' limited capability to use them. Research Design and Methodology: Employing an empirical juridical design with statutory, conceptual, and sociological approaches, the study draws on legal materials and interviews and questionnaires involving six purposively selected participants in Makassar: two MSME owners, one intellectual property official, two Commercial Court judges, and one local MSME agency official; the data were analysed qualitatively and validated through triangulation. Findings and Discussion: Interview findings indicate that the two MSME owners associated prior use with ownership and faced costs beyond official fees, while institutional participants identified evidentiary and procedural demands that make formal remedies difficult for MSMEs to use. Based on these findings, the study proposes a tiered and assisted model progressing from preventive access to platform reporting, administrative verification, and mediation or online dispute resolution, with the Commercial Court as a final safeguard; this proposed model has not yet been empirically tested. Implications: Indonesia's first-to-file system should be made substantively accessible through assisted registration, MSME-oriented verification, and integrated institutional referral. Future research should compare regions and pilot the proposed model.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.70528/ijlrp.v7.i12.2531",
+    "source": "Crossref",
+    "title": "Comparative Evaluation of Spatial, Non-Linear, and Wavelet Multiresolution Denoising on Volumetric Cardiac CT Imaging",
+    "authors": [
+      "Ketaki Sutariya"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-13",
+    "venue": "International Journal of Leading Research Publication",
+    "url": "https://doi.org/10.70528/ijlrp.v7.i12.2531",
+    "pdf_url": "",
+    "doi": "10.70528/ijlrp.v7.i12.2531",
+    "abstract": "High resolution cardiac computed tomography (CCT) gives important non-invasive anatomical imaging of the coronary arterial tree, the ventricular myocardium and the adjacent thoracic vasculatures. In contrast, contemporary low-dose protocols and physiological cardiac kinetics, however, lead to quantum mottle and beam hardening effects that have a negative impact on automated vessel segmentation and fine plaque characterization, as well as to non-stationary Poisson-Gaussian noise. An extensive comparison of four filtering paradigms is presented: Gaussian isotropic smoothing (5 × 5, σ = 1 .0), rank-order spatial median filtering (5 × 5), Contrast Limited Adaptive Histogram Equalization (CLAHE, 8 × 8 tiles, clip limit = 2.0), and multiresolution Discrete Wavelet Transform (DWT) soft-thresholding (Daubechies-1 / Haar, 3-level decomposition). The methods are tested against the standard benchmark data set PCIR_98890234[2] using 108 transaxial slices with a matrix size of 512 × 512, CT reconstruction of 16-bit and total filtered output of 432. The methods are evaluated using objective quantitative measures, structural similarity, edge conservation, and computational burden. The quantitative results show that DWT soft-threshold shrinkage achieves the best Peak Signal-to-Noise Ratio (PSNR: 48.0 dB) and Structural Similarity Index (SSIM: 0.9966), and it has a better background noise suppression ability. Median filtering provides robust edge conservation (PSNR: 42.1 dB, SSIM: 0.9880) while, CLAHE provides maximal local contrast expansion (Edge Sharpness Index: 1 .428) in the region of interest to maximize the visual detection of calcified micro-lesions with an intentional trade-off in baseline variance.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.31224/9061",
+    "source": "Crossref",
+    "title": "Uncertainty Quantification for Vision-Language-Action Models: A Survey",
+    "authors": [
+      "Yangming Lee"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "",
+    "url": "https://doi.org/10.31224/9061",
+    "pdf_url": "",
+    "doi": "10.31224/9061",
+    "abstract": "A robot that knows when it is about to fail can stop, back off or ask for help, and the field has moved fast to give vision-language-action (VLA) models this self-knowledge: we find 157 papers on their uncertainty, 115 of them from 2026, spanning calibration, conformal prediction, failure detection, world models and asking for help. Many come with guarantees, and every guarantee is earned on rollouts of one policy. Yet no VLA stays the policy it was calibrated as: it is post-trained with fine-tuning and reinforcement learning, corrected with DAgger, deployed in new scenes and retrained on data it collected itself. We map this literature along three axes (what is quantified, how it is quantified, and what the action head makes available) and audit the conditions under which every paper tested its uncertainty. Of the 117 papers that measure it, 61 test new scenes or tasks, but only 23 test it on a policy that produced none of the calibrationdata, andonly7carryanestimateacrossachangeofpolicy; there, aconformalsafety bound that holds on 84% of calibration splits holds on 42%. We show that existing methods are special cases that fix the weight between deployment and calibration data at one, and trace the failures to four shifts: action chunking, out-of-distribution deployment, post-training shift and data-collection bias. The last two are caused by the robot’s own pipeline, and their weights are computable from two records that most robot datasets discard: which checkpoint acted, and why each episode was kept. We close with a minimum reporting standard, five fields for robot datasets, and a public, extensible paper list.",
+    "topics": [
+      "Vision-Language",
+      "Prediction",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"vision-language\" \"remote sensing\""
+  },
+  {
+    "id": "10.64483/2026311043",
+    "source": "Crossref",
+    "title": "The Predictive Value of Dynamic Changes in Vital Signs During the First Hour of Emergency Department Observation for Identifying Unexpected Clinical Deterioration",
+    "authors": [
+      "Amani Zaben Mashan Alanazi",
+      "Saleh Jaber Salamah Alanazi",
+      "Nawaf Madallah Awadh Alsharari",
+      "Raed Madallah Alanazi",
+      "Yahia Nafaa Alenezi",
+      "ALI BADER ALDEEN MOHAMMED JANDALI",
+      "NAIF QUTAYSH ALI ALRUWAILI",
+      "Ahmed D. Aldhilan",
+      "Hani Saad Alanazi",
+      "EISA ALI THUNAYAN ALENAZI",
+      "Hamoud Zaki Abdullah Alanazi"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "Saudi Journal of Medicine and Public Health",
+    "url": "https://doi.org/10.64483/2026311043",
+    "pdf_url": "",
+    "doi": "10.64483/2026311043",
+    "abstract": "Background: Patients often appear stable and within normal physiological limits at triage in the emergency department (ED). Therefore, it can be difficult to recognise those who are subsequently developing haemodynamic compromise, respiratory failure, internal bleeding, or early sepsis. Solely utilising static triage data and/or early warning scores is frequently inadequate for identifying small but clinically important physiological changes occurring in this crucial early period of emergency care. This can then lead to late clinical intervention, unexpected ICU admission and avoidable poor outcomes. Aim: To collate and critically appraise current evidence (2020-2025) relating to the predictive utility, physiology, mathematical derivation and application of dynamic vital signs and related early warning scores in the first hour of emergency department observation, for the identification of unexpected patient deterioration. Methods: Narrative synthesis of publications (2020-2025) describing the analysis of serial vital signs, delta vital signs, shock index, early warning scores incorporating physiological trend data, and electronic health record derived trend data in acute and emergency care settings. Results: Across observational studies, diagnostic accuracy analyses and health informatics research, physiological delta values for respiratory rate (ΔRR), heart rate (ΔHR), systolic blood pressure (ΔSBP), mean arterial pressure (ΔMAP), peripheral oxygen saturation (ΔSpO2) and shock index (ΔSI) all enhanced predictive performance compared to static triage data. Acute increases in respiratory and heart rates were strongly correlated with significant clinical incidents and interventions. Age standardised data, trend incorporated early warning scores and electronic trend data all enhanced detection of hidden patient deterioration. Furthermore, the non-linearity of some physiological-trend-outcomes (for example, the J-curve relationship between ΔSI and mortality risk) emphasises the importance of directionality. Nevertheless, considerable variation remains in the frequency of vital sign monitoring, definitions of unexpected deterioration and the influence of medication and co-morbidity. Poor documentation also continues to impact on accurate data collection and interpretation. Conclusion: Analysis of an individual’s physiological trend data in the first hour of emergency department observation can provide valuable early signals of clinical deterioration, if analysed appropriately in conjunction with relevant treatment information, baseline physiology and early warning scores. Standardised first hour dynamic data, validated smart early warning scoring, and assessment of the impact of real time electronic trend data on clinical processes and patient outcomes require further prospective investigation.",
+    "topics": [
+      "Geospatial AI",
+      "Disaster",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"Earth observation foundation model\""
+  },
+  {
+    "id": "10.1007/s42452-026-10019-y",
+    "source": "Crossref",
+    "title": "Super-resolution reconstruction and scene recognition algorithm for UAV aerial images by generative adversarial networks",
+    "authors": [
+      "Chaoyang Ye",
+      "Wangbo Zhang",
+      "Zhuozheng Xia"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "Discover Applied Sciences",
+    "url": "https://doi.org/10.1007/s42452-026-10019-y",
+    "pdf_url": "",
+    "doi": "10.1007/s42452-026-10019-y",
+    "abstract": "",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"place recognition\" satellite"
+  },
+  {
     "id": "10.58421/gehu.v5i6.2329",
     "source": "Crossref",
     "title": "SMART-BIPA: A Generative AI-Supported Adaptive Reading Model for Developing Inferential Comprehension in Indonesian as a Foreign Language",
@@ -4178,6 +4369,26 @@
     ],
     "category": "Downstream Task",
     "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.1177/02690942261517112",
+    "source": "Crossref",
+    "title": "Place-blind crisis relief and local economic resilience: Evidence from Thailand’s informal service economy",
+    "authors": [
+      "Pipattawade Wannaree"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "Local Economy",
+    "url": "https://doi.org/10.1177/02690942261517112",
+    "pdf_url": "",
+    "doi": "10.1177/02690942261517112",
+    "abstract": "This study examines how uniform national COVID-19 relief shaped resilience in Thailand’s informal service economy. It asks when relief becomes resilience, arguing that survival depended not on relief or firm capability alone but on the alignment of institutional access and local demand. The study uses a qualitative comparative multiple-case design based on 30 interviews with owners, workers, and customers in Thailand’s spa and massage sector. Three locations with contrasting demand structures were compared under one national relief regime: a tourism-dependent site, an event-driven site, and a mixed-demand site. Relief filtered through registration, documentation, digital access, and business eligibility, making policy categories a sorting device. Yet access alone did not determine survival. Local demand structure shaped whether relief, savings, and customer networks could be converted into recovery. The tourism-dependent site experienced demand collapse, the event-driven site cyclical recovery, and the mixed-demand site qualified survival. Resilience emerged only where institutional access and local demand aligned. The study introduces relational resilience as a conditional outcome shaped by the alignment of institutional access and local demand structure. It shows that exclusion is spatial and institutional, and that crisis relief for informal service economies must be spatially and institutionally sensitive.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"place recognition\" satellite"
   },
   {
     "id": "10.1186/s12885-026-17549-z",
@@ -4364,6 +4575,91 @@
     ],
     "category": "Downstream Task",
     "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.1038/s41598-026-77625-z",
+    "source": "Crossref",
+    "title": "An end-to-end pipeline for vehicle detection and geo-localization in high-resolution satellite imagery of Cairo",
+    "authors": [
+      "Mariem A. Elhalawani",
+      "Mahmoud El-Mewafi",
+      "Fawzi Zarzoura",
+      "Mohammed Shaaban"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-026-77625-z",
+    "pdf_url": "",
+    "doi": "10.1038/s41598-026-77625-z",
+    "abstract": "Abstract Real-time navigation and maritime monitoring systems increasingly utilize high-resolution satellite imagery, requiring accurate and computationally efficient object detection frameworks. However, the detection of small and densely distributed vessels in top-down geographical imagery remains challenging due to the loss of fine-grained spatial information during feature down sampling and the presence of complex background clutter. Two-stage detectors, such as Faster R-CNN, can provide high detection accuracy but generally involve higher computational costs, limiting their suitability for real-time applications. In contrast, one-stage detectors, including the YOLO family, SSD, and RetinaNet, offer faster inference but may experience reduced performance when detecting small targets and distinguishing them from complex backgrounds. To address these challenges, this study proposes SAT-Attn, a lightweight attention-based enhancement for the YOLO family (YOLOv8–YOLO11). The proposed approach incorporates spatial attention mechanisms to emphasize informative target regions and suppress irrelevant background features, thereby improving the representation of small and densely distributed vessels. Extensive experiments were conducted against multiple baseline and detection models. Among the evaluated models, SAT-Attn achieved the highest mAP@50–95 of 0.5878, closely followed by Faster R-CNN with 0.5876, while demonstrating competitive detection performance without substantially increasing model complexity. The enhanced detector was further integrated into a complete maritime monitoring pipeline. The detected vessels were spatially localized by linking their image-based detection results to their corresponding geographic positions using Google Earth imagery as a spatial reference. An affine transformation was subsequently used to convert the pixel coordinates of the detected vessels into real-world X and Y coordinates within the WGS-84 coordinate reference system. The resulting georeferenced detections were exported as GIS-compatible vector data for spatial visualization and analysis. This end-to-end framework provides an efficient approach for potential applications in urban mapping and geospatial analysis.",
+    "topics": [
+      "Geo-localization",
+      "Segmentation",
+      "Detection",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.31223/x5jk07",
+    "source": "Crossref",
+    "title": "Ahead of the pack? Distinguishing between analysis teams in blind tests of satellite methane detection and quantification",
+    "authors": [
+      "Adam Brandt",
+      "Taylor Adams",
+      "Frances Reuland"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "",
+    "url": "https://doi.org/10.31223/x5jk07",
+    "pdf_url": "",
+    "doi": "10.31223/x5jk07",
+    "abstract": "Satellite-based methane emission estimates can differ between analysis teams even when teams start from the same data, and it is rarely clear whether such differences are real or artifacts of small samples. A recent single-blind controlled-release experiment allows a test: 15 analysis teams made 1,750 valid responses in a test of 12 satellites, with up to ten teams analyzing the same scene. We ask whether the teams are statistically distinguishable in Y/N detection (“is methane present?”) and quantification (“how much methane is being emitted?”). Because each scene has its own release rate, wind, and cloud conditions, we compare teams on matched scenes, using permutation tests in which team labels are shuffled within a scene. For the hyperspectral imagers (EnMAP and PRISMA), scene conditions explained two-thirds of the variation in detection outcomes and no pair of teams differed in true positive rate (TPR) after multiplicity adjustment. For the multispectral scanners (Sentinel-2 and Landsat), team identity explained about half of the variation, and TPRs on identical scenes ranged from 0% to 81%. In contrast, quantification biases were sharply distinguishable between teams (geometric-mean ratios of 0.4–1.5 on the same scenes) and persisted across instruments (Spearman ρ = 0.90 between EnMAP and PRISMA).",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.25258/ijddt.16.79s.118",
+    "source": "Crossref",
+    "title": "AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion",
+    "authors": [
+      "Kommu Naveen",
+      "Sunil Vijaya Kumar Gaddam",
+      "Mediga Naga Seshudu",
+      "M P Mallesh",
+      "T. Laxmi Prasanna",
+      "Madhukar. G",
+      "Bhaludra R Nadh Singh"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "venue": "International Journal of Drug Delivery Technology",
+    "url": "https://doi.org/10.25258/ijddt.16.79s.118",
+    "pdf_url": "",
+    "doi": "10.25258/ijddt.16.79s.118",
+    "abstract": "The rapid growth of artificial intelligence (AI), deep learning (DL), and multimodal representation learning has created new opportunities for developing intelligent biomedical image-analysis systems capable of integrating heterogeneous clinical evidence. Conventional convolutional neural networks (CNNs) have demonstrated strong capabilities in extracting local spatial and hierarchical visual features from biomedical images, whereas Transformer architectures provide an effective mechanism for modeling long-range contextual dependencies. However, many existing biomedical AI systems remain predominantly image-centric, task-specific, and dependent on large quantities of expert-annotated data. Such limitations can adversely affect their generalizability across medical institutions, imaging devices, acquisition protocols, patient populations, and clinical environments. Furthermore, clinical decision-making frequently requires integration of imaging findings with demographic, physiological, laboratory, electronic health record (EHR), and textual information. This paper proposes MedFusion-X, a multimodal CNN–Transformer framework designed for biomedical image and clinical-data fusion. The proposed architecture integrates CNN-based local feature extraction, Transformer-based global contextual representation, clinical-data encoding, cross-modal attention, adaptive feature fusion, self-supervised representation learning, uncertainty estimation, and explainable artificial intelligence (XAI). The framework is designed to learn complementary relationships between biomedical images and structured clinical information rather than treating these modalities as independent sources. The proposed workflow consists of patient-level data curation, modality harmonization, quality control, preprocessing, self supervised pretraining, multimodal representation learning, cross-modal attention, adaptive fusion, task-specific prediction, calibration, uncertainty estimation, and explainability analysis. MedFusion-X is intended to support downstream biomedical applications including disease classification, lesion detection, image segmentation, disease grading, prognosis, and clinical risk prediction. The evaluation methodology incorporates accuracy, precision, sensitivity/recall, specificity, F1-score, ROC AUC, PR-AUC, calibration error, computational efficiency, robustness under distribution shift, and external validation. For segmentation applications, Dice similarity coefficient, Jaccard index, Hausdorff distance, and sensitivity are additionally recommended. The proposed experimental design includes ablation studies to independently assess the contribution of CNN representations, Transformer representations, self-supervised learning, clinical fusion, cross-modal attention, and adaptive fusion. Explainability is evaluated using image-attribution and clinical-feature-importance methods, while uncertainty analysis is used to quantify prediction reliability. The proposed MedFusion-X framework provides a unified research direction for developing transferable and interpretable multimodal biomedical AI systems. Importantly, numerical performance values and clinical superiority claims must be established through reproducible experiments using independent datasets and should not be inferred solely from the proposed architecture. The framework therefore provides a methodological foundation for investigating whether multimodal CNN Transformer representation learning can improve predictive performance, generalization, interpretability, calibration, and clinical usefulness compared with conventional unimodal biomedical image-analysis models. This extended study presentsMedFusion-X, a multimodal CNN–Transformer framework for biomedical image and clinical data fusion. The framework addresses limitations of conventional image-centric medical AI, including dependence on expert annotations, weak integration of structured clinical information, limited long-range modeling, domain shift, incomplete modalities, calibration deficiencies, and limited interpretability. MedFusion-X combines CNN local feature extraction, Transformer global contextual modeling, clinical-data encoding, cross-modal attention, adaptive modality weighting, self-supervised representation learning, uncertainty estimation, and explainable artificial intelligence (XAI). The extended methodology introduces patient-level data partitioning, external validation, missing-modality analysis, robustness testing, subgroup evaluation, calibration assessment, statistical confidence intervals, ablation experiments, computational profiling, and reproducibility controls. The framework supports classification, lesion detection, segmentation, grading, prognosis, and risk oriented downstream tasks. Numerical performance values and statistical claims must be generated from actual experiments and are not fabricated in this draft. The study design is intended to provide a rigorous basis for evaluating whether multimodal CNN–Transformer learning can improve generalization, label efficiency, interpretability, reliability, and clinical relevance over conventional biomedical image-analysis methods.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Segmentation",
+      "Prediction",
+      "Geospatial AI",
+      "Urban",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"ground to satellite\" image"
   },
   {
     "id": "10.1007/s44196-026-01770-6",
@@ -162416,6 +162712,32 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "2609.20441v2",
+    "source": "arXiv",
+    "title": "Distilling a Geospatial Foundation Model into Compact Surface-Water Segmenters",
+    "authors": [
+      "Fabian Schmalstieg",
+      "Karsten Mueller",
+      "Wojciech Samek"
+    ],
+    "published": "2026-09-17",
+    "updated": "2026-11-18",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2609.20441v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.20441v2",
+    "doi": "",
+    "abstract": "Geospatial foundation models segment surface water accurately, but their size limits deployment on edge hardware. Therefore, we distill a 300-million-parameter Prithvi-EO-2.0 teacher, fine-tuned on the 252 hand-labeled Sen1Floods11 training images, into compact student models. The teacher labels 2,500 Sentinel-2 images around flood alerts and supervises the students via its labels and probability maps, without manual annotation. A 0.7-million-parameter EfficientViT-B0 student achieves the teacher's accuracy in water intersection over union (IoU) on WorldFloods-v2, STURM-Flood and 97 held-back WorldFloods events. Unlike prior work, we evaluate every model on four test sets from three public datasets and on two new dry-scene sets. Controlled comparisons show that teacher labels achieve human-level annotation quality for student training on the same images. The teacher's probability maps account for much of its value, and the full pipeline adds 5.7 IoU points on the held-back events over training on hand labels alone. All students, with parameter counts ranging from about 1,000 to 32.5 million, perform within 2 IoU points of the teacher on WorldFloods-v2 and STURM-Flood. On a Jetson Xavier NX, the main student runs as a 1.6-megabyte mixed 8-bit integer and 16-bit floating-point engine at 4.9 milliseconds per 512-by-512 image, and a 12,230-parameter student runs in full 8-bit integer format within 0.5 IoU points of its 32-bit version. The main student outperforms a fixed water index by 11.5 IoU points on the held-back events and raises false alarms on under 10\\% rather than 57.0\\% of water-free windows, as unattended use requires.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Geospatial AI",
+      "Flood",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geospatial foundation model\""
   },
   {
     "id": "https://openalex.org/W7214137198",
@@ -458286,6 +458608,28 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "source": "Semantic Scholar",
+    "title": "NGPS: GPS-Denied Aerial Geo-Localization and 2.5D Reconstruction via Deep Satellite Image Matching and Multi-Rate Sensor Fusion",
+    "authors": [
+      "Sanket Sharma"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+    "url": "https://www.semanticscholar.org/paper/f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "pdf_url": "https://arxiv.org/pdf/2607.18936",
+    "doi": "10.1109/IROS61738.2026.11776216",
+    "abstract": "We present NGPS (Next-Generation Positioning System), a visual geo-localization framework for high-altitude UAVs that provides GPS-free absolute positioning by matching down-facing images to georeferenced satellite imagery with deep features. The system combines (1) adaptive confidence-weighted UKF fusion, where NGPS covariance is modulated by RANSAC inlier ratio, reprojection error, and match confidence; (2) velocity-predictive kernel extraction, using VIO velocity to predict the satellite search region; and (3) an asynchronous multi-rate temporal priority queue that interleaves absolute position (1–2 Hz), VIO (10–20 Hz), and IMU (100–200 Hz) updates in chronological order. Globally optimized poses from VINS pose-graph optimization, anchored by NGPS corrections, further enable real-time 2.5D georeferenced orthomosaic reconstruction. On five flight sequences (60–150 m AGL), NGPS achieves 2.94 m position RMSE, with worst-case ATE 6.04 m at 150 m AGL and 2 m/s, yielding a 3.5× improvement over standalone monocular VIO. The system runs in real time on an NVIDIA Jetson Orin NX. Code will be open-sourced upon acceptance.",
+    "topics": [
+      "Geo-localization",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
     "id": "8548d256270e77cfa1b30421d11f5f50d8f28ff4",
     "source": "Semantic Scholar",
     "title": "Multimodal information fusion for intelligent disaster response systems",
@@ -460107,32 +460451,6 @@
     "query": "\"Earth observation foundation model\""
   },
   {
-    "id": "69e10daa001deb369defd6e5d42df47dfd2d548a",
-    "source": "Semantic Scholar",
-    "title": "Distilling a Geospatial Foundation Model into Compact Surface-Water Segmenters",
-    "authors": [
-      "Fabian Schmalstieg",
-      "Karsten Mueller",
-      "W. Samek"
-    ],
-    "published": "2026-01-01",
-    "updated": "",
-    "venue": "",
-    "url": "https://www.semanticscholar.org/paper/69e10daa001deb369defd6e5d42df47dfd2d548a",
-    "pdf_url": "",
-    "doi": "",
-    "abstract": "Geospatial foundation models segment surface water accurately, but their size limits deployment on edge hardware. Therefore, we distill a 300-million-parameter Prithvi-EO-2.0 teacher, fine-tuned on the 252 hand-labeled Sen1Floods11 training images, into compact student models. The teacher labels 2,500 Sentinel-2 images around flood alerts and supervises the students via its labels and probability maps, without manual annotation. A 0.7-million-parameter EfficientViT-B0 student achieves the teacher's accuracy in water intersection over union (IoU) on WorldFloods-v2, STURM-Flood and 97 held-back WorldFloods events. Unlike prior work, we evaluate every model on four test sets from three public datasets and on two new dry-scene sets. Controlled comparisons show that teacher labels achieve human-level annotation quality for student training on the same images. The teacher's probability maps account for much of its value, and the full pipeline adds 5.7 IoU points on the held-back events over training on hand labels alone. All students, with parameter counts ranging from about 1,000 to 32.5 million, perform within 2 IoU points of the teacher on WorldFloods-v2 and STURM-Flood. On a Jetson Xavier NX, the main student runs as a 1.6-megabyte mixed 8-bit integer and 16-bit floating-point engine at 4.9 milliseconds per 512-by-512 image, and a 12,230-parameter student runs in full 8-bit integer format within 0.5 IoU points of its 32-bit version. The main student outperforms a fixed water index by 11.5 IoU points on the held-back events and raises false alarms on under 10\\% rather than 57.0\\% of water-free windows, as unattended use requires.",
-    "topics": [
-      "Foundation Models",
-      "Segmentation",
-      "Geospatial AI",
-      "Flood",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"geospatial foundation model\""
-  },
-  {
     "id": "9d16970daa0c0373a04de7e5ab232a75a19b419e",
     "source": "Semantic Scholar",
     "title": "DisasterTD: Disaster Toponym Disambiguation Using Multimodal LLMs and Cross-View Geolocalization",
@@ -461125,6 +461443,35 @@
       "Remote Sensing"
     ],
     "category": "Downstream Task",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "source": "Semantic Scholar",
+    "title": "A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures",
+    "authors": [
+      "Timothy Agboada",
+      "Shikha V. Chandel",
+      "Yadav Raj Ghimire",
+      "L. Hashemi-Beni"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "pdf_url": "https://arxiv.org/pdf/2606.19277",
+    "doi": "10.1109/IGARSS60577.2026.11730619",
+    "abstract": "Visual Question Answering (VQA) in the Remote Sensing (RS) domain presents unique challenges due to the high resolution, multi-scale object distribution, and semantic complexity of aerial imagery. While general-domain Foundation Models have achieved remarkable success, their direct application to RS-VQA is hindered by massive domain shifts and the computationally prohibitive nature of full fine-tuning. This study presents a comparative analysis of RSAdapter, a Parameter-Efficient Fine-Tuning (PEFT) strategy, applied across three distinct Vision-Language Model (VLM) architectures: the Dual-Encoder CLIP, the Encoder-Decoder BLIP, and the Hybrid FLAVA. We introduce a unified \"architectural surgery\" pipeline that injects lightweight bottleneck adapters into the attention and MLP layers of frozen backbones, enabling rapid adaptation with less than 5% of trainable parameters. Experimental results on the high-resolution RSVQAx dataset demonstrate that while all adapted models achieve convergence, the Hybrid FLAVA architecture offers a superior balance of multimodal reasoning and retrieval capabilities compared to its unimodal counterparts. Our findings establish a new baseline for resource-efficient VQA in disaster assessment and urban monitoring.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing",
+      "Urban",
+      "Disaster",
+      "Data"
+    ],
+    "category": "Foundation Model",
     "query": "\"remote sensing\" visual question answering"
   },
   {
@@ -478497,6 +478844,32 @@
     "query": "\"remote sensing foundation model\""
   },
   {
+    "id": "f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "source": "Semantic Scholar",
+    "title": "Redundancy-Aware Pretraining of Vision-Language Foundation Models in Remote Sensing",
+    "authors": [
+      "Mathis Jürgen Adler",
+      "Leonard W. Hackel",
+      "Gencer Sumbul",
+      "B. Demir"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "pdf_url": "https://arxiv.org/pdf/2505.11121",
+    "doi": "10.1109/IGARSS55030.2025.11243285",
+    "abstract": "The development of foundation models through pre-training of vision-language models (VLMs) has recently attracted great attention in remote sensing (RS). VLM pretraining aims to learn image and language alignments from a large number of image-text pairs. Each pretraining image is often associated with multiple captions with redundant information due to repeated or semantically similar phrases that result in increased pretraining and inference time of VLMs. To overcome this, we introduce a weighted feature aggregation (WFA) strategy for VLM pretraining in RS. Our strategy aims to extract and exploit complementary information from multiple captions per image, while reducing redundancies through feature aggregation with importance weighting. To calculate adaptive importance weights for different captions of each image, we propose two different techniques: i) non-parametric uniqueness; and ii) learning-based attention. In the first technique, importance weights are calculated based on the bilingual evaluation understudy (BLEU)-scores of the captions to emphasize unique sentences while removing the influence of repetitive sentences. In the second technique, importance weights are learned through an attention mechanism instead of relying on hand-crafted features. The effectiveness of the proposed WFA strategy with the two techniques is analyzed in terms of downstream performance on text-to-image retrieval in RS. Experimental results show that the proposed strategy enables efficient and effective pretraining of VLMs in RS. Based on the experimental analysis, we derive guidelines for the proper selection of techniques, considering downstream task requirements and resource constraints. The code of this work is publicly available at https://git.tu-berlin.de/rsim/redundacy-aware-rs-vlm.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
     "id": "3ed5b5b367e8ac68c142f87b58e29a6aeb98086f",
     "source": "Semantic Scholar",
     "title": "Recurrent Semantic Change Detection in VHR Remote Sensing Images Using Visual Foundation Models",
@@ -482415,6 +482788,34 @@
     "query": "\"vision-language\" geospatial"
   },
   {
+    "id": "015998f1dc216d1e9e950ea707093aac850cd273",
+    "source": "Semantic Scholar",
+    "title": "Geo3DVQA: Evaluating Vision-Language Models for 3D Geospatial Reasoning from Aerial Imagery",
+    "authors": [
+      "Mai Tsujimoto",
+      "Jun-Jue Wang",
+      "Weihao Xuan",
+      "Naoto Yokoya"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+    "url": "https://www.semanticscholar.org/paper/015998f1dc216d1e9e950ea707093aac850cd273",
+    "pdf_url": "https://arxiv.org/pdf/2512.07276",
+    "doi": "10.1109/WACV61042.2026.00485",
+    "abstract": "Three-dimensional geospatial analysis is critical to applications in urban planning, climate adaptation, and environmental assessment. Current methodologies depend on costly, specialized sensors (e.g., LiDAR and multispectral), which restrict global accessibility. Existing sensor-based and rule-driven methods further struggle with tasks requiring the integration of multiple 3D cues, handling diverse queries, and providing interpretable reasoning. We hereby present Geo3DVQA, a comprehensive benchmark for evaluating vision-language models (VLMs) in height-aware, 3D geospatial reasoning using RGB-only remote sensing imagery. Unlike conventional sensor-based frameworks, Geo3DVQA emphasizes realistic scenarios that integrate elevation, sky view factors, and land cover patterns. The benchmark encompasses 110k curated question–answer pairs spanning 16 task categories across three complexity levels: single-feature inference, multi-feature reasoning, and application-level spatial analysis. The evaluation of ten state-of-the-art VLMs highlights the difficulty of RGB-to-3D reasoning. GPT-4o and Gemini-2.5-Flash achieved only 28.6% and 33.0% accuracy respectively, while domain-specific fine-tuning of Qwen2.5-VL-7B achieved 49.6% (+24.8 points). These results reveal both the limitations of current VLMs and the effectiveness of domain adaptation. Geo3DVQA introduces a new frontier of challenges for scalable, accessible, and holistic 3D geospatial analysis. The dataset and code will be released upon publication at https://github.com/mm1129/Geo3DVQA.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
+  },
+  {
     "id": "731c1a7350b0283deb22057ea8d4ba8347f4a02c",
     "source": "Semantic Scholar",
     "title": "Geo-hallucination in urban analytics: What it is and why it matters",
@@ -485021,6 +485422,41 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "source": "Semantic Scholar",
+    "title": "CartoMapQA: A Fundamental Benchmark Dataset Evaluating Vision-Language Models on Cartographic Map Understanding",
+    "authors": [
+      "H. Q. Ung",
+      "Guillaume Habault",
+      "Yasutaka Nishimura",
+      "Hao Niu",
+      "R. Legaspi",
+      "Tomoki Oya",
+      "Ryoichi Kojima",
+      "Masato Taya",
+      "Chihiro Ono",
+      "Atsunori Minamikawa",
+      "Yan Liu"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "SIGSPATIAL/GIS",
+    "url": "https://www.semanticscholar.org/paper/da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3748636.3762755",
+    "doi": "10.1145/3748636.3762755",
+    "abstract": "The rise of Large Visual-Language Models (LVLMs) has unlocked new possibilities for seamlessly integrating visual and textual information. However, their ability to interpret cartographic maps remains largely unexplored. In this paper, we introduce CartoMapQA, a benchmark specifically designed to evaluate LVLMs' understanding of cartographic maps through question-answering tasks. The dataset includes over 2000 samples, each composed of a cartographic map, a question (with open-ended or multiple-choice answers), and a ground-truth answer. These tasks span key low-, mid- and high-level map interpretation skills, including symbol recognition, embedded information extraction, scale interpretation, and route-based reasoning. Our evaluation of both open-source and proprietary LVLMs reveals persistent challenges: models frequently struggle with map-specific semantics, exhibit limited geospatial reasoning, and are prone to Optical Character Recognition (OCR)-related errors. By isolating these weaknesses, CartoMapQA offers a valuable tool for guiding future improvements in LVLM architectures. Ultimately, it supports the development of models better equipped for real-world applications that depend on robust and reliable map understanding, such as navigation, geographic search, and urban planning. Our source code and data are openly available to the research community at: https://github.com/ungquanghuy-kddi/CartoMapQA.git",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
   },
   {
     "id": "5968ae5fb58f4c2e9b9731401c3a56d486d959ae",
@@ -504239,6 +504675,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "source": "Semantic Scholar",
+    "title": "FireRisk: A Remote Sensing Dataset for Fire Risk Assessment with Benchmarks Using Supervised and Self-supervised Learning",
+    "authors": [
+      "Shu-Chang Shen",
+      "Sachith Seneviratne",
+      "Xinye Wanyan",
+      "M. Kirley"
+    ],
+    "published": "2023-01-01",
+    "updated": "",
+    "venue": "International Conference on Digital Image Computing: Techniques and Applications",
+    "url": "https://www.semanticscholar.org/paper/d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "pdf_url": "https://arxiv.org/pdf/2303.07035",
+    "doi": "10.1109/DICTA60407.2023.00034",
+    "abstract": "In recent decades, wildfires have caused tremendous property losses, fatalities, and extensive damage to forest ecosystems. Inspired by the abundance of publicly available remote sensing projects and the burgeoning development of deep learning in computer vision, our research focuses on assessing fire risk using remote sensing imagery.In this work, we propose a novel remote sensing dataset, FireRisk, consisting of 7 fire risk classes with a total of 91872 labelled images for fire risk assessment. This dataset is labelled with the fire risk classes supplied by the Wildfire Hazard Potential (WHP) raster dataset [9], and remote sensing images are collected using the National Agriculture Imagery Program (NAIP) [27], a high-resolution remote sensing imagery program. On FireRisk, we present benchmark performance for supervised and self-supervised representations, with Masked Autoencoders (MAE) [16] pre-trained on ImageNet1k [8] achieving the highest classification accuracy, 65.29%.This remote sensing dataset, FireRisk, provides a new direction for fire risk assessment, and we make it publicly available on https://github.com/CharmonyShen/FireRisk.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Agriculture",
+      "Disaster",
+      "Ecology",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
     "id": "8ad7600c2f49291f8c4ed6a5119dd2fea2fc404f",
