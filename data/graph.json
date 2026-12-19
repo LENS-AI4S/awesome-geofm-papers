@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T01:17:54+00:00",
-    "paper_count_total": 19920,
+    "generated_at": "2026-12-19T01:11:55+00:00",
+    "paper_count_total": 20049,
     "paper_count_graph": 180,
     "paper_count": 180,
-    "node_count": 1087,
-    "link_count": 3989,
-    "cluster_count": 3,
+    "node_count": 1088,
+    "link_count": 4103,
+    "cluster_count": 2,
     "max_papers": 180,
     "max_related_per_paper": 3,
     "similarity_threshold": 0.34
@@ -144,12 +144,12 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "0",
-        "1024",
-        "1043",
-        "1046",
+        "1050",
         "1054",
         "106",
-        "1067",
+        "1062",
+        "1069",
+        "1081",
         "117",
         "135",
         "141",
@@ -274,8 +274,9 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "0",
-        "1006",
-        "1031",
+        "1015",
+        "1035",
+        "1043",
         "204",
         "210",
         "22",
@@ -286,7 +287,7 @@
         "338",
         "937"
       ],
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "10",
@@ -325,9 +326,10 @@
         "20",
         "21",
         "699",
-        "766"
+        "766",
+        "989"
       ],
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "11",
@@ -492,12 +494,13 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "10",
-        "1006",
-        "1014",
-        "1019",
-        "1031",
-        "1061",
+        "1015",
+        "1035",
+        "1045",
+        "1066",
+        "1069",
         "1072",
+        "1075",
         "121",
         "131",
         "156",
@@ -536,27 +539,26 @@
         "989",
         "997"
       ],
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "21",
       "name": "Geospatial AI",
       "type": "topic",
-      "cluster": 2,
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
         "10",
         "100",
         "1002",
         "1006",
-        "1014",
-        "1031",
         "1035",
-        "1054",
-        "1061",
-        "1067",
+        "1043",
+        "1045",
+        "1050",
+        "1066",
+        "1069",
         "1072",
-        "1080",
         "112",
         "121",
         "131",
@@ -632,7 +634,7 @@
         "989",
         "993"
       ],
-      "degree": 86
+      "degree": 85
     },
     {
       "id": "22",
@@ -658,9 +660,9 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "0",
-        "1031",
-        "1054",
-        "1067",
+        "1035",
+        "1043",
+        "1050",
         "21",
         "23",
         "24",
@@ -783,8 +785,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1035",
-        "1067",
+        "1006",
         "21",
         "30",
         "31",
@@ -794,7 +795,8 @@
         "35",
         "36",
         "37",
-        "677"
+        "677",
+        "88"
       ],
       "degree": 12
     },
@@ -891,11 +893,10 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1035",
-        "1046",
-        "1054",
-        "1067",
+        "1006",
+        "1015",
+        "1043",
+        "1062",
         "131",
         "198",
         "222",
@@ -918,7 +919,7 @@
         "977",
         "997"
       ],
-      "degree": 26
+      "degree": 25
     },
     {
       "id": "37",
@@ -927,12 +928,11 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1035",
         "117",
         "29",
         "406"
       ],
-      "degree": 4
+      "degree": 3
     },
     {
       "id": "38",
@@ -956,7 +956,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1024",
+        "156",
         "39",
         "40",
         "41",
@@ -1086,7 +1086,8 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "100",
-        "1024",
+        "1072",
+        "1075",
         "156",
         "191",
         "204",
@@ -1117,7 +1118,7 @@
         "983",
         "993"
       ],
-      "degree": 31
+      "degree": 32
     },
     {
       "id": "47",
@@ -1140,6 +1141,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1054",
         "242",
         "48",
         "49",
@@ -1149,7 +1151,7 @@
         "7",
         "959"
       ],
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "48",
@@ -1419,7 +1421,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
         "227",
         "461",
         "60",
@@ -1435,7 +1436,7 @@
         "940",
         "943"
       ],
-      "degree": 15
+      "degree": 14
     },
     {
       "id": "65",
@@ -1782,7 +1783,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1024",
         "217",
         "302",
         "38",
@@ -1797,7 +1797,7 @@
         "87",
         "870"
       ],
-      "degree": 14
+      "degree": 13
     },
     {
       "id": "83",
@@ -1891,10 +1891,10 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "0",
-        "1054",
-        "1067",
+        "1050",
         "21",
         "22",
+        "29",
         "7",
         "8",
         "89",
@@ -2216,10 +2216,9 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1043",
         "107",
         "108",
+        "1081",
         "109",
         "110",
         "111",
@@ -2228,7 +2227,7 @@
         "63",
         "7"
       ],
-      "degree": 11
+      "degree": 10
     },
     {
       "id": "107",
@@ -2293,14 +2292,15 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1043",
+        "1006",
         "106",
+        "1075",
+        "1081",
         "491",
         "587",
         "968"
       ],
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "112",
@@ -2483,8 +2483,7 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "10",
-        "1006",
-        "1072",
+        "1035",
         "122",
         "123",
         "124",
@@ -2499,7 +2498,7 @@
         "21",
         "445"
       ],
-      "degree": 16
+      "degree": 15
     },
     {
       "id": "122",
@@ -2680,7 +2679,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
+        "1062",
         "132",
         "133",
         "134",
@@ -3132,6 +3131,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1072",
         "140",
         "145",
         "149",
@@ -3140,6 +3140,7 @@
         "185",
         "191",
         "20",
+        "38",
         "398",
         "46",
         "662",
@@ -3148,7 +3149,7 @@
         "781",
         "859"
       ],
-      "degree": 15
+      "degree": 17
     },
     {
       "id": "157",
@@ -3561,6 +3562,7 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "10",
+        "1072",
         "112",
         "121",
         "144",
@@ -3580,7 +3582,7 @@
         "699",
         "989"
       ],
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "178",
@@ -4755,6 +4757,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1054",
         "237",
         "243",
         "244",
@@ -4767,7 +4770,7 @@
         "7",
         "959"
       ],
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "243",
@@ -5147,6 +5150,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1075",
         "20",
         "237",
         "238",
@@ -5161,7 +5165,7 @@
         "756",
         "876"
       ],
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "263",
@@ -5196,7 +5200,8 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
+        "1045",
+        "1066",
         "262",
         "309",
         "327",
@@ -5213,7 +5218,7 @@
         "968",
         "977"
       ],
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "266",
@@ -5918,6 +5923,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1069",
         "20",
         "209",
         "217",
@@ -5930,9 +5936,10 @@
         "46",
         "7",
         "781",
-        "82"
+        "82",
+        "997"
       ],
-      "degree": 13
+      "degree": 15
     },
     {
       "id": "303",
@@ -6053,7 +6060,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
+        "1066",
         "209",
         "21",
         "265",
@@ -6784,10 +6791,9 @@
         "357",
         "46",
         "658",
-        "983",
         "993"
       ],
-      "degree": 22
+      "degree": 21
     },
     {
       "id": "348",
@@ -7385,6 +7391,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1081",
         "36",
         "379",
         "380",
@@ -7395,7 +7402,7 @@
         "923",
         "96"
       ],
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "379",
@@ -7439,11 +7446,12 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1081",
         "378",
         "437",
         "966"
       ],
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "383",
@@ -7881,8 +7889,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1046",
-        "1061",
         "131",
         "21",
         "37",
@@ -7919,7 +7925,7 @@
         "766",
         "870"
       ],
-      "degree": 37
+      "degree": 35
     },
     {
       "id": "407",
@@ -8469,13 +8475,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1046",
-        "1047",
-        "1048",
-        "1049",
-        "1050",
-        "1051",
-        "1052",
         "406",
         "407",
         "408",
@@ -8505,7 +8504,7 @@
         "433",
         "434"
       ],
-      "degree": 35
+      "degree": 28
     },
     {
       "id": "422",
@@ -9020,10 +9019,11 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1062",
         "406",
         "575"
       ],
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "437",
@@ -10156,8 +10156,8 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1043",
         "106",
+        "1081",
         "111",
         "36",
         "378",
@@ -11939,7 +11939,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
         "131",
         "21",
         "436",
@@ -11954,7 +11953,7 @@
         "580",
         "581"
       ],
-      "degree": 14
+      "degree": 13
     },
     {
       "id": "576",
@@ -12798,11 +12797,12 @@
         "621",
         "622",
         "7",
+        "728",
         "911",
         "914",
         "946"
       ],
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "621",
@@ -13229,12 +13229,11 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1072",
         "639",
         "694",
         "728"
       ],
-      "degree": 4
+      "degree": 3
     },
     {
       "id": "645",
@@ -13823,8 +13822,8 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1054",
+        "1006",
+        "1043",
         "21",
         "29",
         "36",
@@ -14705,7 +14704,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1024",
         "156",
         "217",
         "38",
@@ -14717,7 +14715,7 @@
         "727",
         "82"
       ],
-      "degree": 11
+      "degree": 10
     },
     {
       "id": "725",
@@ -14776,7 +14774,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1054",
+        "620",
         "639",
         "644",
         "694",
@@ -15788,7 +15786,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1024",
+        "1072",
         "156",
         "20",
         "302",
@@ -18015,6 +18013,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1006",
         "198",
         "21",
         "36",
@@ -18026,7 +18025,7 @@
         "897",
         "898"
       ],
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "894",
@@ -18582,7 +18581,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1046",
         "36",
         "378",
         "53",
@@ -18594,7 +18592,7 @@
         "927",
         "96"
       ],
-      "degree": 11
+      "degree": 10
     },
     {
       "id": "924",
@@ -18674,7 +18672,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1072",
         "20",
         "21",
         "445",
@@ -18691,7 +18688,7 @@
         "936",
         "943"
       ],
-      "degree": 16
+      "degree": 15
     },
     {
       "id": "929",
@@ -18860,6 +18857,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1015",
         "21",
         "36",
         "594",
@@ -18870,7 +18868,7 @@
         "938",
         "939"
       ],
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "938",
@@ -19272,6 +19270,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1054",
         "242",
         "287",
         "358",
@@ -19286,7 +19285,7 @@
         "964",
         "965"
       ],
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "960",
@@ -19445,7 +19444,9 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
+        "1045",
+        "1066",
+        "1075",
         "111",
         "265",
         "309",
@@ -19460,7 +19461,7 @@
         "976",
         "977"
       ],
-      "degree": 14
+      "degree": 16
     },
     {
       "id": "969",
@@ -19620,7 +19621,8 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
+        "1045",
+        "1075",
         "265",
         "309",
         "36",
@@ -19633,7 +19635,7 @@
         "981",
         "982"
       ],
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "978",
@@ -19733,9 +19735,9 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "100",
+        "1072",
         "21",
         "324",
-        "347",
         "46",
         "984",
         "985",
@@ -19835,8 +19837,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1031",
+        "10",
         "177",
         "20",
         "21",
@@ -19846,7 +19847,7 @@
         "991",
         "992"
       ],
-      "degree": 10
+      "degree": 9
     },
     {
       "id": "990",
@@ -19981,10 +19982,10 @@
       "neighbors": [
         "1000",
         "1001",
-        "1054",
-        "1067",
+        "1069",
         "117",
         "20",
+        "302",
         "36",
         "7",
         "88",
@@ -20108,6 +20109,742 @@
     },
     {
       "id": "1006",
+      "name": "Research trends in the field of artificial intelligence and attention-deficit/hyperactivity disorder: A bibliometric analysis",
+      "type": "paper",
+      "paper_id": "https://openalex.org/W7220918939",
+      "source_name": "OpenAlex",
+      "year": "2026",
+      "published": "2026-12-19",
+      "updated": "2026-12-13",
+      "venue": "World Journal of Psychiatry",
+      "url": "https://doi.org/10.5498/wjp.125686",
+      "pdf_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=125686&filepath=8E31D0401EB18CD6271A9142AB7E05E3C153953E12EA4BFB0E0C2D5D7B0C6494CFA5CBCDCEDD629C",
+      "doi": "10.5498/wjp.125686",
+      "abstract": "BACKGROUND Attention-deficit/hyperactivity disorder (ADHD) is a common neurodevelopmental disorder among children and adolescents. Artificial intelligence (AI) can provide novel quantitative technical means for the objective diagnosis and precise treatment of ADHD. AIM To adopt multi-tool bibliometric visualization to map the global knowledge landscape of AI research for ADHD diagnosis and treatment, clarify evolutionary stages, core hotspots and unresolved research gaps. METHODS Literature was retrieved from the Web of Science Core Collection (WoSCC), with the retrieval cutoff date formally set to July 1, 2026. Search the WoSCC from January 1, 2016, to July 1, 2026, integrating search terms related to ADHD and AI. Combine CiteSpace, VOSviewer, and Scimago Graphica to visualize the annual publication trends, national/institutional/author collaboration networks, journal distribution, highly co-cited foundational literature, disciplinary citation correlations, and focused diagnostic direction multi-layer keyword maps. Calculate total correlation strength, total citations, modular Q, and silhouette coefficient and other quantitative indicators for quantitative analysis. The analysis was limited to WoSCC and Englishlanguage records. RESULTS In total, 151 relevant articles were included in the analysis. Annual publications maintained steady growth after 2020 and reached a peak in 2025 (with partialyear 2026 data). China topped publication volume, whereas Australia took the lead in international collaboration and cumulative citation influence. Two distinct journal clusters were formed: IEEE Access focused on diagnostic algorithm development, and Frontiers in Psychiatry centered on clinical therapeutic research. Keyword clustering and timeline graphs divided the whole field into two major research branches. For intelligent diagnosis, four successive technological phases were identified: Single electroencephalogram-based screening, multi-modal deep learning modeling, explainable AI clinical validation and integrated multi-modal comprehensive assessment, with neuroimaging and computer vision as mainstream technical pipelines. For individualized treatment, research split into two parallel directions: Machine learning-aided stimulant efficacy prediction and humanoid robot non-pharmacological rehabilitation. It should be emphasized that bibliometric metadata cannot verify realworld clinical translational superiority of any intervention modality. CONCLUSION Bibliometric mapping demonstrates that global research integrating AI with ADHD diagnosis and treatment has formed a relatively complete research framework from the perspective of publication metadata. Intelligent diagnostic technology constitutes the longstanding core of this field, while robot-assisted rehabilitation emerges as a fast-growing translational frontier. This bibliometric panorama systematically unpacks the developmental trajectories of diagnostic and therapeutic research branches and provides quantitative evidence-based references for subsequent clinical translational exploration.",
+      "topics": [
+        "Retrieval",
+        "Prediction",
+        "Geospatial AI"
+      ],
+      "category": "Downstream Task",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1007",
+        "1008",
+        "1009",
+        "1010",
+        "1011",
+        "1012",
+        "1013",
+        "1014",
+        "111",
+        "21",
+        "29",
+        "36",
+        "677",
+        "893"
+      ],
+      "degree": 14
+    },
+    {
+      "id": "1007",
+      "name": "Yong Liao",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1008",
+        "1009",
+        "1010",
+        "1011",
+        "1012",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1008",
+      "name": "San-Jin Zeng",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1009",
+        "1010",
+        "1011",
+        "1012",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1009",
+      "name": "Cheng-Gui Xu",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1008",
+        "1010",
+        "1011",
+        "1012",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1010",
+      "name": "Liu Rui-lu",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1008",
+        "1009",
+        "1011",
+        "1012",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1011",
+      "name": "Jia-Yu Wang",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1008",
+        "1009",
+        "1010",
+        "1012",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1012",
+      "name": "张灿",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1008",
+        "1009",
+        "1010",
+        "1011",
+        "1013"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1013",
+      "name": "Xing-He Zhang",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006",
+        "1007",
+        "1008",
+        "1009",
+        "1010",
+        "1011",
+        "1012"
+      ],
+      "degree": 7
+    },
+    {
+      "id": "1014",
+      "name": "World Journal of Psychiatry",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1006"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1015",
+      "name": "The Earth Explorer 11 WIVERN mission: advancing atmospheric science through in-cloud observations of global winds",
+      "type": "paper",
+      "paper_id": "10.1117/12.3125004",
+      "source_name": "Crossref",
+      "year": "2026",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "venue": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+      "url": "https://doi.org/10.1117/12.3125004",
+      "pdf_url": "",
+      "doi": "10.1117/12.3125004",
+      "abstract": "Winds within clouds regulate storm organisation, moisture transport, precipitation formation and the vertical redistribution of heat. Yet the global observing system provides few direct measurements of the three-dimensional circulation inside cloudy storm systems. The Wind Velocity Radar Nephoscope (WIVERN), developed as an European Space Agency (ESA) Earth Explorer mission concept, is designed to address this gap with a conically scanning 94-GHz Doppler radar and a collocated passive microwave radiometer. From a near-polar orbit, the proposed system combines an approximately 800-km swath with about 1-km horizontal sampling and 600-m vertical resolution. This paper synthesises the WIVERN science rationale, the measurement concept and the expected applications. The principal objectives are to improve understanding of storm dynamics, constrain cloud and precipitation contributions to climate and support numerical weather prediction (NWP), Earth-system and AI-based models. End-to-end simulations, proxy observations and observing-system experiments indicate great scientific potential in all these areas.",
+      "topics": [
+        "Segmentation",
+        "Prediction",
+        "Urban"
+      ],
+      "category": "Downstream Task",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033",
+        "1034",
+        "1035",
+        "1043",
+        "20",
+        "36",
+        "9",
+        "937"
+      ],
+      "degree": 25
+    },
+    {
+      "id": "1016",
+      "name": "Hirotaka Nakatsuka",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1017",
+      "name": "Alessandro Battaglia",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1018",
+      "name": "Mary Borderies",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1019",
+      "name": "Cathy Hohenegger",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1020",
+      "name": "Pavlos Kollias",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1021",
+      "name": "Maximilian Maahn",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1022",
+      "name": "Eleni Marinou",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1023",
+      "name": "Louis Marié",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1024",
+      "name": "Jana Mendrok",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1025",
+      "name": "Kamil Mróz",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1026",
+      "name": "Ewan O'Connor",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1027",
+      "name": "Michael Rennie",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1028",
+      "name": "Rémy Roca",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1029",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1029",
+      "name": "Nicolas Sasso",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1030",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1030",
+      "name": "Thomas Spengler",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1031",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1031",
+      "name": "Gunnar Spreen",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1032",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1032",
+      "name": "Robert J. Thompson",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1033"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1033",
+      "name": "Maryam Pourshamsi",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1016",
+        "1017",
+        "1018",
+        "1019",
+        "1020",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030",
+        "1031",
+        "1032"
+      ],
+      "degree": 18
+    },
+    {
+      "id": "1034",
+      "name": "Remote Sensing of the Atmosphere, Clouds, and Precipitation IX",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1035",
       "name": "Spatiotemporal change in per capita green space in Jammu Urban Agglomeration, India (2001–2021)",
       "type": "paper",
       "paper_id": "10.1007/s44288-026-00876-w",
@@ -20129,131 +20866,178 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1007",
-        "1008",
-        "1009",
-        "1010",
-        "1011",
-        "1012",
-        "1013",
-        "1019",
-        "1031",
+        "1015",
+        "1036",
+        "1037",
+        "1038",
+        "1039",
+        "1040",
+        "1041",
+        "1042",
+        "1043",
         "121",
         "20",
         "21",
+        "22",
         "9"
       ],
-      "degree": 13
+      "degree": 14
     },
     {
-      "id": "1007",
+      "id": "1036",
       "name": "Geetika Goswami",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1008",
-        "1009",
-        "1010",
-        "1011",
-        "1012"
+        "1035",
+        "1037",
+        "1038",
+        "1039",
+        "1040",
+        "1041"
       ],
       "degree": 6
     },
     {
-      "id": "1008",
+      "id": "1037",
       "name": "Swapan Talukdar",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1007",
-        "1009",
-        "1010",
-        "1011",
-        "1012"
+        "1035",
+        "1036",
+        "1038",
+        "1039",
+        "1040",
+        "1041"
       ],
       "degree": 6
     },
     {
-      "id": "1009",
+      "id": "1038",
       "name": "Habibullah",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1007",
-        "1008",
-        "1010",
-        "1011",
-        "1012"
+        "1035",
+        "1036",
+        "1037",
+        "1039",
+        "1040",
+        "1041"
       ],
       "degree": 6
     },
     {
-      "id": "1010",
+      "id": "1039",
       "name": "Mansoor Ahmad",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1007",
-        "1008",
-        "1009",
-        "1011",
-        "1012"
+        "1035",
+        "1036",
+        "1037",
+        "1038",
+        "1040",
+        "1041"
       ],
       "degree": 6
     },
     {
-      "id": "1011",
+      "id": "1040",
       "name": "Kajol Mankotia",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1007",
-        "1008",
-        "1009",
-        "1010",
-        "1012"
+        "1035",
+        "1036",
+        "1037",
+        "1038",
+        "1039",
+        "1041"
       ],
       "degree": 6
     },
     {
-      "id": "1012",
+      "id": "1041",
       "name": "Md. Sarfaraz Asgher",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1007",
-        "1008",
-        "1009",
-        "1010",
-        "1011"
+        "1035",
+        "1036",
+        "1037",
+        "1038",
+        "1039",
+        "1040"
       ],
       "degree": 6
     },
     {
-      "id": "1013",
+      "id": "1042",
       "name": "Discover Geoscience",
       "type": "venue",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006"
+        "1035"
       ],
       "degree": 1
     },
     {
-      "id": "1014",
+      "id": "1043",
+      "name": "Spatial Prediction of Potential Disturbance Risks to Underwater Cultural Heritage from Nearshore Fish Resource Distributions and Fishing Activities under Climate Change",
+      "type": "paper",
+      "paper_id": "10.21203/rs.3.rs-11827553/v1",
+      "source_name": "Crossref",
+      "year": "2026",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "venue": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11827553/v1",
+      "pdf_url": "",
+      "doi": "10.21203/rs.3.rs-11827553/v1",
+      "abstract": "Abstract Underwater Cultural Heritage (UCH) has long been marginalised in Marine Spatial Planning (MSP), largely because existing risk assessments treat shipwrecks as static locations and fail to account for the indirect impacts of future ecosystem dynamics on heritage conservation. This study develops a spatial predictive framework that integrates species distribution models of commercially important reef-associated fish species with bottom-trawling effort data to quantify the disturbance risk posed by climate change-driven fishing activities to shipwrecks in the coastal waters of China. Based on 29,275 occurrence records of 117 reef-associated commercial fish species obtained from the Ocean Biodiversity Information System (OBIS) and 12 environmental predictors from Bio-ORACLE, an ensemble model incorporating multiple algorithms was developed using the biomod2 platform to predict marine fish species richness patterns under current conditions and for the period 2090–2100 under two climate scenarios (SSP1-2.6 and SSP5-8.5). The projected species richness was spatially overlaid with 136 documented shipwreck locations (96 Level I sites and 40 Level II sites) and bottom-trawling effort data from Global Fishing Watch (2018–2022) to construct a contact risk index, expressed as R(x) = S_norm(x) × F(x). The model results indicate that 61 shipwrecks are currently exposed to bottom-trawling activities. Under the future SSP5-8.5 scenario, the mean R value increases by 22% for Level I sites and 36% for Level II sites, with no shipwreck sites experiencing a decline in contact risk. The model identifies the Unryu aircraft carrier, a key underwater cultural relic, as exhibiting the largest increase in species richness (ΔS = + 16). The Lisbon Maru is currently located within an area in the top 20% of species richness and is projected to experience a further increase in species richness in the future. These findings indicate that climate warming may shift the spatial distribution of commercially important fish species that use shipwrecks as shelter, thereby indirectly intensifying mechanical disturbance from fishing activities around these sites. This non-traditional threat pathway has been widely overlooked in current heritage conservation practices. The results demonstrate that climate-driven shifts in fish distributions constitute a non-traditional but quantitatively significant threat to UCH. By 2100, half of the surveyed shipwrecks are projected to face increased exposure to bottom-trawling activities, while high-value sites, such as the Unryu aircraft carrier and the Lisbon Maru, may become urgent priorities for rescue archaeological investigation. This study proposes a climate-adaptive risk-zoning framework for UCH based on the R = S × F index. It recommends prioritising archaeological investigations at a series of high-risk shipwreck sites within a foreseeable future timeframe, before fishing activities shift in response to changing fish distributions. The proposed framework provides an operational tool for incorporating dynamic ecological risks into marine spatial planning for underwater heritage.",
+      "topics": [
+        "Prediction",
+        "Geospatial AI",
+        "Urban",
+        "Ecology"
+      ],
+      "category": "Downstream Task",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1015",
+        "1035",
+        "1044",
+        "21",
+        "22",
+        "36",
+        "677",
+        "9"
+      ],
+      "degree": 8
+    },
+    {
+      "id": "1044",
+      "name": "yanjun Chen",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1043"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1045",
       "name": "Self-Supervised Pretraining and Test-Time Augmentation for Whole-Brain Parcellation of Magnetic Resonance Images",
       "type": "paper",
       "paper_id": "10.20944/preprints202611.0446.v3",
@@ -20275,93 +21059,90 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1015",
-        "1016",
-        "1017",
-        "1018",
+        "1046",
+        "1047",
+        "1048",
+        "1049",
+        "1066",
         "20",
         "21",
         "265",
-        "309",
         "968",
         "977"
       ],
       "degree": 10
     },
     {
-      "id": "1015",
+      "id": "1046",
       "name": "Anup Bagale",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
-        "1016",
-        "1017",
-        "1018"
+        "1045",
+        "1047",
+        "1048",
+        "1049"
       ],
       "degree": 4
     },
     {
-      "id": "1016",
+      "id": "1047",
       "name": "Priyanka Bakhati",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
-        "1015",
-        "1017",
-        "1018"
+        "1045",
+        "1046",
+        "1048",
+        "1049"
       ],
       "degree": 4
     },
     {
-      "id": "1017",
+      "id": "1048",
       "name": "Bibek Kunwar",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
-        "1015",
-        "1016",
-        "1018"
+        "1045",
+        "1046",
+        "1047",
+        "1049"
       ],
       "degree": 4
     },
     {
-      "id": "1018",
+      "id": "1049",
       "name": "Archana Thapa",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1014",
-        "1015",
-        "1016",
-        "1017"
+        "1045",
+        "1046",
+        "1047",
+        "1048"
       ],
       "degree": 4
     },
     {
-      "id": "1019",
-      "name": "Numerical Weather Prediction (NWP) Impact on NWC SAF GEO-I v2025 Cloud Products",
+      "id": "1050",
+      "name": "Satellite Thermal Remote Sensing and Geospatial Analysis for Early Detection of Landfill Fire Risk and Thermal Anomalies",
       "type": "paper",
-      "paper_id": "10.20944/preprints202612.1818.v1",
+      "paper_id": "10.22541/essoar.15014454/v1",
       "source_name": "Crossref",
       "year": "2026",
       "published": "2026-12-18",
       "updated": "2026-12-18",
       "venue": "",
-      "url": "https://doi.org/10.20944/preprints202612.1818.v1",
+      "url": "https://doi.org/10.22541/essoar.15014454/v1",
       "pdf_url": "",
-      "doi": "10.20944/preprints202612.1818.v1",
-      "abstract": "The Nowcasting and Very Short-Range Forecasting Satellite Application Facility (NWC SAF) is one of the eight Centers of Excellence (SAF Network) of the European Organization for the Exploitation of Meteorological Satellites (EUMETSAT). It provides users with software that uses satellite data in order to generate products dedicated to nowcasting and very short-range forecasting. The NWC SAF consortium develops and maintains two consolidated software packages (upgraded in successive versions) that use meteorological satellite data from passive imaging sensors on board geostationary (NWC SAF GEO-I software package) and polar-orbiting (NWC SAF PPS software package) in order to generate in near real time a set of meteorological products on support to nowcasting activities. The list of products can be grouped as: cloud products, precipitation products, convection products, satellite humidity and instability products, winds products, aviation products, extrapolated imagery products. In addition, three further software packages are currently under development: NWC SAF GEO-LI (supporting MTG-LI data), NWC SAF GEO-S (supporting MTG-S IRS data), and NWC SAF PPS-MW (supporting data from microwave sensors in polar satellites). The software packages can be obtained from the NWCSAF Helpdesk, nwc-saf.eumetsat.int, after a short registration process, finding help and support for its use. The cloud products used in this study (Cloud Mask, Cloud Type, Cloud Top Temperature and Height) were created using the NWC SAF GEO-I v2025 (the version that was released on July 4, 2025) software package fed with satellite data from the Flexible Combined Imager (FCI) sensor on board the first Meteosat Third Generation (MTG) satellite MTG-I1. In addition to basic satellite data, the cloud products generation chain uses a number of extra data sets that have been remapped onto the satellite imagery grid. These include land, sea and coast region masks, surface type and topography information, and probably the most important ones: information from the Numerical Weather Prediction (NWP) models. According to the Product User Manual for \"Cloud Products,\" the retrieval of cloud information from satellite-based reflectance or brightness temperature measurements depends on background data from NWP models. Even though the NWP fields are not mandatory, their absence can affect the quality of the products. Two NWP models were chosen: the European Centre for Medium Range Weather Forecasts (ECMWF) atmospheric model and the Global Forecast System (GFS) model developed by the National Centers for Environmental Prediction (NCEP). Both models were re-gridded to the same horizontal resolution of 0.5 degrees. Because of the differences between the two NWP models, it is likely that the NWC SAF cloud products made with the ECMWF model will be different from those made with the GFS model. The magnitude of these differences will reveal the sensitivity of the NWC SAF GEO-I cloud retrieval methods to the selection of the NWP model. The objective of this study is to measure the effect of utilizing background data from various NWP models as input for cloud product generation, considering that the software is used worldwide and not everyone has access to the same NWP model and also that cloud products are among the most important, being mandatory for most NWC SAF GEO-I products.",
+      "doi": "10.22541/essoar.15014454/v1",
+      "abstract": "This study presents a remote sensing framework for monitoring landfill thermal behavior and identifying abnormal surface temperature patterns associated with potential fire risk. Cloud-free Landsat 8 and Landsat 9 thermal images were processed after removing cloud and shadow effects. Land surface temperature (LST) was retrieved using the Radiative Transfer Equation (RTE) algorithm following radiometric calibration, brightness temperature calculation, and surface emissivity correction. The spatial distribution of LST was evaluated using Getis–Ord Gi* hot spot analysis and hot spot persistence analysis in a GIS environment at the 90%, 95%, and 99% confidence levels. The results showed that landfill surface temperatures remained consistently higher than both the surrounding land cover and ambient air temperature, with maximum temperature differences of up to 26°C and 20°C, respectively. Long-term thermal trends were examined using the Mann–Kendall trend test and Sen’s slope estimator. The analysis indicated a significant increase in landfill surface temperature of approximately 1.43°C per year. These findings suggest continuous subsurface heat generation caused by waste decomposition and demonstrate that multi-temporal satellite thermal monitoring can provide an effective approach for the early detection of landfill fire risk and thermal anomalies.",
       "topics": [
-        "Segmentation",
-        "Retrieval",
-        "Prediction",
         "Remote Sensing",
         "Geospatial AI"
       ],
@@ -20369,675 +21150,94 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1006",
-        "1020",
-        "1021",
-        "1022",
-        "1023",
-        "1035",
-        "1043",
-        "1054",
-        "106",
-        "1067",
-        "111",
-        "20",
-        "36",
-        "677",
-        "989"
+        "1051",
+        "1052",
+        "1053",
+        "1069",
+        "21",
+        "22",
+        "7",
+        "88"
       ],
-      "degree": 15
+      "degree": 8
     },
     {
-      "id": "1020",
-      "name": "Adelina Mihai",
+      "id": "1051",
+      "name": "Mohammad Ismaeil Kamali",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1021",
-        "1022",
-        "1023"
+        "1050",
+        "1052",
+        "1053"
       ],
-      "degree": 4
+      "degree": 3
     },
     {
-      "id": "1021",
-      "name": "Raluca Gabrian",
+      "id": "1052",
+      "name": "Rouzbeh Nazari",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1020",
-        "1022",
-        "1023"
+        "1050",
+        "1051",
+        "1053"
       ],
-      "degree": 4
+      "degree": 3
     },
     {
-      "id": "1022",
-      "name": "Pilar Ripodas",
+      "id": "1053",
+      "name": "Maryam Karimi",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1020",
-        "1021",
-        "1023"
+        "1050",
+        "1051",
+        "1052"
       ],
-      "degree": 4
+      "degree": 3
     },
     {
-      "id": "1023",
-      "name": "Xavier Calbet",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1019",
-        "1020",
-        "1021",
-        "1022"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1024",
-      "name": "Improving remote sensing image generation through automated dual loop multimodal data refinement",
+      "id": "1054",
+      "name": "SCAPE-net for hyperspectral image classification using spectrally conditioned all-pairs quantum entanglement",
       "type": "paper",
-      "paper_id": "10.1007/s42452-026-10052-x",
+      "paper_id": "10.1038/s41598-026-83826-3",
       "source_name": "Crossref",
       "year": "2026",
       "published": "2026-12-18",
       "updated": "2026-12-18",
-      "venue": "Discover Applied Sciences",
-      "url": "https://doi.org/10.1007/s42452-026-10052-x",
+      "venue": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-026-83826-3",
       "pdf_url": "",
-      "doi": "10.1007/s42452-026-10052-x",
+      "doi": "10.1038/s41598-026-83826-3",
       "abstract": "",
       "topics": [
-        "Vision-Language",
         "Remote Sensing"
       ],
       "category": "Downstream Task",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1025",
-        "1026",
-        "1027",
-        "1028",
-        "1029",
-        "1030",
-        "38",
-        "46",
-        "7",
-        "724",
-        "781",
-        "82"
-      ],
-      "degree": 12
-    },
-    {
-      "id": "1025",
-      "name": "Breera Rasheed",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024",
-        "1026",
-        "1027",
-        "1028",
-        "1029"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1026",
-      "name": "Bushra Zafar",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024",
-        "1025",
-        "1027",
-        "1028",
-        "1029"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1027",
-      "name": "Muhammad Kashif Iqbal",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024",
-        "1025",
-        "1026",
-        "1028",
-        "1029"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1028",
-      "name": "Nouman Ali",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024",
-        "1025",
-        "1026",
-        "1027",
-        "1029"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1029",
-      "name": "Abdul Rehman",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024",
-        "1025",
-        "1026",
-        "1027",
-        "1028"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1030",
-      "name": "Discover Applied Sciences",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1024"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1031",
-      "name": "Urban landscape planning for tourism destinations in the age of AI: An integrative review of climate-resilient, restorative and governance-aware paradigms",
-      "type": "paper",
-      "paper_id": "10.51865/cejgsd.2026.8.2.5",
-      "source_name": "Crossref",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-17",
-      "venue": "Central European Journal of Geography and Sustainable Development",
-      "url": "https://doi.org/10.51865/cejgsd.2026.8.2.5",
-      "pdf_url": "",
-      "doi": "10.51865/cejgsd.2026.8.2.5",
-      "abstract": "Growing visitor numbers and climate pressures are reshaping how cities manage their public spaces. Rather than treating urban landscapes merely as passive backdrops for sightseeing, recent scholarship increasingly views them as active socio-ecological systems that must balance environmental resilience, local liveability, and visitor experience. However, existing research remains fragmented across specialized domains separating microclimatic modeling, restorative design, artificial intelligence (AI) analytics, and participatory governance with limited synthesis tailored to the operational pressures of tourism destinations. To address this gap, this study conducts an integrative literature review of twenty core peer-reviewed studies (2024–2026) retrieved from Scopus and the Web of Science Core Collection. Unlike prior reviews that examine algorithmic planning or street-view analytics in isolation, this paper offers a novel cross-domain taxonomy and trajectory tailored specifically to urban tourism. By comparing the methods and contributions of these twenty emerging paradigms across diverse settings from dense mixed-use districts and residential neighborhoods to university campuses, historic alleys, and coastal waterfronts the review reveals four main shifts in current practice. First, microclimate sensitivity has become central to destination design, linking building retrofits, blue-green infrastructure, and thermal comfort mapping to climate-safe urban spaces. Second, planning has adopted a stronger human-centered focus, prioritizing restorative green spaces, child-friendly mobility, and socially inclusive streetscapes. Third, computational tools from street-view segmentation and generative modeling to biosensors—now allow planners to forecast streetscape changes and model urban vitality. Finally, recent work highlights the limits of top-down interventions, calling for co-designed destination identities and transparent, AI-supported governance. Together, these findings inform an integrated conceptual model for developing resilient and socially just tourism destinations.",
-      "topics": [
-        "Segmentation",
-        "Geospatial AI",
-        "Urban"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1006",
-        "1032",
-        "1033",
-        "1034",
-        "20",
-        "21",
-        "22",
-        "9",
-        "989"
-      ],
-      "degree": 9
-    },
-    {
-      "id": "1032",
-      "name": "Cristina Lupu Colgiu",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1031",
-        "1033"
-      ],
-      "degree": 2
-    },
-    {
-      "id": "1033",
-      "name": "Donatella Privitera",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1031",
-        "1032"
-      ],
-      "degree": 2
-    },
-    {
-      "id": "1034",
-      "name": "Central European Journal of Geography and Sustainable Development",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1031"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1035",
-      "name": "Estimating glycemic load from food composition data: development and independent evaluation of a machine learning model",
-      "type": "paper",
-      "paper_id": "10.1108/nfs-05-2026-0250",
-      "source_name": "Crossref",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-17",
-      "venue": "Nutrition &amp; Food Science",
-      "url": "https://doi.org/10.1108/nfs-05-2026-0250",
-      "pdf_url": "",
-      "doi": "10.1108/nfs-05-2026-0250",
-      "abstract": "Purpose This study aims to develop and independently evaluate a food composition-based method for estimating glycemic load (GL) from commonly available nutritional composition data, addressing the limited availability of glycemic index (GI) values for foods and mixed meals. Design/methodology/approach A literature-derived data set of 775 foods containing GI and macronutrient composition data was compiled. GL values were calculated from published GI and available carbohydrate data. Six regression models were evaluated, and the selected model was evaluated against calculated GI-derived reference GL using an independent 74-item data set and compared with a published mathematical model. Findings Among the six evaluated models, random forest achieved the highest internal coefficient of determination R2 [0.80; root mean squared error (RMSE) = 9.5]. In the independent evaluation, PredictGL showed lower prediction error than the published Lee et al. (2021) nutrient-composition equation, with an RMSE of 7.75 (95% CI: 6.13–9.34) compared with 10.48 (95% CI: 9.29–11.67) GL units. PredictGL also showed significantly lower paired absolute errors (p = 0.000124) and a higher regression-based R2 (0.744, 95% CI: 0.569–0.850) than the Lee et al. model (0.532, 95% CI: 0.378–0.626). The method was incorporated into PredictGL for portion-aware food and additive mixed-meal estimation. Research limitations/implications The model estimates calculated GI-derived GL rather than directly measured physiological glycemic response. The independent evaluation data set was relatively small (n = 74) and predominantly cereal-based, with a mean absolute percentage error (MAPE) of 22.9%. Mixed-meal estimates are additive and do not capture physiological interactions among meal components. The literature-derived data set may also contain heterogeneity in GI testing and food-composition data. Further research should use larger, more diverse datasets and incorporate food-processing variables, measured glycemic responses and model-explainability methods. Practical implications PredictGL provides a practical method for estimating GL from commonly available food-composition data when direct GI values are unavailable or impractical to obtain. The application supports portion-adjusted estimation for individual foods and additive mixed meals, which may assist dietary assessment, nutrition education, food comparison and counselling. The tool is intended as a supportive dietary-assessment resource and not as a substitute for physiological glycemic testing or individualized clinical prediction. Social implications PredictGL may improve access to GL information for foods for which GI values are unavailable, including regional and prepared foods. By presenting portion-aware GL estimates in an accessible application, the tool may support greater awareness of GI, GL and carbohydrate-related food choices among consumers and nutrition professionals. Its potential social value lies primarily in supporting nutrition education and informed food selection rather than providing individualized medical advice or predicting clinical glycemic responses. Originality/value This study provides a food composition-based machine learning approach for estimating calculated GI-derived GL without requiring a direct GI value as an input. The approach addresses a practical limitation of conventional GL estimation by supporting food-level estimation when direct GI lookup is unavailable or impractical, with an additional application-level function for additive mixed-meal estimation.",
-      "topics": [
-        "Prediction",
-        "Geospatial AI",
-        "Data"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1019",
-        "1036",
-        "1037",
-        "1038",
-        "1039",
-        "1040",
-        "1041",
-        "1042",
-        "1054",
-        "1067",
-        "21",
-        "29",
-        "36",
-        "37"
-      ],
-      "degree": 14
-    },
-    {
-      "id": "1036",
-      "name": "Sujani Kaumadi Bhagya",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1037",
-        "1038",
-        "1039",
-        "1040",
-        "1041"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1037",
-      "name": "Lakshan Madhushanka Bandara",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1036",
-        "1038",
-        "1039",
-        "1040",
-        "1041"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1038",
-      "name": "Hashan Eranga Perera",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1036",
-        "1037",
-        "1039",
-        "1040",
-        "1041"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1039",
-      "name": "Piumali Wijesekara",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1036",
-        "1037",
-        "1038",
-        "1040",
-        "1041"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1040",
-      "name": "Geeshani Maduwanthi Somaratne",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1036",
-        "1037",
-        "1038",
-        "1039",
-        "1041"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1041",
-      "name": "Ananda Chandrasekara",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035",
-        "1036",
-        "1037",
-        "1038",
-        "1039",
-        "1040"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1042",
-      "name": "Nutrition &amp; Food Science",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1035"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1043",
-      "name": "Data poisoning and noise saturation in OSINT-enabled AML/CFT systems: a Bayesian decision-theoretic and simulation model",
-      "type": "paper",
-      "paper_id": "10.1108/jfrc-08-2026-0480",
-      "source_name": "Crossref",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-17",
-      "venue": "Journal of Financial Regulation and Compliance",
-      "url": "https://doi.org/10.1108/jfrc-08-2026-0480",
-      "pdf_url": "",
-      "doi": "10.1108/jfrc-08-2026-0480",
-      "abstract": "Purpose This paper aims to examine whether coordinated manipulation of open-source information can reduce the probability that an anti-money laundering and counter-financing of terrorism (AML/CFT) system escalates a genuinely high-risk entity. The paper focuses on systems in which open-source intelligence (OSINT), adverse-media signals, public registers or third-party reputational data supplement internal customer and transaction information. Design/methodology/approach The study combines a Bayesian threshold model, an original poisoning saturation index (PSI), a Monte Carlo sensitivity analysis and a comparative regulatory analysis. The model distinguishes the number of contaminated sources from their authority, directional effect and dependence. The simulation uses synthetic data and is intended as a transparent stress test rather than as an estimate of the performance of any named institution or vendor. Findings The analytical result is that an alert is neutralised when the aggregate loss of external evidential weight exceeds the institution’s clean decision margin. Simulation results show that contamination targeted at high-authority and mutually dependent sources is materially more effective than random contamination. In the severe illustrative scenario, the true-positive alert rate falls from 86.9% to 36.7%. Provenance-based source discounting, dependency controls and targeted human review restore the rate to 84.7% while referring 2.1% of all cases for additional review. The results therefore support a relative, architecture-specific concept of critical mass rather than a universal volume threshold. Research limitations/implications The results are generated from a stylised model and synthetic distributions. Publicly verified cases of deliberate OSINT poisoning against bank AML/CFT models remain scarce; accordingly, the article does not claim to estimate attack prevalence. PSI requires institution-specific calibration and validation against actual source architecture, model design and risk appetite. Practical implications Financial institutions should treat external-source integrity as a model-risk and financial-crime-control issue. Recommended controls include source lineage, provenance confidence, cross-source dependency detection, cluster-level weight caps, adversarial testing, near-threshold human review, vendor assurance and documented fallback procedures. Social implications More resilient evidence pipelines may reduce both missed high-risk cases and indiscriminate de-risking caused by unreliable or duplicated negative information. The objective is not to reject OSINT, but to use it proportionately and contestably. Originality/value The paper introduces PSI as an interpretable decision-margin stress metric and develops the concept of epistemic recycling: the repeated circulation of common or synthetically generated content that is mistakenly treated as independent corroboration. It also clarifies that the EU Artificial Intelligence Act expressly addresses data poisoning for relevant high-risk systems while identifying a narrower residual gap concerning externally generated, dynamic evidence used at retrieval or inference time and systems that may fall outside the Act’s high-risk classification.",
-      "topics": [
-        "Retrieval",
-        "Remote Sensing"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1019",
-        "1044",
-        "1045",
-        "106",
-        "111",
-        "491",
-        "7"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1044",
-      "name": "Michele Trifiletti",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1043"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1045",
-      "name": "Journal of Financial Regulation and Compliance",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1043"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1046",
-      "name": "Artificial intelligence for transarterial chemoembolization in hepatocellular carcinoma: From outcome prediction to clinical decision support",
-      "type": "paper",
-      "paper_id": "https://openalex.org/W7238831957",
-      "source_name": "OpenAlex",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-16",
-      "venue": "Artificial Intelligence in Gastroenterology",
-      "url": "https://doi.org/10.35712/aig.129370",
-      "pdf_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=129370&filepath=8E31D0401EB18CD6271A9142AB7E05E3AFB47A1E0DAB44C63AE9970424A45E0D027F80C1C450AB26",
-      "doi": "10.35712/aig.129370",
-      "abstract": "Transarterial chemoembolization (TACE) is an established treatment for selected patients with intermediate-stage hepatocellular carcinoma. Its benefit depends on tumor burden, hepatic reserve, treatment selectivity, and subsequent therapy. Artificial intelligence (AI) may assist initial selection and reassessment, but most studies predict outcomes among patients already selected for TACE rather than estimate its benefit relative to another treatment. Retrospective designs, heterogeneous endpoints, and limited independent validation constrain clinical interpretation. Intraprocedural and post-treatment applications address arterial targeting, treatment coverage, and serial tumor assessment; however, evidence from conventional image processing must be distinguished from evidence of AI effectiveness. As TACE-based combination regimens expand, decision support must account for treatment alternatives and changing tumor status and liver function. A clinically useful system requires a defined management action, an appropriate comparator, and prospective evaluation of benefit and harm. This narrative review critically examines evidence before, during, and after TACE; distinguishes predictive performance from clinical utility; and proposes an evaluation framework for progressing from outcome prediction to longitudinal clinical decision support.",
-      "topics": [
-        "Prediction",
-        "Remote Sensing"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1047",
-        "1048",
-        "1049",
-        "1050",
-        "1051",
-        "1052",
-        "1053",
-        "1054",
-        "36",
-        "406",
-        "421",
-        "7",
-        "923"
-      ],
-      "degree": 13
-    },
-    {
-      "id": "1047",
-      "name": "Guang-Hua Liu",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1048",
-        "1049",
-        "1050",
-        "1051",
-        "1052",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1048",
-      "name": "Mingke Qiu",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1047",
-        "1049",
-        "1050",
-        "1051",
-        "1052",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1049",
-      "name": "Yu-Xin Dai",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1047",
-        "1048",
-        "1050",
-        "1051",
-        "1052",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1050",
-      "name": "Jing-Yu Peng",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1047",
-        "1048",
-        "1049",
-        "1051",
-        "1052",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1051",
-      "name": "Shuai Yuan",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1047",
-        "1048",
-        "1049",
-        "1050",
-        "1052",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1052",
-      "name": "Jing-Min Ou",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046",
-        "1047",
-        "1048",
-        "1049",
-        "1050",
-        "1051",
-        "421"
-      ],
-      "degree": 7
-    },
-    {
-      "id": "1053",
-      "name": "Artificial Intelligence in Gastroenterology",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1046"
-      ],
-      "degree": 1
-    },
-    {
-      "id": "1054",
-      "name": "A UAV-based feature selection and distribution alignment framework for improving cross-year estimation of winter wheat plant nitrogen content",
-      "type": "paper",
-      "paper_id": "10.1071/cp26148",
-      "source_name": "Crossref",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-16",
-      "venue": "Crop &amp; Pasture Science",
-      "url": "https://doi.org/10.1071/cp26148",
-      "pdf_url": "",
-      "doi": "10.1071/cp26148",
-      "abstract": "Context Reliable monitoring of winter wheat plant nitrogen content (PNC) is important for assessing crop nitrogen status and supporting future precision nutrient management. However, current PNC estimation approaches remain limited by feature redundancy in multi-source data fusion and poor cross-year transferability. Aims This study aimed to develop a robust unmanned aerial vehicle (UAV) remote-sensing framework for cross-year winter wheat PNC estimation by optimizing multi-source features and reducing inter-annual distribution mismatch. Methods A sequential domain adaptation framework was proposed, consisting of two phases. First, a practical multi-stage feature selection (MFS) pipeline for cross-year PNC estimation was used to identify stable predictors from vegetation indices (VIs), texture features (TFs), and leaf area index (LAI). Second, quantile mapping (QM) was combined with stage-centered (SC) learning to align feature distributions and reduce phenological bias between source and target years. Four single machine-learning models and a stacking ensemble were evaluated. Key results Among the four input feature strategies, VIs + TFs + LAI provided the best overall within-year performance and was selected for subsequent cross-year evaluation. With this input configuration, the MFS pipeline improved estimation accuracy, with the optimal feature combination of VIs + TFs + LAI increasing mean R2 by up to 0.14. In cross-year prediction, conventional models showed poor transferability, with R2 approaching 0. The proposed QM + SC strategy improved cross-year prediction performance, increasing R2 to 0.44. Random forest (RF) showed greater robustness than the stacking ensemble, indicating that increased model complexity did not necessarily improve cross-year transfer. Conclusions Distribution alignment was more important than increasing model complexity for improving cross-year PNC estimation. Implications The proposed framework shows promising potential for UAV-based long-term winter wheat nitrogen monitoring and may help reduce reliance on extensive annual ground-truth data collection after further multi-year validation.",
-      "topics": [
-        "Prediction",
-        "Remote Sensing",
-        "Geospatial AI",
-        "Agriculture",
-        "Data"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1019",
-        "1035",
-        "1046",
         "1055",
         "1056",
         "1057",
         "1058",
         "1059",
         "1060",
-        "1067",
-        "1072",
-        "21",
-        "22",
-        "36",
-        "677",
+        "1061",
+        "242",
+        "47",
         "7",
-        "728",
-        "88",
-        "997"
+        "959"
       ],
-      "degree": 19
+      "degree": 11
     },
     {
       "id": "1055",
-      "name": "Liyuan Zhang",
+      "name": "Dhanya Karapurath",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21046,13 +21246,14 @@
         "1056",
         "1057",
         "1058",
-        "1059"
+        "1059",
+        "1060"
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "1056",
-      "name": "Jianwen Bai",
+      "name": "Saikanth Gubbala",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21061,13 +21262,14 @@
         "1055",
         "1057",
         "1058",
-        "1059"
+        "1059",
+        "1060"
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "1057",
-      "name": "Wenting Han",
+      "name": "Thanmai Vengala",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21076,13 +21278,14 @@
         "1055",
         "1056",
         "1058",
-        "1059"
+        "1059",
+        "1060"
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "1058",
-      "name": "Aichen Wang",
+      "name": "Suresh Aala",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21091,13 +21294,14 @@
         "1055",
         "1056",
         "1057",
-        "1059"
+        "1059",
+        "1060"
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "1059",
-      "name": "Yaxiao Niu",
+      "name": "Ravi Kant Kumar",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21106,13 +21310,30 @@
         "1055",
         "1056",
         "1057",
-        "1058"
+        "1058",
+        "1060"
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "1060",
-      "name": "Crop &amp; Pasture Science",
+      "name": "Sunil Chinnadurai",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1054",
+        "1055",
+        "1056",
+        "1057",
+        "1058",
+        "1059"
+      ],
+      "degree": 6
+    },
+    {
+      "id": "1061",
+      "name": "Scientific Reports",
       "type": "venue",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21122,338 +21343,235 @@
       "degree": 1
     },
     {
-      "id": "1061",
-      "name": "A target detection method integrating radar data and image recognition techniques",
+      "id": "1062",
+      "name": "QHRL-YOLO: Fine-Grained Ship Detection in Optical Remote Sensing Imagery with Quality-Guided Hard Image Replay and Local Residual Refinement",
       "type": "paper",
-      "paper_id": "10.1088/1361-6501/ae104e",
+      "paper_id": "10.3390/s26248008",
       "source_name": "Crossref",
       "year": "2026",
       "published": "2026-12-18",
-      "updated": "2026-12-15",
-      "venue": "Measurement Science and Technology",
-      "url": "https://doi.org/10.1088/1361-6501/ae104e",
+      "updated": "2026-12-18",
+      "venue": "Sensors",
+      "url": "https://doi.org/10.3390/s26248008",
       "pdf_url": "",
-      "doi": "10.1088/1361-6501/ae104e",
-      "abstract": "Abstract Marine object detection is a critical research area in computer vision, enabling applications such as marine monitoring, vessel identification, and marine life tracking. While You Only Look Once (YOLO)-based object detection has gained popularity due to its efficiency and real-time performance, increasing model complexity and computational demands pose challenges for deployment in resource-constrained environments. This paper introduces Ship-YOLO, a novel target detection model designed to achieve a balance between high accuracy and lightweight design through the fusion of radar and electro-optical data. Ship-YOLO aims to improve detection accuracy in complex marine environments while simultaneously reducing model parameters and computational complexity. By integrating radar detection data, the model enables precise target detection and localization at sea, offering reliable inputs for path planning in unmanned surface vehicles. Specifically, Ship-YOLO incorporates an efficient upsampling module, inspired by multi-scale feature-weighted fusion in Bidirectional Feature Pyramid Network, reducing parameter count and computational load by using element-wise addition instead of concatenation of feature maps. An efficient multi-scale attention mechanism is introduced to enhance feature extraction, and shared convolutions are employed to minimize parameter redundancy and computational burden while preserving high detection accuracy. Furthermore, knowledge distillation is applied to enhance the model’s lightweight characteristics and improve recognition precision. Experimental results demonstrate that Ship-YOLO achieves an A P @ 50 of 94.2%, a 4.1% improvement compared to the original YOLOv11-s model. The number of parameters is reduced to 5.74 million (−39.1%), GFLOPs are reduced to 15.6 (−26.8%), and the model size is decreased to 10.5 MB (−42.6%). Benchmarking against other object detection methods confirms that Ship-YOLO achieves superior performance, demonstrating its effectiveness in balancing detection accuracy and computational cost, and outperforming other state-of-the-art object detection models.",
+      "doi": "10.3390/s26248008",
+      "abstract": "Fine-grained ship detection in optical remote sensing imagery is challenged by similar vessel appearances, scale variation, and coastal clutter. QHRL-YOLO combines Quality-Guided Hard Image Replay (QH-Replay) and Local Residual Detect-Input Refinement (LRDI-Refine). QH-Replay ranks complete labeled training images using residuals from a frozen baseline and fixes their additional appearances before training. LRDI-Refine applies normalized cross-scale fusion as a scaled residual update to the P3 and P4 prediction inputs of YOLO11n. Within the fixed YOLO11n study on the audited 24-class ShipRSImageNet horizontal-box benchmark, mean standard Common Objects in Context (COCO) average precision (AP) at intersection over union (IoU) 0.50–0.95 increased from 43.78% to 46.72% across three paired training seeds sharing one replay manifest, a mean gain of 2.94 percentage points. Gains were observed in all three seed pairs; the two-sided exact paired sign test did not establish statistical significance (p=0.25). At an equal number of successful optimizer updates, the QH-only configuration improved standard COCO AP by 0.99 points in the seed-42 comparison. The complete model has 2.64 M parameters, approximately 0.05 M above Baseline. The observed gains support residual-guided image reuse and localized prediction-input refinement within the tested YOLO11n configurations.",
       "topics": [
-        "Segmentation",
-        "Detection",
-        "Geospatial AI",
+        "Prediction",
+        "Remote Sensing",
         "Benchmark"
       ],
       "category": "Benchmark",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1062",
         "1063",
         "1064",
         "1065",
-        "1066",
         "131",
-        "20",
-        "21",
-        "406",
-        "575",
-        "64"
+        "36",
+        "436",
+        "7"
       ],
-      "degree": 11
-    },
-    {
-      "id": "1062",
-      "name": "Long Xu",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1061",
-        "1063",
-        "1064",
-        "1065"
-      ],
-      "degree": 4
+      "degree": 7
     },
     {
       "id": "1063",
-      "name": "Qingyang Wang",
+      "name": "Yuhao Lan",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
         "1062",
-        "1064",
-        "1065"
+        "1064"
       ],
-      "degree": 4
+      "degree": 2
     },
     {
       "id": "1064",
-      "name": "Shun An",
+      "name": "Xinwei Lin",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
         "1062",
-        "1063",
-        "1065"
+        "1063"
       ],
-      "degree": 4
+      "degree": 2
     },
     {
       "id": "1065",
-      "name": "Longjin Wang",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1061",
-        "1062",
-        "1063",
-        "1064"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1066",
-      "name": "Measurement Science and Technology",
+      "name": "Sensors",
       "type": "venue",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061"
+        "1062"
       ],
       "degree": 1
     },
     {
-      "id": "1067",
-      "name": "Estimating surface dead fuel loads in subtropical forests using multi-source remote sensing and machine learning",
+      "id": "1066",
+      "name": "Power transformer operating state perception: a self-supervised feature extraction algorithm for voiceprint signals",
       "type": "paper",
-      "paper_id": "10.1071/wf26013",
+      "paper_id": "10.1117/12.3139700",
       "source_name": "Crossref",
       "year": "2026",
       "published": "2026-12-18",
-      "updated": "2026-12-10",
-      "venue": "International Journal of Wildland Fire",
-      "url": "https://doi.org/10.1071/wf26013",
+      "updated": "2026-12-18",
+      "venue": "International Conference on Electronics, Electrical, and Information Engineering (ICEEIE 2026)",
+      "url": "https://doi.org/10.1117/12.3139700",
       "pdf_url": "",
-      "doi": "10.1071/wf26013",
-      "abstract": "Background Accurate surface dead fuel load (SDFL) estimates support fire management, but subtropical forests remain understudied. Aims We assessed component-specific SDFL predictions and mapped fuel loads at 30 m resolution in Ganzhou, southern China. Methods We combined Landsat 8, Sentinel-1 and ALOS-2 features with vegetation type, canopy height and terrain data from 90 field plots. Multiple linear regression, Random Forest, XGBoost and LightGBM were evaluated using leave-one-out cross-validation. Key results LightGBM performed best for litter, 10 h, 100 h and total fuel loads (R² = 0.62, 0.29, 0.38 and 0.67, respectively); XGBoost performed best for 1 h fuels (R² = 0.31). Vegetation type was influential across components. High total loads occurred predominantly in coniferous forests. Conclusions Multi-source predictors supported litter and total SDFL mapping, whereas time-lag woody fuels were less predictable. The resulting maps provide a spatial basis for regional fuel assessment and management planning. Further validation across different forest conditions and spatial scales would help refine these estimates.",
+      "doi": "10.1117/12.3139700",
+      "abstract": "In order to solve the problem that the voiceprint features of power transformers are easy to aliasing and the state boundary is difficult to describe stably under the interference of load fluctuation, winding vibration coupling and field noise, this paper constructs a self-supervised feature extraction and operating state perception algorithm for voiceprint signals. Taking five working conditions as the object, such as no-load, normal load, overload, core anomaly and winding anomaly, a perception model consisting of pre-emphasis, framing and windowing, MEL spectrum mapping, timefrequency mask enhancement, self-supervised coding and state discrimination is established. Local spectral patterns are extracted by multi-scale convolution, and continuous vibration correlation is captured by temporal attention. The contrastive loss is used to constrain the aggregation of similar samples and the separation of heterogeneous samples. The experimental results show that the perception accuracy of the proposed algorithm is 97.0%, 93.8% and 87.6% respectively at 20 dB, 10 dB and 0 dB SNR, and the corresponding accuracy of the supervised temporal encoder is 95.1%, 90.4% and 80.2%. The recognition accuracy of five types of states is more than 94.0%, and the average accuracy is 96.0%, which maintains a stable and high recognition level under different noise levels. The proposed algorithm can provide technical support for power transformer state identification and voiceprint perception under complex noise.",
       "topics": [
-        "Prediction",
+        "Foundation Models",
+        "Segmentation",
+        "Geospatial AI"
+      ],
+      "category": "Foundation Model",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1045",
+        "1067",
+        "1068",
+        "20",
+        "21",
+        "265",
+        "309",
+        "968"
+      ],
+      "degree": 8
+    },
+    {
+      "id": "1067",
+      "name": "Xiaojie Shen",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1066"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1068",
+      "name": "International Conference on Electronics, Electrical, and Information Engineering (ICEEIE 2026)",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1066"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1069",
+      "name": "Pixel-Level and Feature-Level Joint Adversarial Meta-Learning for Cross-Scene Adaptive Chip Defect Inspection",
+      "type": "paper",
+      "paper_id": "10.3390/chips5040049",
+      "source_name": "Crossref",
+      "year": "2026",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "venue": "Chips",
+      "url": "https://doi.org/10.3390/chips5040049",
+      "pdf_url": "",
+      "doi": "10.3390/chips5040049",
+      "abstract": "Chip defect inspection is indispensable for guaranteeing manufacturing yield and product reliability, yet inspection images acquired on a production line are subject to severe distribution shifts caused by illumination variation, optical path differences, surface reflection, fixture background changes and sensor noise. Most existing cross-scene inspection methods align distributions at a single scale, either by pixel-level style normalisation or by feature-level domain alignment, and consequently either distort fine defect boundaries or blur defect semantics. At the same time, they also rely on abundant target annotations and adapt slowly when a new product is introduced. This paper presents a joint adversarial meta-learning framework that couples dual-scale alignment with few-shot fast adaptation. A Dual-Scale Adversarial Adaptation Module (DSAM) optimises a pixel-level generative branch and a feature-level domain-adversarial branch inside one min–max objective, while a structure-preserving constraint prevents the generator from warping micro-defect contours. A cross-scale interaction and calibration module exchanges spatial statistics between the two branches and re-gates each branch on its own channel statistics and anchors the fused representation to class prototypes estimated from the few labelled support samples. A model-agnostic meta-learning scheme learns an initialisation that reaches a new scene within one or two gradient steps, and a maximum-mean-discrepancy-driven generator adapts the four loss weights to the measured shift intensity. Experiments on the public WM-811K wafer dataset and a self-collected chip packaging dataset under seven scene configurations show that the proposed framework outperforms single-scale adaptation, recent few-shot segmentation and meta-learning baselines in F1-score and mIoU, while requiring only one or two adaptation steps and a single forward pass at inference.",
+      "topics": [
+        "Segmentation",
         "Remote Sensing",
+        "Geospatial AI",
+        "Data"
+      ],
+      "category": "Downstream Task",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1050",
+        "1070",
+        "1071",
+        "20",
+        "21",
+        "302",
+        "7",
+        "997"
+      ],
+      "degree": 8
+    },
+    {
+      "id": "1070",
+      "name": "Taiheng Liu",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1069"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1071",
+      "name": "Chips",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1069"
+      ],
+      "degree": 1
+    },
+    {
+      "id": "1072",
+      "name": "Physics-inspired multimodal super-resolution for terahertz time-domain spectroscopic imaging",
+      "type": "paper",
+      "paper_id": "10.1117/12.3137641",
+      "source_name": "Crossref",
+      "year": "2026",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "venue": "Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)",
+      "url": "https://doi.org/10.1117/12.3137641",
+      "pdf_url": "",
+      "doi": "10.1117/12.3137641",
+      "abstract": "Terahertz time-domain spectroscopic (THz-TDS) imaging provides amplitude, phase, and temporal measurements that are useful for non-destructive inspection, but its spatial resolution and signal quality are constrained by diffraction, rasterscanning instability, and frequency-dependent attenuation. This paper develops a reproducible experimental study of physics-inspired super-resolution for aligned THz-TDS image data. We construct a THz-PSF degradation model that combines blur, attenuation, Gaussian noise, stripe-like scan noise, and downsampling, and evaluate single-modality and multimodal neural restoration models on 480 matched views from eight objects. A modality-aware fusion U-Net using amplitude, phase, and time-domain inputs achieves 16.49 dB PSNR and 0.805 SSIM for x2 restoration, slightly outperforming a direct concatenation U-Net and clearly outperforming single time-domain input. The results indicate that phase information is highly informative and that multimodal fusion is promising, but the present gain over a strong U-Net baseline remains modest.",
+      "topics": [
+        "Vision-Language",
+        "Segmentation",
         "Geospatial AI"
       ],
       "category": "Downstream Task",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1019",
-        "1035",
-        "1054",
-        "1068",
-        "1069",
-        "1070",
-        "1071",
+        "1073",
+        "1074",
+        "156",
+        "177",
+        "20",
         "21",
-        "22",
-        "29",
-        "36",
-        "7",
-        "88",
-        "997"
+        "46",
+        "781",
+        "983"
       ],
-      "degree": 14
+      "degree": 9
     },
     {
-      "id": "1068",
-      "name": "Sha Gao",
+      "id": "1073",
+      "name": "Jiangpeng Song",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1067",
-        "1069",
-        "1070"
-      ],
-      "degree": 3
-    },
-    {
-      "id": "1069",
-      "name": "Zhiwei Wu",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1067",
-        "1068",
-        "1070"
-      ],
-      "degree": 3
-    },
-    {
-      "id": "1070",
-      "name": "Qian(Chayn) Sun",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1067",
-        "1068",
-        "1069"
-      ],
-      "degree": 3
-    },
-    {
-      "id": "1071",
-      "name": "International Journal of Wildland Fire",
-      "type": "venue",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1067"
+        "1072"
       ],
       "degree": 1
     },
     {
-      "id": "1072",
-      "name": "Cross-sectoral wildlife health assessment of knowledge, attitudes, and practices in Alabama wildlife biologists",
-      "type": "paper",
-      "paper_id": "10.1071/wr25160",
-      "source_name": "Crossref",
-      "year": "2026",
-      "published": "2026-12-18",
-      "updated": "2026-12-06",
-      "venue": "Wildlife Research",
-      "url": "https://doi.org/10.1071/wr25160",
-      "pdf_url": "",
-      "doi": "10.1071/wr25160",
-      "abstract": "Context Wildlife are reservoirs for emergent diseases that threaten agriculture, domestic animals, and human health. Within a One Health framework, wildlife professionals influence decision-making processes, including surveillance and management that shape disease dynamics and wildlife health outcomes. Aims However, the knowledge, attitudes, and practices (KAP) of wildlife biologists regarding zoonoses remain poorly characterized in the USA. We aimed to establish a baseline understanding of KAP parameters among wildlife biologists. Methods We distributed a structured KAP survey across natural resource sectors in Alabama in 2024. We evaluated responses of 219 wildlife biologists at federal, state, university, non-governmental, and private sectors. Key results Knowledge was generally high and perceptions were generally consistent among respondents. However, individuals struggled with knowledge questions related to brucellosis and COVID-19. Spatially, greater knowledge of chronic wasting disease (CWD) clustered near Alabama’s first CWD detection zone. Knowledge scores were greater for biologists with more experience, routine collection or handling of samples, a hunting license, and at least a 4-year college degree. Perceptions were associated with education, experience in collection of field samples, and participation in a wildlife health course. Conclusions Although representation of some demographic groups among wildlife biologists has shifted substantially over the past several decades (e.g. female representation increased from 12.3% in the older generation to 43.1% in the younger generation), our results suggest that knowledge and perceptions remain generally consistent. Implications Our findings highlight the need for enhanced educational initiatives and interprofessional collaborations within a One Health framework.",
-      "topics": [
-        "Segmentation",
-        "Geospatial AI",
-        "Agriculture"
-      ],
-      "category": "Downstream Task",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1054",
-        "1073",
-        "1074",
-        "1075",
-        "1076",
-        "1077",
-        "1078",
-        "1079",
-        "121",
-        "20",
-        "21",
-        "644",
-        "928"
-      ],
-      "degree": 13
-    },
-    {
-      "id": "1073",
-      "name": "Travis E. Stoakley",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1074",
-        "1075",
-        "1076",
-        "1077",
-        "1078"
-      ],
-      "degree": 6
-    },
-    {
       "id": "1074",
-      "name": "Rylee D. Tomey",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1073",
-        "1075",
-        "1076",
-        "1077",
-        "1078"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1075",
-      "name": "Matthew T. McDonough",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1073",
-        "1074",
-        "1076",
-        "1077",
-        "1078"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1076",
-      "name": "Stephen J. Zenas",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1073",
-        "1074",
-        "1075",
-        "1077",
-        "1078"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1077",
-      "name": "Charles E. Rupprecht",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1073",
-        "1074",
-        "1075",
-        "1076",
-        "1078"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1078",
-      "name": "Stephen Ditchkoff",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1072",
-        "1073",
-        "1074",
-        "1075",
-        "1076",
-        "1077"
-      ],
-      "degree": 6
-    },
-    {
-      "id": "1079",
-      "name": "Wildlife Research",
+      "name": "Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)",
       "type": "venue",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21463,119 +21581,241 @@
       "degree": 1
     },
     {
-      "id": "1080",
-      "name": "Human-AI Translation of Figurative Language",
+      "id": "1075",
+      "name": "PACT: Continually Validated Plugin Composition for Frozen Vision-Language Earth Observation Agents",
       "type": "paper",
-      "paper_id": "10.4018/979-8-2600-1730-2.ch008",
+      "paper_id": "10.22541/essoar.15014415/v1",
       "source_name": "Crossref",
       "year": "2026",
       "published": "2026-12-18",
-      "updated": "2026-12-04",
-      "venue": "Translating Meaning, Metaphor, and Culture in a Digital World",
-      "url": "https://doi.org/10.4018/979-8-2600-1730-2.ch008",
+      "updated": "2026-12-18",
+      "venue": "",
+      "url": "https://doi.org/10.22541/essoar.15014415/v1",
       "pdf_url": "",
-      "doi": "10.4018/979-8-2600-1730-2.ch008",
-      "abstract": "This chapter analyzes how the figurative language in communication is preserved using human and Artificial Intelligence-based translation systems in digital communication. It emphasizes on metaphors, idioms, symbols, humor, emotional tone, and culturally embedded meanings which can be represented only with a combination of literal word replacement rather than literal translation. While AI translation tools enhance translation speed, accessibility, the preparation of drafts, and multilingual communication, they are less effective at grasping cultural memory, expectations of the audience, and metaphorical depth. With a conceptual and literature-based approach, the chapter proposes a framework of human/AI collaboration with four components: figurative meaning detection, conceptual mapping, cultural validation, and human refinement. It is a reminder of the need for machine efficiency with human cultural intelligence in the responsible translation process in the digital world to safeguard meaning, metaphor and cultural identity.",
+      "doi": "10.22541/essoar.15014415/v1",
+      "abstract": "Earth observation (EO) analysis is moving from one specialist model per task to a general assistant that answers arbitrary questions over imagery and metadata. The deployable engineering pattern is a frozen vision-language model (VLM) augmented by a small library of pluggable geoscientific tools: spectral-index computation, change-detection crops, object counting, coordinate and metadata lookup, and similar-image or temporal reference retrieval. Composition, however, changes the error structure. A wrong-season reference, an index saturated under thin cloud, or a coordinate-system mismatch enters the prompt silently, and a frozen model has no mechanism to question it. Existing practice either trusts tool outputs unconditionally or validates the pipeline end to end, which yields an average score but never a per-query verdict on whether this combination is still trustworthy under this scene. We present PACT, a certificate layer that leaves the VLM weights untouched and makes every query’s plugin composition auditable. A Plugin Validity Envelope (PVE) estimates per-plugin risk in a five-dimensional scene-attribute space and issues finite-sample Bernstein envelopes, separately per capability domain. A Composition Bound Certificate (CBC) corrects the independent sum of plugin bounds by evidence overlap, adds a directional conflict energy, exposes three readable components (out-of-envelope mass, conflict, bound width), and searches a sub-combination lattice for the lowest-risk acceptable set. A Continual Validation Loop (CVL) turns “is the certificate still valid?” into an anytime-valid eprocess test: violations tighten envelopes and roll back the combination, passes relax the bounds slowly, and every state is logged. On EO benchmarks, PACT reaches 93.85% average accuracy on RSVQA-LR (+1.56 over RSGPT), 67.42% on RSIEval, and 78.94 F1 on BigEarthNet; at risk budget ε = 0.05 it attains 89.68% coverage (vs. 85.20 for adaptive tool composition and 81.30 for split conformal), ECE 0.038, bound tightness 1.31, and 1.42 s latency per query with zero trainable parameters.",
       "topics": [
-        "Geospatial AI"
+        "Vision-Language",
+        "Segmentation",
+        "Retrieval",
+        "Remote Sensing",
+        "Agriculture",
+        "Benchmark"
       ],
-      "category": "Downstream Task",
-      "cluster": 2,
+      "category": "Foundation Model",
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1081",
+        "1076",
+        "1077",
+        "1078",
+        "1079",
+        "1080",
+        "111",
+        "20",
+        "262",
+        "46",
+        "968",
+        "977"
+      ],
+      "degree": 11
+    },
+    {
+      "id": "1076",
+      "name": "Yifan Lin",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1075",
+        "1077",
+        "1078",
+        "1079",
+        "1080"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1077",
+      "name": "Chenluo Xi",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1075",
+        "1076",
+        "1078",
+        "1079",
+        "1080"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1078",
+      "name": "Yuheng Bai",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1075",
+        "1076",
+        "1077",
+        "1079",
+        "1080"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1079",
+      "name": "Siyang Niu",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1075",
+        "1076",
+        "1077",
+        "1078",
+        "1080"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1080",
+      "name": "Zekai Lian",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1075",
+        "1076",
+        "1077",
+        "1078",
+        "1079"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1081",
+      "name": "OroraTech's OTC-P1: operational thermal satellite constellation and calibration framework for global near–real-time wildfire monitoring",
+      "type": "paper",
+      "paper_id": "10.1117/12.3123020",
+      "source_name": "Crossref",
+      "year": "2026",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "venue": "Earth Observing Missions and Sensors: Development, Implementation, and Characterization VII",
+      "url": "https://doi.org/10.1117/12.3123020",
+      "pdf_url": "",
+      "doi": "10.1117/12.3123020",
+      "abstract": "The growing frequency and intensity of wildfires, coupled with increasing demand for thermal Earth observation, require monitoring systems that combine rapid data delivery with robust radiometric performance. OroraTech is deploying a global thermal monitoring architecture based on a constellation of thermal infrared satellites designed to provide persistent observations for wildfire detection, land surface temperature retrieval, and climate-related hazard monitoring. This contribution presents the performance of OTC-P1, OroraTech’s first operational constellation of eight thermal satellites, and the calibration and validation framework that underpins its radiometric accuracy. Operating in both the mid-wave and long-wave infrared, the constellation provides global twice-daily coverage from a 4 a.m./4 p.m. orbit configuration and performs onboard processing up to Level-2 active fire detections. This approach reduces the latency between observation and alert dissemination from hours to minutes, enabling near–real-time situational awareness. To support scalable deployment of uncooled thermal imagers, a novel vicarious calibration strategy has been developed that combines deep-space observations, lunar calibration, Earth-view flatfield generation, and cross-calibration with established thermal missions including VIIRS, ECOSTRESS, GOES-ABI, and MTG-FCI. Validation results demonstrate Level-1 radiometric accuracies better than 2.3 K in the LWIR and 5.3 K in the MWIR, geolocation accuracy of approximately 350 m, and land surface temperature retrieval errors below 3 K relative to reference sensors. The resulting active fire product achieves performance comparable to VIIRS while providing near–real-time delivery and associated fire spread forecasts. These results demonstrate how calibrated commercial thermal constellations can complement existing public missions and form the foundation for future high-temporal-resolution global thermal monitoring systems.",
+      "topics": [
+        "Retrieval",
+        "Remote Sensing",
+        "Disaster"
+      ],
+      "category": "Downstream Task",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "106",
         "1082",
         "1083",
         "1084",
         "1085",
         "1086",
-        "21"
+        "1087",
+        "111",
+        "378",
+        "382",
+        "491",
+        "7"
       ],
-      "degree": 7
-    },
-    {
-      "id": "1081",
-      "name": "Xakkulov Yunusjon",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1080",
-        "1082",
-        "1083",
-        "1084",
-        "1085"
-      ],
-      "degree": 5
+      "degree": 12
     },
     {
       "id": "1082",
-      "name": "R. N. Ravikumar",
+      "name": "Mark Harrington",
       "type": "author",
-      "cluster": 2,
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1080",
         "1081",
         "1083",
         "1084",
-        "1085"
+        "1085",
+        "1086"
       ],
       "degree": 5
     },
     {
       "id": "1083",
-      "name": "Kishin Khajiboyev",
+      "name": "Andrea Spichtinger",
       "type": "author",
-      "cluster": 2,
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1080",
         "1081",
         "1082",
+        "1084",
+        "1085",
+        "1086"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1084",
+      "name": "Christian Mollière",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1081",
+        "1082",
+        "1083",
+        "1085",
+        "1086"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1085",
+      "name": "Allison Merritt",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1081",
+        "1082",
+        "1083",
+        "1084",
+        "1086"
+      ],
+      "degree": 5
+    },
+    {
+      "id": "1086",
+      "name": "Gurpreet Singh",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1081",
+        "1082",
+        "1083",
         "1084",
         "1085"
       ],
       "degree": 5
     },
     {
-      "id": "1084",
-      "name": "S. Aarthi",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1080",
-        "1081",
-        "1082",
-        "1083",
-        "1085"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1085",
-      "name": "Xasanov Raxmatulla Srajovich",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1080",
-        "1081",
-        "1082",
-        "1083",
-        "1084"
-      ],
-      "degree": 5
-    },
-    {
-      "id": "1086",
-      "name": "Translating Meaning, Metaphor, and Culture in a Digital World",
+      "id": "1087",
+      "name": "Earth Observing Missions and Sensors: Development, Implementation, and Characterization VII",
       "type": "venue",
-      "cluster": 2,
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1080"
+        "1081"
       ],
       "degree": 1
     }
@@ -29192,191 +29432,161 @@
     {
       "source": "1006",
       "target": "1013",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1006",
+      "target": "1014",
       "type": "published_in",
       "weight": 0.8
     },
     {
       "source": "1006",
-      "target": "20",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1006",
-      "target": "21",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1006",
-      "target": "9",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1014",
-      "target": "1015",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1014",
-      "target": "1016",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1014",
-      "target": "1017",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1014",
-      "target": "1018",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1014",
-      "target": "265",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1014",
-      "target": "20",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1014",
-      "target": "21",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1019",
-      "target": "1020",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1019",
-      "target": "1021",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1019",
-      "target": "1022",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1019",
-      "target": "1023",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1019",
-      "target": "20",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1019",
       "target": "111",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1019",
+      "source": "1006",
       "target": "36",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1024",
-      "target": "1025",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1024",
-      "target": "1026",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1024",
-      "target": "1027",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1024",
-      "target": "1028",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1024",
-      "target": "1029",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1024",
-      "target": "1030",
-      "type": "published_in",
-      "weight": 0.8
-    },
-    {
-      "source": "1024",
-      "target": "46",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1024",
-      "target": "7",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1031",
-      "target": "1032",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1031",
-      "target": "1033",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1031",
-      "target": "1034",
-      "type": "published_in",
-      "weight": 0.8
-    },
-    {
-      "source": "1031",
-      "target": "20",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1031",
+      "source": "1006",
       "target": "21",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1031",
+      "source": "1015",
+      "target": "1016",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1017",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1018",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1019",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1020",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1021",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1022",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1023",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1024",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1025",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1026",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1027",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1028",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1029",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1030",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1031",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1032",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1033",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1015",
+      "target": "1034",
+      "type": "published_in",
+      "weight": 0.8
+    },
+    {
+      "source": "1015",
+      "target": "20",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1015",
+      "target": "36",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1015",
       "target": "9",
       "type": "has_topic",
       "weight": 0.9
@@ -29425,7 +29635,7 @@
     },
     {
       "source": "1035",
-      "target": "36",
+      "target": "20",
       "type": "has_topic",
       "weight": 0.9
     },
@@ -29437,7 +29647,7 @@
     },
     {
       "source": "1035",
-      "target": "37",
+      "target": "9",
       "type": "has_topic",
       "weight": 0.9
     },
@@ -29449,79 +29659,91 @@
     },
     {
       "source": "1043",
-      "target": "1045",
-      "type": "published_in",
-      "weight": 0.8
-    },
-    {
-      "source": "1043",
-      "target": "111",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1043",
-      "target": "7",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1046",
-      "target": "1047",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1048",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1049",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1050",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "421",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1051",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1052",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1046",
-      "target": "1053",
-      "type": "published_in",
-      "weight": 0.8
-    },
-    {
-      "source": "1046",
       "target": "36",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1046",
+      "source": "1043",
+      "target": "21",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1043",
+      "target": "9",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1045",
+      "target": "1046",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1045",
+      "target": "1047",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1045",
+      "target": "1048",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1045",
+      "target": "1049",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1045",
+      "target": "265",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1045",
+      "target": "20",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1045",
+      "target": "21",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1050",
+      "target": "1051",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1050",
+      "target": "1052",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1050",
+      "target": "1053",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1050",
       "target": "7",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1050",
+      "target": "21",
       "type": "has_topic",
       "weight": 0.9
     },
@@ -29558,14 +29780,14 @@
     {
       "source": "1054",
       "target": "1060",
-      "type": "published_in",
-      "weight": 0.8
+      "type": "authored_by",
+      "weight": 1.0
     },
     {
       "source": "1054",
-      "target": "36",
-      "type": "has_topic",
-      "weight": 0.9
+      "target": "1061",
+      "type": "published_in",
+      "weight": 0.8
     },
     {
       "source": "1054",
@@ -29574,97 +29796,97 @@
       "weight": 0.9
     },
     {
-      "source": "1054",
-      "target": "21",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1061",
-      "target": "1062",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1061",
+      "source": "1062",
       "target": "1063",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1061",
+      "source": "1062",
       "target": "1064",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1061",
+      "source": "1062",
       "target": "1065",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1061",
-      "target": "1066",
       "type": "published_in",
       "weight": 0.8
     },
     {
-      "source": "1061",
-      "target": "20",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1061",
-      "target": "64",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1061",
-      "target": "21",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1067",
-      "target": "1068",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1067",
-      "target": "1069",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1067",
-      "target": "1070",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1067",
-      "target": "1071",
-      "type": "published_in",
-      "weight": 0.8
-    },
-    {
-      "source": "1067",
+      "source": "1062",
       "target": "36",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1067",
+      "source": "1062",
       "target": "7",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1067",
+      "source": "1062",
+      "target": "436",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1066",
+      "target": "1067",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1066",
+      "target": "1068",
+      "type": "published_in",
+      "weight": 0.8
+    },
+    {
+      "source": "1066",
+      "target": "265",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1066",
+      "target": "20",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1066",
+      "target": "21",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1069",
+      "target": "1070",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1069",
+      "target": "1071",
+      "type": "published_in",
+      "weight": 0.8
+    },
+    {
+      "source": "1069",
+      "target": "20",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1069",
+      "target": "7",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1069",
       "target": "21",
       "type": "has_topic",
       "weight": 0.9
@@ -29678,38 +29900,14 @@
     {
       "source": "1072",
       "target": "1074",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1072",
-      "target": "1075",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1072",
-      "target": "1076",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1072",
-      "target": "1077",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1072",
-      "target": "1078",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1072",
-      "target": "1079",
       "type": "published_in",
       "weight": 0.8
+    },
+    {
+      "source": "1072",
+      "target": "46",
+      "type": "has_topic",
+      "weight": 0.9
     },
     {
       "source": "1072",
@@ -29724,50 +29922,104 @@
       "weight": 0.9
     },
     {
-      "source": "1072",
-      "target": "644",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1080",
-      "target": "1081",
+      "source": "1075",
+      "target": "1076",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1080",
+      "source": "1075",
+      "target": "1077",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1075",
+      "target": "1078",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1075",
+      "target": "1079",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1075",
+      "target": "1080",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1075",
+      "target": "46",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1075",
+      "target": "20",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1075",
+      "target": "111",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1081",
       "target": "1082",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1080",
+      "source": "1081",
       "target": "1083",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1080",
+      "source": "1081",
       "target": "1084",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1080",
+      "source": "1081",
       "target": "1085",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1080",
+      "source": "1081",
       "target": "1086",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1081",
+      "target": "1087",
       "type": "published_in",
       "weight": 0.8
     },
     {
-      "source": "1080",
-      "target": "21",
+      "source": "1081",
+      "target": "111",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1081",
+      "target": "7",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1081",
+      "target": "382",
       "type": "has_topic",
       "weight": 0.9
     },
@@ -42330,6 +42582,12 @@
       "weight": 1.0
     },
     {
+      "source": "1007",
+      "target": "1013",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1008",
       "target": "1009",
       "type": "coauthor",
@@ -42354,6 +42612,12 @@
       "weight": 1.0
     },
     {
+      "source": "1008",
+      "target": "1013",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1009",
       "target": "1010",
       "type": "coauthor",
@@ -42372,6 +42636,12 @@
       "weight": 1.0
     },
     {
+      "source": "1009",
+      "target": "1013",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1010",
       "target": "1011",
       "type": "coauthor",
@@ -42384,26 +42654,26 @@
       "weight": 1.0
     },
     {
+      "source": "1010",
+      "target": "1013",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1011",
       "target": "1012",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1015",
-      "target": "1016",
+      "source": "1011",
+      "target": "1013",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1015",
-      "target": "1017",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1015",
-      "target": "1018",
+      "source": "1012",
+      "target": "1013",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42416,12 +42686,366 @@
     {
       "source": "1016",
       "target": "1018",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1019",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1020",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1021",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1022",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1023",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1016",
+      "target": "1033",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1017",
       "target": "1018",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1019",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1020",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1021",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1022",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1023",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1017",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1019",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1020",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1021",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1022",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1023",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1018",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1020",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1021",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1022",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1023",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1019",
+      "target": "1033",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42444,6 +43068,66 @@
       "weight": 1.0
     },
     {
+      "source": "1020",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1020",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1021",
       "target": "1022",
       "type": "coauthor",
@@ -42456,8 +43140,242 @@
       "weight": 1.0
     },
     {
+      "source": "1021",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1021",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1022",
       "target": "1023",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1022",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1024",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1023",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1025",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1026",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1027",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1028",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1024",
+      "target": "1033",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42486,6 +43404,30 @@
       "weight": 1.0
     },
     {
+      "source": "1025",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1025",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1025",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1025",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1026",
       "target": "1027",
       "type": "coauthor",
@@ -42504,6 +43446,30 @@
       "weight": 1.0
     },
     {
+      "source": "1026",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1026",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1026",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1026",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1027",
       "target": "1028",
       "type": "coauthor",
@@ -42516,8 +43482,110 @@
       "weight": 1.0
     },
     {
+      "source": "1027",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1027",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1027",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1027",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1028",
       "target": "1029",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1028",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1028",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1028",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1028",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1029",
+      "target": "1030",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1029",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1029",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1029",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1030",
+      "target": "1031",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1030",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1030",
+      "target": "1033",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1031",
+      "target": "1032",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1031",
+      "target": "1033",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42618,6 +43686,24 @@
       "weight": 1.0
     },
     {
+      "source": "1046",
+      "target": "1047",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1046",
+      "target": "1048",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1046",
+      "target": "1049",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1047",
       "target": "1048",
       "type": "coauthor",
@@ -42630,116 +43716,26 @@
       "weight": 1.0
     },
     {
-      "source": "1047",
-      "target": "1050",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1047",
-      "target": "421",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1047",
-      "target": "1051",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1047",
-      "target": "1052",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
       "source": "1048",
       "target": "1049",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1048",
-      "target": "1050",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1048",
-      "target": "421",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1048",
-      "target": "1051",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1048",
-      "target": "1052",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1049",
-      "target": "1050",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1049",
-      "target": "421",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1049",
-      "target": "1051",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1049",
-      "target": "1052",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1050",
-      "target": "421",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1050",
-      "target": "1051",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1050",
+      "source": "1051",
       "target": "1052",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1051",
-      "target": "421",
+      "target": "1053",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1052",
-      "target": "421",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1051",
-      "target": "1052",
+      "target": "1053",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42768,6 +43764,12 @@
       "weight": 1.0
     },
     {
+      "source": "1055",
+      "target": "1060",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1056",
       "target": "1057",
       "type": "coauthor",
@@ -42786,6 +43788,12 @@
       "weight": 1.0
     },
     {
+      "source": "1056",
+      "target": "1060",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1057",
       "target": "1058",
       "type": "coauthor",
@@ -42798,134 +43806,32 @@
       "weight": 1.0
     },
     {
+      "source": "1057",
+      "target": "1060",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
       "source": "1058",
       "target": "1059",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1062",
-      "target": "1063",
+      "source": "1058",
+      "target": "1060",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1062",
-      "target": "1064",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1062",
-      "target": "1065",
+      "source": "1059",
+      "target": "1060",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1063",
       "target": "1064",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1063",
-      "target": "1065",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1064",
-      "target": "1065",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1068",
-      "target": "1069",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1068",
-      "target": "1070",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1069",
-      "target": "1070",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1073",
-      "target": "1074",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1073",
-      "target": "1075",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1073",
-      "target": "1076",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1073",
-      "target": "1077",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1073",
-      "target": "1078",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1074",
-      "target": "1075",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1074",
-      "target": "1076",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1074",
-      "target": "1077",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1074",
-      "target": "1078",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1075",
-      "target": "1076",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1075",
-      "target": "1077",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1075",
-      "target": "1078",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42938,6 +43844,18 @@
     {
       "source": "1076",
       "target": "1078",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1076",
+      "target": "1079",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1076",
+      "target": "1080",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42948,44 +43866,56 @@
       "weight": 1.0
     },
     {
-      "source": "1081",
-      "target": "1082",
+      "source": "1077",
+      "target": "1079",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1081",
+      "source": "1077",
+      "target": "1080",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1078",
+      "target": "1079",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1078",
+      "target": "1080",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1079",
+      "target": "1080",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1082",
       "target": "1083",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1081",
+      "source": "1082",
       "target": "1084",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1081",
+      "source": "1082",
       "target": "1085",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1082",
-      "target": "1083",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1082",
-      "target": "1084",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1082",
-      "target": "1085",
+      "target": "1086",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -42998,12 +43928,30 @@
     {
       "source": "1083",
       "target": "1085",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1083",
+      "target": "1086",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1084",
       "target": "1085",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1084",
+      "target": "1086",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1085",
+      "target": "1086",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -43782,12 +44730,6 @@
       "weight": 0.5675
     },
     {
-      "source": "406",
-      "target": "1046",
-      "type": "related_paper",
-      "weight": 0.567
-    },
-    {
       "source": "185",
       "target": "812",
       "type": "related_paper",
@@ -44352,12 +45294,6 @@
       "weight": 0.4911
     },
     {
-      "source": "82",
-      "target": "1024",
-      "type": "related_paper",
-      "weight": 0.4871
-    },
-    {
       "source": "639",
       "target": "694",
       "type": "related_paper",
@@ -44460,12 +45396,6 @@
       "weight": 0.4755
     },
     {
-      "source": "781",
-      "target": "1024",
-      "type": "related_paper",
-      "weight": 0.4738
-    },
-    {
       "source": "204",
       "target": "318",
       "type": "related_paper",
@@ -44500,12 +45430,6 @@
       "target": "185",
       "type": "related_paper",
       "weight": 0.472
-    },
-    {
-      "source": "724",
-      "target": "1024",
-      "type": "related_paper",
-      "weight": 0.4689
     },
     {
       "source": "135",
@@ -44562,12 +45486,6 @@
       "weight": 0.4633
     },
     {
-      "source": "38",
-      "target": "1024",
-      "type": "related_paper",
-      "weight": 0.4628
-    },
-    {
       "source": "96",
       "target": "923",
       "type": "related_paper",
@@ -44588,6 +45506,12 @@
     {
       "source": "38",
       "target": "82",
+      "type": "related_paper",
+      "weight": 0.46
+    },
+    {
+      "source": "38",
+      "target": "156",
       "type": "related_paper",
       "weight": 0.46
     },
@@ -44718,12 +45642,6 @@
       "weight": 0.4377
     },
     {
-      "source": "1035",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4371
-    },
-    {
       "source": "292",
       "target": "705",
       "type": "related_paper",
@@ -44748,10 +45666,16 @@
       "weight": 0.4357
     },
     {
-      "source": "1054",
-      "target": "1067",
+      "source": "156",
+      "target": "1072",
       "type": "related_paper",
-      "weight": 0.4326
+      "weight": 0.434
+    },
+    {
+      "source": "88",
+      "target": "1050",
+      "type": "related_paper",
+      "weight": 0.4323
     },
     {
       "source": "213",
@@ -44790,6 +45714,12 @@
       "weight": 0.428
     },
     {
+      "source": "177",
+      "target": "1072",
+      "type": "related_paper",
+      "weight": 0.428
+    },
+    {
       "source": "217",
       "target": "724",
       "type": "related_paper",
@@ -44802,34 +45732,28 @@
       "weight": 0.4257
     },
     {
-      "source": "997",
-      "target": "1054",
+      "source": "781",
+      "target": "1072",
       "type": "related_paper",
-      "weight": 0.4249
+      "weight": 0.4257
     },
     {
-      "source": "406",
-      "target": "1061",
+      "source": "983",
+      "target": "1072",
       "type": "related_paper",
-      "weight": 0.4247
+      "weight": 0.4257
+    },
+    {
+      "source": "22",
+      "target": "1050",
+      "type": "related_paper",
+      "weight": 0.4254
     },
     {
       "source": "262",
       "target": "327",
       "type": "related_paper",
       "weight": 0.4244
-    },
-    {
-      "source": "1054",
-      "target": "1072",
-      "type": "related_paper",
-      "weight": 0.4234
-    },
-    {
-      "source": "22",
-      "target": "1067",
-      "type": "related_paper",
-      "weight": 0.4229
     },
     {
       "source": "141",
@@ -44850,22 +45774,16 @@
       "weight": 0.422
     },
     {
-      "source": "1035",
-      "target": "1067",
-      "type": "related_paper",
-      "weight": 0.4217
-    },
-    {
       "source": "318",
       "target": "338",
       "type": "related_paper",
       "weight": 0.4214
     },
     {
-      "source": "29",
-      "target": "1067",
+      "source": "22",
+      "target": "1043",
       "type": "related_paper",
-      "weight": 0.4207
+      "weight": 0.4202
     },
     {
       "source": "334",
@@ -44874,28 +45792,16 @@
       "weight": 0.42
     },
     {
-      "source": "1046",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4192
-    },
-    {
       "source": "131",
       "target": "406",
       "type": "related_paper",
       "weight": 0.4184
     },
     {
-      "source": "88",
-      "target": "1067",
+      "source": "1035",
+      "target": "1043",
       "type": "related_paper",
-      "weight": 0.4178
-    },
-    {
-      "source": "22",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4167
+      "weight": 0.4169
     },
     {
       "source": "213",
@@ -44926,12 +45832,6 @@
       "target": "781",
       "type": "related_paper",
       "weight": 0.4153
-    },
-    {
-      "source": "88",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4147
     },
     {
       "source": "22",
@@ -44970,28 +45870,16 @@
       "weight": 0.4133
     },
     {
+      "source": "677",
+      "target": "1043",
+      "type": "related_paper",
+      "weight": 0.4133
+    },
+    {
       "source": "29",
       "target": "677",
       "type": "related_paper",
       "weight": 0.4132
-    },
-    {
-      "source": "1019",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4129
-    },
-    {
-      "source": "1019",
-      "target": "1067",
-      "type": "related_paper",
-      "weight": 0.4128
-    },
-    {
-      "source": "131",
-      "target": "1061",
-      "type": "related_paper",
-      "weight": 0.4125
     },
     {
       "source": "100",
@@ -45024,14 +45912,14 @@
       "weight": 0.4116
     },
     {
-      "source": "29",
-      "target": "1035",
-      "type": "related_paper",
-      "weight": 0.4113
-    },
-    {
       "source": "177",
       "target": "989",
+      "type": "related_paper",
+      "weight": 0.411
+    },
+    {
+      "source": "309",
+      "target": "1066",
       "type": "related_paper",
       "weight": 0.411
     },
@@ -45048,34 +45936,22 @@
       "weight": 0.4105
     },
     {
-      "source": "347",
-      "target": "983",
-      "type": "related_paper",
-      "weight": 0.4105
-    },
-    {
       "source": "309",
       "target": "968",
       "type": "related_paper",
       "weight": 0.4104
     },
     {
-      "source": "1019",
-      "target": "1035",
+      "source": "1015",
+      "target": "1043",
       "type": "related_paper",
       "weight": 0.4104
     },
     {
-      "source": "997",
-      "target": "1067",
+      "source": "29",
+      "target": "88",
       "type": "related_paper",
-      "weight": 0.4091
-    },
-    {
-      "source": "923",
-      "target": "1046",
-      "type": "related_paper",
-      "weight": 0.409
+      "weight": 0.4095
     },
     {
       "source": "0",
@@ -45084,26 +45960,20 @@
       "weight": 0.4088
     },
     {
-      "source": "1006",
-      "target": "1031",
-      "type": "related_paper",
-      "weight": 0.4087
-    },
-    {
-      "source": "677",
-      "target": "1019",
-      "type": "related_paper",
-      "weight": 0.408
-    },
-    {
       "source": "620",
       "target": "946",
       "type": "related_paper",
       "weight": 0.4078
     },
     {
-      "source": "1019",
-      "target": "1043",
+      "source": "968",
+      "target": "1066",
+      "type": "related_paper",
+      "weight": 0.4076
+    },
+    {
+      "source": "302",
+      "target": "997",
       "type": "related_paper",
       "weight": 0.4075
     },
@@ -45112,18 +45982,6 @@
       "target": "658",
       "type": "related_paper",
       "weight": 0.4071
-    },
-    {
-      "source": "989",
-      "target": "1019",
-      "type": "related_paper",
-      "weight": 0.4069
-    },
-    {
-      "source": "677",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4068
     },
     {
       "source": "10",
@@ -45138,22 +45996,46 @@
       "weight": 0.4063
     },
     {
+      "source": "302",
+      "target": "1069",
+      "type": "related_paper",
+      "weight": 0.4063
+    },
+    {
+      "source": "10",
+      "target": "989",
+      "type": "related_paper",
+      "weight": 0.4061
+    },
+    {
       "source": "121",
       "target": "445",
       "type": "related_paper",
       "weight": 0.4059
     },
     {
-      "source": "1006",
-      "target": "1019",
+      "source": "997",
+      "target": "1069",
       "type": "related_paper",
       "weight": 0.4059
     },
     {
       "source": "121",
+      "target": "1035",
+      "type": "related_paper",
+      "weight": 0.4056
+    },
+    {
+      "source": "893",
       "target": "1006",
       "type": "related_paper",
       "weight": 0.4056
+    },
+    {
+      "source": "1050",
+      "target": "1069",
+      "type": "related_paper",
+      "weight": 0.4053
     },
     {
       "source": "242",
@@ -45180,6 +46062,18 @@
       "weight": 0.405
     },
     {
+      "source": "29",
+      "target": "1006",
+      "type": "related_paper",
+      "weight": 0.4049
+    },
+    {
+      "source": "937",
+      "target": "1015",
+      "type": "related_paper",
+      "weight": 0.4044
+    },
+    {
       "source": "213",
       "target": "766",
       "type": "related_paper",
@@ -45192,26 +46086,38 @@
       "weight": 0.4042
     },
     {
+      "source": "22",
+      "target": "1035",
+      "type": "related_paper",
+      "weight": 0.4037
+    },
+    {
       "source": "558",
       "target": "658",
       "type": "related_paper",
       "weight": 0.4029
     },
     {
-      "source": "121",
-      "target": "1072",
+      "source": "131",
+      "target": "1062",
       "type": "related_paper",
-      "weight": 0.4028
+      "weight": 0.4026
     },
     {
-      "source": "928",
-      "target": "1072",
+      "source": "1015",
+      "target": "1035",
       "type": "related_paper",
       "weight": 0.4024
     },
     {
+      "source": "677",
+      "target": "1006",
+      "type": "related_paper",
+      "weight": 0.4023
+    },
+    {
       "source": "977",
-      "target": "1014",
+      "target": "1045",
       "type": "related_paper",
       "weight": 0.4021
     },
@@ -45234,34 +46140,28 @@
       "weight": 0.4014
     },
     {
-      "source": "989",
-      "target": "1031",
-      "type": "related_paper",
-      "weight": 0.4012
-    },
-    {
       "source": "309",
       "target": "507",
       "type": "related_paper",
       "weight": 0.4009
     },
     {
-      "source": "728",
-      "target": "1054",
-      "type": "related_paper",
-      "weight": 0.4005
-    },
-    {
-      "source": "22",
-      "target": "1031",
-      "type": "related_paper",
-      "weight": 0.4004
-    },
-    {
       "source": "0",
       "target": "238",
       "type": "related_paper",
       "weight": 0.3983
+    },
+    {
+      "source": "968",
+      "target": "1075",
+      "type": "related_paper",
+      "weight": 0.3982
+    },
+    {
+      "source": "106",
+      "target": "1081",
+      "type": "related_paper",
+      "weight": 0.398
     },
     {
       "source": "242",
@@ -45286,12 +46186,6 @@
       "target": "977",
       "type": "related_paper",
       "weight": 0.3974
-    },
-    {
-      "source": "575",
-      "target": "1061",
-      "type": "related_paper",
-      "weight": 0.3971
     },
     {
       "source": "117",
@@ -45342,20 +46236,32 @@
       "weight": 0.3955
     },
     {
+      "source": "1045",
+      "target": "1066",
+      "type": "related_paper",
+      "weight": 0.3951
+    },
+    {
+      "source": "378",
+      "target": "1081",
+      "type": "related_paper",
+      "weight": 0.3936
+    },
+    {
       "source": "622",
       "target": "746",
       "type": "related_paper",
       "weight": 0.3936
     },
     {
-      "source": "106",
-      "target": "1019",
+      "source": "977",
+      "target": "1075",
       "type": "related_paper",
-      "weight": 0.3929
+      "weight": 0.3926
     },
     {
       "source": "968",
-      "target": "1014",
+      "target": "1045",
       "type": "related_paper",
       "weight": 0.3918
     },
@@ -45370,6 +46276,12 @@
       "target": "959",
       "type": "related_paper",
       "weight": 0.3915
+    },
+    {
+      "source": "491",
+      "target": "1081",
+      "type": "related_paper",
+      "weight": 0.3903
     },
     {
       "source": "633",
@@ -45390,18 +46302,6 @@
       "weight": 0.39
     },
     {
-      "source": "106",
-      "target": "1043",
-      "type": "related_paper",
-      "weight": 0.3888
-    },
-    {
-      "source": "491",
-      "target": "1043",
-      "type": "related_paper",
-      "weight": 0.3887
-    },
-    {
       "source": "131",
       "target": "575",
       "type": "related_paper",
@@ -45418,6 +46318,12 @@
       "target": "177",
       "type": "related_paper",
       "weight": 0.3865
+    },
+    {
+      "source": "262",
+      "target": "1075",
+      "type": "related_paper",
+      "weight": 0.3859
     },
     {
       "source": "461",
@@ -45448,12 +46354,6 @@
       "target": "966",
       "type": "related_paper",
       "weight": 0.3848
-    },
-    {
-      "source": "309",
-      "target": "1014",
-      "type": "related_paper",
-      "weight": 0.3846
     },
     {
       "source": "65",
@@ -45496,6 +46396,30 @@
       "target": "112",
       "type": "related_paper",
       "weight": 0.3664
+    },
+    {
+      "source": "620",
+      "target": "728",
+      "type": "related_paper",
+      "weight": 0.3633
+    },
+    {
+      "source": "242",
+      "target": "1054",
+      "type": "related_paper",
+      "weight": 0.3604
+    },
+    {
+      "source": "47",
+      "target": "1054",
+      "type": "related_paper",
+      "weight": 0.355
+    },
+    {
+      "source": "959",
+      "target": "1054",
+      "type": "related_paper",
+      "weight": 0.355
     },
     {
       "source": "821",
