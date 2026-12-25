@@ -4351,6 +4351,222 @@
     "query": "\"geo-localization\" satellite"
   },
   {
+    "id": "10.1364/oe.622468",
+    "source": "Crossref",
+    "title": "Deep learning-based localization of point spread function for robust nanoparticle tracking analysis in optofluidic fibers",
+    "authors": [
+      "Fengji Gui",
+      "Hang Shu",
+      "Xuelin Lei",
+      "Zhengji Li",
+      "Ying Wan",
+      "Markus A. Schmidt"
+    ],
+    "published": "2026-12-28",
+    "updated": "2026-12-17",
+    "venue": "Optics Express",
+    "url": "https://doi.org/10.1364/oe.622468",
+    "pdf_url": "",
+    "doi": "10.1364/oe.622468",
+    "abstract": "Fiber-assisted nanoparticle tracking analysis enables ultra-long and label-free single-particle detection, yet conventional data processing remains highly noise-sensitive and dependent on elaborate parameter tuning, limiting the detection of low signal-to-noise nanoparticles. Here, we integrate a lightweight U-Net convolutional neural network into the data processing to predict Gaussian heatmaps for robust nanoparticle detection, followed by sub-pixel refinement on the original images. Simulations demonstrate that this approach successfully recovers dim nanoparticles missed by conventional processing while maintaining comparable localization accuracy. In the experimental recording, U-Net improved trajectory continuity and yielded comparable hydrodynamic diameters, with an approximately 9% lower mean MSD intercept across all retained trajectory segments than Trackpy. This lightweight workflow improves the detection of weakly scattering nanoparticles in simulations and can be applied to experimental FaNTA images, with potential applications in nanomaterial characterization and biochemical sensing.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1149/1945-7111/aecfb5",
+    "source": "Crossref",
+    "title": "Health Prediction of Lithium-Ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model",
+    "authors": [
+      "Rong Zhang",
+      "Xilong Li",
+      "Hai Wang"
+    ],
+    "published": "2026-12-28",
+    "updated": "2026-12-16",
+    "venue": "Journal of The Electrochemical Society",
+    "url": "https://doi.org/10.1149/1945-7111/aecfb5",
+    "pdf_url": "",
+    "doi": "10.1149/1945-7111/aecfb5",
+    "abstract": "To address high-precision state-of-health (SOH) prediction for lithium-ion batteries under fast-charging conditions, this study proposes a cross-rate transfer learning framework based on an improved TCN-Transformer model with variable hyperparameter optimization. Full-lifecycle high-rate charge–discharge experiments are conducted on LG pouch cells, and multi-dimensional health features are extracted from multi-source public datasets (NASA, University of Maryland, Xi’an Jiaotong University) and selected via Pearson correlation analysis. A hybrid model is constructed: the upper layer uses a temporal convolutional network (TCN) to extract local temporal features, while the lower layer employs an enhanced Transformer encoder with variable relative position encoding and a causal mask to capture long-term dependencies. A pre-training and fine-tuning transfer strategy is adopted. During transfer to the high-rate target domain, TCN parameters are fixed, and the Golden Jackal Optimization (GJO) algorithm dynamically optimizes Transformer hyperparameters to mitigate feature mismatch. Cross-validation results show that the proposed GJO-TCN-Transformer model achieves excellent generalization and tracking accuracy, significantly outperforming comparison models. The method yields a mean absolute error (MAE) of 0.298% and a mean absolute percentage error (MAPE) of 0.325 %, effectively reducing the acquisition cost of high-rate aging data and providing a reliable solution for SOH estimation under complex working conditions.",
+    "topics": [
+      "Foundation Models",
+      "Prediction",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"cross-view matching\" satellite"
+  },
+  {
+    "id": "10.15316/selcukjafsci.2022314",
+    "source": "Crossref",
+    "title": "UAS-Based Preliminary Plant Disease Screening Through Leaf-Color Indicators Using an EfficientDet-Based Model",
+    "authors": [
+      "Pankaj Mishra",
+      "Erdem Erdemir",
+      "Suryadip Chakraborty"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-24",
+    "venue": "Selcuk Journal of Agriculture and Food Sciences",
+    "url": "https://doi.org/10.15316/selcukjafsci.2022314",
+    "pdf_url": "",
+    "doi": "10.15316/selcukjafsci.2022314",
+    "abstract": "Detecting anomalies in plant leaves can be challenging due to varying illumination, complex backgrounds and seasonal variation. Dogwood leaves will also have varying colours based on their maturity and environmental factors which can cause confusion when identifying symptoms of disease.This study presents a framework that combines an Unmanned Aerial System (UAS) with an optimized EfficientDet-B0 model to identify and locate visible color variations in dogwood leaves. A UAS equipped with a ZED stereo camera and NVIDIA Jetson Nano was used to collect images under outdoor conditions. The dataset included 229 leaf images with 9,158 annotated instances representing ten color-based categories. Of these, 181 images containing 7,028 instances were used for training, and 48 images containing 2,130 instances were used for evaluation. The proposed model uses an EfficientNet-B0 backbone and a Bidirectional Feature Pyramid Network (BiFPN), with improvements to feature fusion that emphasize high-resolution P3 and P4 features. Model performance was evaluated using standard object detection metrics and an ablation study. The optimized model achieved an mAP@0.5 of 86.1%, compared with 78.6% for the baseline model, an improvement of 7.5 percentage points. These findings suggest that the proposed approach can improve the detection of visible leaf-color variations and support preliminary plant health screening. However, leaf color alone cannot confirm the presence of a disease because similar changes may result from seasonal processes, nutrient deficiencies, or environmental stress. The study is also limited by its relatively small dataset and the absence of quantitative onboard inference testing. Future work will focus on expanding the dataset, improving evaluation across different field conditions, and testing real-time model performance on embedded hardware.",
+    "topics": [
+      "Detection",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.15316/selcukjafsci.1982801",
+    "source": "Crossref",
+    "title": "Spatial Clustering-Assisted Stacked Ensemble Learning and Explainable Artificial Intelligence Approach for Wheat Yield Prediction",
+    "authors": [
+      "Ayhan Doğan",
+      "Cihan Ünal"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-24",
+    "venue": "Selcuk Journal of Agriculture and Food Sciences",
+    "url": "https://doi.org/10.15316/selcukjafsci.1982801",
+    "pdf_url": "",
+    "doi": "10.15316/selcukjafsci.1982801",
+    "abstract": "This study presents an auditable machine-learning framework for province-level wheat yield prediction in Türkiye by integrating spatial generalization, feature engineering, group-aware stacked ensemble learning, and explainable artificial intelligence (XAI). A province-year panel covering 2015–2024 was constructed, resulting in 711 observations after the inclusion of one-year lagged yield information. Wheat yield was modeled using production area, temperature, precipitation, growing degree days (GDD), critical spring rainfall, geographic coordinates, and lagged yield. To reduce spatial leakage, external evaluation was performed with Group K-Fold cross-validation (GroupKFold), while the out-of-fold (OOF) predictions used to train the stacking meta-learner were also generated under province-level group constraints. In addition, the K-Means agricultural-region label was fitted only within each training fold and assessed through feature-sensitivity scenarios. In group-aware cross-validation, the stacked ensemble achieved the highest average coefficient of determination (R² = 0.664), although its advantage over Categorical Boosting (CatBoost) was not statistically significant. The sensitivity analysis showed that removing lagged yield caused the largest performance degradation, whereas the K-Means label provided a limited but complementary contribution. Shapley additive explanations (SHAP) and permutation-importance analyses indicated that lagged yield, temperature, and spring rainfall were the main drivers of prediction. The proposed framework contributes by combining spatially robust evaluation with interpretable province-level decision support rather than relying solely on marginal accuracy gains.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
+    "id": "10.1108/qmr-05-2026-0129",
+    "source": "Crossref",
+    "title": "Marketplace crisis communication: a multimodal analysis of retail closure signage",
+    "authors": [
+      "Zsófia Tóth",
+      "Sally McKechnie",
+      "Nikolina Koporcic",
+      "Tristan Emerson",
+      "Muzna Shehzad"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-24",
+    "venue": "Qualitative Market Research: An International Journal",
+    "url": "https://doi.org/10.1108/qmr-05-2026-0129",
+    "pdf_url": "",
+    "doi": "10.1108/qmr-05-2026-0129",
+    "abstract": "Purpose This paper aims to examine how retailers used temporary closure posters as a form of crisis communication during the COVID-19 pandemic. It investigates how these material, non-digital artefacts shaped relational and interpretive practices within disrupted marketplace conditions across two UK national lockdowns. Design/methodology/approach A qualitative, multimodal social semiotic analysis was conducted on a corpus of 417 temporary retail closure posters collected during the first two UK national lockdowns (167 and 250, respectively). Drawing on Kress and van Leeuwen’s (2001) framework, each poster was deductively coded for linguistic, functional and visual features, followed by an inductive, data-driven approach. Supplementary insights were drawn from analysis of two consumer focus groups and four managerial interviews. Findings Poster language, function and design differed between the two lockdown corpora. Affective language, synthetic personalisation and letter-format posters were less prominent in the second corpus, while standardised, professionally designed signage foregrounding public-health guidance became more prominent. The analysis identifies a “comrade-in-arms” orientation expressing solidarity and shared concern, interpreted in relation to Situational Crisis Communication Theory’s (SCCT) victim-cluster responses. Research limitations/implications The corpus is geographically limited to one UK city, which may restrict generalisability. Future research could examine pandemic-related window signage across different national and cultural contexts. Practical implications Retailers navigating future crises should combine relational address with clear information, updating signage as restrictions, opening arrangements and available services change. Originality/value This study repositions mundane shop window signs as rich semiotic artefacts and introduces a “comrade-in-arms” orientation that complements SCCT’s victim-cluster responses in decentralised, place-based, non-digital crisis communication.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI",
+      "Urban",
+      "Data"
+    ],
+    "category": "Data",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.15316/selcukjafsci.1968248",
+    "source": "Crossref",
+    "title": "Classification of Mushroom Species Using Deep Learning",
+    "authors": [
+      "Halil Kıneyn",
+      "Mehmet Fırat Baran",
+      "Erhan Kahya"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-24",
+    "venue": "Selcuk Journal of Agriculture and Food Sciences",
+    "url": "https://doi.org/10.15316/selcukjafsci.1968248",
+    "pdf_url": "",
+    "doi": "10.15316/selcukjafsci.1968248",
+    "abstract": "Proper identification of mushrooms is crucial for food safety and public health. The morphological similarity between poisonous and edible mushrooms increases the risk of misidentification and can lead to serious health problems. In this study, the performance of YOLOv8-based object detection models was evaluated for the automatic detection of poisonous and non-poisonous mushrooms under natural environmental conditions. The data set comprised images of Pleurotus ostreatus (oyster mushroom), Agaricus bisporus (chestnut mushroom), and Amanita muscaria (fly agaric). After data augmentation, a total of 921 images and 3,650 annotations were obtained. The YOLOv8n, YOLOv8s, YOLOv8m, YOLOv8l, and YOLOv8xl model variants were trained and compared under identical training conditions. Model performance was evaluated using Precision, Recall, F1-Score, mAP@0.50, and mAP@0.50:0.95 metrics. The results showed that increasing model scale does not linearly improve performance. The YOLOv8m model achieved 76.54% Precision, 84.09% Recall, 80.14% F1-Score, 85.15% mAP@0.50, and 52.25% mAP@0.50:0.95, exhibiting the most balanced performance among all models. Additionally, analyses of training losses and model scale indicated that YOLOv8m is the most suitable structure in terms of accuracy, generalisation ability, and computational efficiency. The findings demonstrate that deep learning-based object detection methods can be used effectively in mushroom safety applications, biological image analysis, and intelligent decision support systems.",
+    "topics": [
+      "Detection",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.47836/pbs.112.04",
+    "source": "Crossref",
+    "title": "Multi-Label Wafer Defect Classification Using Uncertainty-Aware Semi-Supervised Learning",
+    "authors": [
+      "Wei Jian Tan",
+      "Anis Salwa Mohd Khairuddin",
+      "Effariza Hanafi"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-23",
+    "venue": "Intelligent Engineering Systems: Emerging Technologies and Applications",
+    "url": "https://doi.org/10.47836/pbs.112.04",
+    "pdf_url": "",
+    "doi": "10.47836/pbs.112.04",
+    "abstract": "In modern semiconductor manufacturing, maximizing production yield relies fundamentally on the rapid classification of spatial defect patterns on Wafer Bin Maps (WBM). These defect patterns act as crucial diagnostic indicators of yield-limiting equipment failures, such as etching irregularities or chemical-mechanical polishing (CMP) inconsistencies. While deep learning models like Convolutional Neural Networks (CNNs) are the industry standard for automating WBM defect classification, their diagnostic success fundamentally requires massive, exhaustively annotated datasets (Kyeong & Kim, 2018). However, the industry faces a severe and compounding annotation bottleneck. Modern fabrication facilities generate hundreds of thousands of wafer maps, yet only a minute fraction can be manually annotated by domain experts due to prohibitive costs and labor constraints (Shen et al., 2022; Wu et al., 2014). Furthermore, industrial datasets like WM-811K suffer from extreme class imbalances, leaving the vast majority of production data unannotated and underutilized. This challenge is severely compounded by the geometric complexity of real-world manufacturing. While traditional academic baseline models focus heavily on single-type defect classification, physical fabrication frequently produces multiple, overlapping mixed-type defects (Liu et al., 2025). This geometric complexity creates severe spatial occlusion and destructive feature interference, a challenge rarely addressed in standard literature, rendering traditional classification boundaries ineffective (Chen et al., 2023).",
+    "topics": [
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.47836/pbs.100.08",
+    "source": "Crossref",
+    "title": "Knowledge, Attitude, Practice and Self-Confidence Towards Cardiopulmonary Resuscitation Among Registered Nurses in a Tertiary Teaching Hospital",
+    "authors": [
+      "Faizah Zulkifli",
+      "Mardhiah Ab Manan",
+      "Noor Hanita Zaini",
+      "Nadeeka Gunarathne"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-23",
+    "venue": "Evidence-Based Nursing: Bridging Research and Clinical Practice",
+    "url": "https://doi.org/10.47836/pbs.100.08",
+    "pdf_url": "",
+    "doi": "10.47836/pbs.100.08",
+    "abstract": "Cardiovascular disease remains one of the main causes of death worldwide and is a major health concern in Malaysia, ischaemic heart disease still resulting in a large number of deaths (Department of Statistics Malaysia, 2024). Because cardiac arrest is a time-critical emergency, survival largely depends on early recognition and the prompt provision of high-quality cardiopulmonary resuscitation (CPR) (American Heart Association [AHA], 2020). In hospital settings, nurses are frequently considered in relation to the initial detection and handling of cardiac arrest; therefore their ability to respond must go beyond just knowing the CPR guidelines since it also involves having the correct attitudes, being able to apply what they know in practice, and the confidence to act. Although Basic Life Support (BLS) training is necessary for learning CPR, it by itself does not guarantee that competence will be maintained after one is certified. Knowledge and psychomotor skills may deteriorate if there is no opportunity for frequent practice and reinforcement (Oermann et al., 2020; Greif et al., 2021). Previous studies conducted in Malaysia have identified deficiencies or inconsistencies in the CPR knowledge and performance of nurses, even though they had undergone training earlier (Chua et al., 2021; Mughni & Hafizuddin, 2024). Yet, knowledge, attitude, practice, and self-confidence have not been examined together among registered nurses in a tertiary teaching hospital. Consequently, it is not clear whether the nurses' knowledge and self-confidence are reflected in the way they report performing CPR and whether any particular professional characteristics are associated with these areas.",
+    "topics": [
+      "Remote Sensing",
+      "Disaster"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "10.4018/979-8-2600-5775-9.ch002",
+    "source": "Crossref",
+    "title": "Spatial Spillovers of Human Capital in Modeling Education Externalities for Regional Economic Growth",
+    "authors": [
+      "S. Md. Karimulla Basha",
+      "Aaisha Begum Shaik"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-09",
+    "venue": "Innovation, Institutions, and Sustainable Development in a Transforming Global Economy",
+    "url": "https://doi.org/10.4018/979-8-2600-5775-9.ch002",
+    "pdf_url": "",
+    "doi": "10.4018/979-8-2600-5775-9.ch002",
+    "abstract": "Human capital is a central driver of economic growth, yet conventional models treat regions as independent and overlook the spatial channels through which education's benefits cross borders. This chapter examines the spatial spillovers of human capital in modelling education externalities for regional economic growth. Drawing on endogenous growth theory and spatial externalities, it develops a conceptual framework and shows how spatial econometric models (SAR, SEM and spatial Durbin specifications) identify and decompose the direct and indirect (spillover) effects of human capital on regional output. It discusses the spatial weight matrix, the detection of spatial dependence, measurement and identification, and the interpretation of effects, synthesizes the empirical evidence, and offers methodological and policy recommendations for inclusive regional development. As a conceptual and methodological review, it sets out a framework for modelling spatial human-capital spillovers rather than presenting new estimates.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"spatial intelligence\" remote sensing"
+  },
+  {
     "id": "10.33042/2079-424x.2026.65.3.10",
     "source": "Crossref",
     "title": "Multi-Physics Mathematical Models of a Traction Electric Motor for a Design-Oriented Digital Twin: Field-Based Parameterization, Electro-Thermal Coupling, and Model Reduction",
@@ -4369,6 +4585,866 @@
       "Geospatial AI"
     ],
     "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.3390/s0004738154",
+    "source": "Crossref",
+    "title": "PD-Series GAN: Partial Discharge Data Augmentation for Cable Terminal Defect Recognition",
+    "authors": [
+      "Xiaojian Wang",
+      "Tianlei He",
+      "Chengyu Zhang",
+      "Weiwei Shen",
+      "Jianbin Wang",
+      "Dongli Xin",
+      "Guangning Wu"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-25",
+    "venue": "Sensors",
+    "url": "https://doi.org/10.3390/s0004738154",
+    "pdf_url": "",
+    "doi": "10.3390/s0004738154",
+    "abstract": "Limited labeled partial discharge (PD) data from cable terminations hinder the training of defect recognition models. Although data augmentation can alleviate this problem, most existing methods target two-dimensional images and inadequately preserve abrupt magnitude changes and temporal dependencies in one-dimensional PD signals. This study therefore proposes PD-Series GAN, an enhanced time-series generative adversarial network incorporating a Pulse Event-Aware Module (PEAM). PEAM combines multi-scale one-dimensional convolutions with gated recurrent units (GRUs) to capture local pulse variations and temporal dependencies; event-aware attention then adaptively fuses these features. A single PD-Series GAN architecture was trained separately for each defect type. Comparative and ablation experiments demonstrated the effectiveness of the proposed PEAM in improving the temporal similarity and distributional consistency between generated and measured PD signals. For classification evaluation, synthetic samples were added to real training data, and the augmented data were used to train a 1D-CNN, SVM, and BPNN. The classifiers achieved accuracies of 99.6%, 98.3%, and 99.2%, respectively, exceeding those obtained using real data alone. These results demonstrate the potential of PD-Series GAN for PD time-series augmentation and cable terminal defect recognition.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"place recognition\" satellite"
+  },
+  {
+    "id": "10.3389/fsurg.2026.2038701",
+    "source": "Crossref",
+    "title": "YOLO-based deep learning in musculoskeletal imaging: from anatomical localization to lesion detection and clinical validation",
+    "authors": [
+      "Jun Hou",
+      "Xingxin Luo",
+      "Junjie Zhang",
+      "Tong Zhou",
+      "Donggui Liu",
+      "Yue Li"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Frontiers in Surgery",
+    "url": "https://doi.org/10.3389/fsurg.2026.2038701",
+    "pdf_url": "",
+    "doi": "10.3389/fsurg.2026.2038701",
+    "abstract": "Background Detectors based on You Only Look Once (YOLO) are increasingly being explored for anatomical localization and abnormality detection in musculoskeletal imaging. However, their reported performance remains difficult to interpret because of substantial variation in prediction tasks, reference standards, evaluation units, and validation strategies. Objective To review the applications and task-specific adaptations of YOLO-based models in musculoskeletal imaging and critically evaluate the available evidence regarding their methodological reliability and clinical applicability. Methods A targeted narrative literature search was conducted in PubMed, Web of Science Core Collection, Scopus, Embase, and IEEE Xplore on October 1, 2026, for studies published on or before October 1, 2026. Searches combined terms related to YOLO, You Only Look Once, medicine, and musculoskeletal imaging. Following screening of 262 records, 14 core original studies were included in the narrative synthesis. Results YOLO-based applications encompassed radiography, computed tomography, and magnetic resonance imaging, covering anatomical landmark localization, fracture detection and classification, soft-tissue abnormality detection, and segmentation. Task-specific adaptations, including attention mechanisms, multiscale feature fusion, lightweight architectures, and hybrid detection-classification pipelines, demonstrated performance improvements in individual datasets. However, substantial heterogeneity in datasets, annotation protocols, reference standards, evaluation metrics, and units of analysis limited cross-study comparisons. Most studies relied on internal testing or cross-validation, with limited independent external validation. No prospective clinical workflow validation was identified among the core studies. Furthermore, object-, image-, and slice-level performance did not necessarily translate into examination-level diagnostic effectiveness. Conclusions YOLO-based methods show promise for selected musculoskeletal imaging tasks, but strong standalone detection performance does not establish clinical effectiveness. Future research should prioritize standardized task-specific endpoints, independent multicenter validation, examination-level assessment, and prospective evaluation of interaction between radiologists and artificial intelligence systems and clinical workflow outcomes.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.1002/adfm.80433",
+    "source": "Crossref",
+    "title": "Ultrafast In situ Event‐Driven Sensing by Interfacial Contact Engineering of 2D MoTe <sub>2</sub>",
+    "authors": [
+      "Zhongfang Zhang",
+      "Guanlei Zhao",
+      "Xinxu Lin",
+      "Guolei Liu",
+      "Fanfan Li",
+      "Xumeng Zhang",
+      "Min Qiu",
+      "Bowen Zhu"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.80433",
+    "pdf_url": "",
+    "doi": "10.1002/adfm.80433",
+    "abstract": "ABSTRACT Frame‐based visual sensors capture high‐resolution spatial information but inevitably produce substantial data redundancy and noise during dynamic detection. In contrast, event‐driven vision sensors (EVSs) address the limitation by detecting only changes in light intensity rather than capturing all static frames. However, existing EVSs face the serious problem of complex pixel design, in which an individual pixel usually contains multiple amplifier circuits to assist the event‐driven function. Here, we developed a photo‐capacitive interfacial contact (PCIC) by intentionally introducing defects into a MoTe 2 film interface through an evaporation process, shifting the event‐driven function from external amplifier circuits into the interfacial contact itself. The MoTe 2 ‐based device thereby achieves in situ event detection and generates spiking responses without any additional processing units. Additionally, the device exhibits an ultrafast response time of 574 ns, a spiking width of 2.7 µs, a photocurrent of 7.86 µA, and a dynamic range exceeding 100 dB. This comprehensive figure of merit surpasses conventional circuit‐dependent EVS systems. Finally, a real‐time traffic monitoring scenario was successfully mimicked by a MoTe 2 ‐based sensor array, demonstrating the outstanding potential for practical dynamic tracking applications.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.3390/cancers0004748206",
+    "source": "Crossref",
+    "title": "Synthetic Pretraining and Mixed-Data Adaptation for Cervical Cytology: A Comparative Study of Mask R-CNN and Adapted SAM in Selected Native Clinical Fields",
+    "authors": [
+      "Anna Timakova",
+      "Arsenii Litvinov",
+      "Alena Shadrina",
+      "Anna Tregubova",
+      "Egor Ushakov",
+      "Aleksandra Asaturova",
+      "Evgeny Karpulevich"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Cancers",
+    "url": "https://doi.org/10.3390/cancers0004748206",
+    "pdf_url": "",
+    "doi": "10.3390/cancers0004748206",
+    "abstract": "Background/Objectives: We evaluated Herlev multicell pretraining and an adapted Segment Anything Model (SAM-Cyto) for atypical-cell prioritization in selected native cervical cytology fields. Methods: We synthesized 500 annotated fields from Herlev cell images. SAM-Cyto added a classification token and head to the mask decoder while freezing both encoders. SAM-Cyto and a mask region-based convolutional neural network (Mask R-CNN) were adapted at three training sizes using native and composite fields. Validation guided checkpoint and ranking selection. We evaluated binary mask average precision (AP) using the Common Objects in Context (COCO) evaluation protocol on 15 native test fields. Areas with cell clusters or nonspecific material were excluded from scoring. Results: Across seeds 42–46 in Small, binary mean average precision (mAP) averaged 0.2940 for SAM-Cyto and 0.2892 for Mask R-CNN. In Medium, SAM-Cyto achieved higher binary mAP (0.3654 versus 0.3024). In Large, Mask R-CNN led in mAP (0.3667 versus 0.3553), and SAM-Cyto led in atypical AP (0.1970 versus 0.1649). The ranked hybrid achieved an mAP of 0.3827. Atypical AP remained lower on native fields than on composites. Conclusions: The models showed complementary cell-level results in selected scorable regions. Screening performance on complete specimens requires separate evaluation.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.21203/rs.3.rs-12218874/v1",
+    "source": "Crossref",
+    "title": "Skin Disease Prediction and Classification using Deep Learning: A Comparative Study of Four Convolutional Neural Networks and a Hybrid Image–Metadata Model on the HAM10000 Dataset",
+    "authors": [
+      "Ehsan Elahi"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-12218874/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-12218874/v1",
+    "abstract": "Abstract Skin cancer is one of the most common cancers worldwide, and finding it early gives patients a much better chance of a good outcome. Dermatoscopic images let clinicians examine pigmented skin lesions in detail, but reading them well needs specialist training, which is not available everywhere. In this paper, I use deep learning to classify dermatoscopic images into seven lesion types, using the public HAM10000 dataset of 10,015 images. I compare four convolutional neural network architectures — ResNet-18, ResNet-50, VGG16 and InceptionV3 — all starting from ImageNet pre-trained weights and trained under the same setup. To deal with class imbalance, I use data augmentation and class-weighted sampling. I use Gradient-weighted Class Activation Mapping (Grad-CAM) to show which parts of each image drove the prediction, because clinicians need a reason to trust a model before they use it. My best model is a hybrid that combines a ResNet-18 image backbone with patient metadata (age, sex and lesion site). It reached 81.5% validation accuracy and 82.7% accuracy on a held-out test set of 1,019 images. The best image-only model, ResNet-50, reached 81.5% validation accuracy and 81.0% test accuracy. Always predicting the majority class gives 67.5%. I grouped the split by lesion, so no lesion appears in more than one subset. I also checked fairness and uncertainty. Accuracy was lowest for patients aged 70 and over on both image-only models. When I referred the least-confident predictions to a clinician, accuracy on the remaining cases rose to about 87%. These results show that deep learning can classify common skin lesions well. They also show that rare classes are still difficult, and that a system like this should support clinicians, not replace them.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.3390/electronics0004795928",
+    "source": "Crossref",
+    "title": "Research on the Stable Motion Control System of Multimodal Embodied Agents for Industrial Quality Diagnosis",
+    "authors": [
+      "Anan Zhao",
+      "Wei Wang",
+      "Yongkai Du",
+      "Jia Yin",
+      "Zhonghua Guo",
+      "Jiaqi Shi"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Electronics",
+    "url": "https://doi.org/10.3390/electronics0004795928",
+    "pdf_url": "",
+    "doi": "10.3390/electronics0004795928",
+    "abstract": "In intelligent manufacturing, on-site humanoid robot deployment requires integrated autonomous locomotion, natural human–robot interaction, and quality diagnosis, yet existing systems suffer from unstable coordinated motion and inefficient industrial quality knowledge retrieval. This paper develops a multimodal embodied intelligent agent system unifying intelligent motion control, multimodal large-model interaction, and domain-specific quality question answering (QA). To mitigate instability from separate amplitude limiting during high-speed sharp turns due to coupled forward motion and steering, a coordinated straight-and-steering control method with distance adaptation and circular constraints is proposed. A hierarchical spatial perception-based dynamic obstacle avoidance and trajectory recovery strategy is constructed. For quality diagnosis, knowledge chunking and structured extraction build a vectorized knowledge base from unstructured process and fault documents, and a triple composite matching (TCM) retrieval model with 3D coupled retrieval and dynamic filtering fuses domain relevance, quality correlation, timeliness, and credibility. Experiments show the motion control suppresses high-speed steering oscillation with smooth avoidance and reliable trajectory recovery; the quality QA module outperforms baselines in matching accuracy and temporal filtering, with latency meeting industrial constraints. This work provides a feasible pathway for human–robot collaborative embodied agents in intelligent manufacturing.",
+    "topics": [
+      "Vision-Language",
+      "Retrieval",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.33920/sel-11-2612-02",
+    "source": "Crossref",
+    "title": "Recognition of biological assets in accounting: classification and measurement",
+    "authors": [
+      "N. P. Agafonova"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Buhuchet v sel'skom hozjajstve (Accounting in Agriculture)",
+    "url": "https://doi.org/10.33920/sel-11-2612-02",
+    "pdf_url": "",
+    "doi": "10.33920/sel-11-2612-02",
+    "abstract": "The debate surrounding the recognition of biological assets, along with their corresponding valuation and classification, has persisted for decades due to the lack of a standard for organizations in the commercial sector and has become more acute amid fluctuations in the global and Russian economies, where agriculture is a key factor in maintaining food security. The aim of the study is to develop a mechanism for recognizing biological assets in accounting, based on an algorithm for selecting the valuation method (fair value or the amount of actual costs incurred in creating/acquiring) with a multilevel asset classification embedded in it. Scientific research in the field of accounting is conducted primarily at the micro level, and subsequently, the specific conditions of operation of particular economic entities and the experience of accounting can be scaled up, for example, on a geographical basis. This approach indicates the need for a step-by-step application of inductive and deductive research strategies. As a result of the study, biological assets were classified according to the following criteria: period of use, field of activity, source of acquisition, and method of transferring the asset’s value to the results of operations. An algorithm for selecting the method of valuing biological assets (actual or fair value) based on the previously defined classification criteria has been proposed. Accounting support for biological assets has been developed, including the enhancement of the analytical functions of existing accounting accounts, for example, account 11 «Animals for rearing and fattening,» etc., and additional accounts have been introduced. The results obtained will make it possible to develop a practical mechanism for accounting for biological assets as a single independent object.",
+    "topics": [
+      "Geospatial AI",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"place recognition\" satellite"
+  },
+  {
+    "id": "10.31223/x5fz50",
+    "source": "Crossref",
+    "title": "Persistent retrieval error makes satellite cyanobacteria series look more forecastable than they are",
+    "authors": [
+      "Jonathan Holt",
+      "Natalie Reynolds",
+      "Nick Kruskamp"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.31223/x5fz50",
+    "pdf_url": "",
+    "doi": "10.31223/x5fz50",
+    "abstract": "Satellite chlorophyll-a and cyanobacteria series increasingly serve as monitoring records and forecast targets, and forecasts built on them are usually scored against later values of the same series. If retrieval error persists from week to week, that design rewards predicting the error along with the bloom. We tested for persistent error in five Sentinel-3 and Sentinel-2 products over 300 US lakes (2017–2024). A series cannot be more persistent than its signal fraction allows unless its error persists. The weekly lag-1 autocorrelation exceeded the signal fraction estimated from in situ chlorophyll-a in all 18 product-stratum combinations where it could be estimated. A ratio of lagged to concurrent correlations with an independent reference separated signal and error persistence without requiring the product’s or the reference’s reliability. In green and brown lakes the bloom signal carried over almost entirely from week to week, and the component of each series not shared with in situ chlorophyll-a also persisted, accounting for 37–51% of weekly persistence. Persistent error changed which product looked best. Under self-scored detection for six monitoring use cases, the Sentinel-3 normalized difference chlorophyll index (NDCI-OLCI), the chlorophyll-a product with the most persistent error, was chosen in 14 of 30 use-case-by-stratum combinations, including monthly planning in both green-lake strata; under detection of in situ exceedance, it was chosen in none. In a fixed gradient-boosted forecast, the clearest self-scored gain, for NDCI-OLCI at monthly aggregation, reversed sign under independent verification. Satellite bloom series should be verified against references whose error is independent of the target.",
+    "topics": [
+      "Segmentation",
+      "Retrieval",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/rs0004758567",
+    "source": "Crossref",
+    "title": "Performance of the FY-4A Active Fire Product over China: A Comprehensive Comparison with Polar-Orbiting and Geostationary Satellite Products",
+    "authors": [
+      "Sihan Zhao",
+      "Rong Li",
+      "Lu Gui",
+      "Minghui Tao",
+      "Xi Chen",
+      "Liang Zhang",
+      "Congwu Huang",
+      "Yi Wang",
+      "Yonggui Wang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004758567",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004758567",
+    "abstract": "Polar-orbiting and geostationary satellites differ in their spatiotemporal observation characteristics, fire detection algorithms, and fire radiative power (FRP) retrieval methods, potentially leading to discrepancies in fire detection and FRP estimates among satellite active fire (AF) products. As a geostationary satellite with high-frequency observations, FY-4A provides an important complement to dynamic fire monitoring over China. In this study, we used observations from 2023 to systematically evaluate differences in fire detection and FRP estimates between the FY-4A active fire product and those of MODIS, VIIRS, and Himawari-9. Results suggest that all four products captured the major seasonal and spatial patterns of fire activity, but differed markedly in fire counts and FRP distributions. VIIRS detections were concentrated at 1–2 MW, whereas those from MODIS, Himawari-9, and FY-4A occurred predominantly at 5–10 MW. For matched fire detections, the Pearson correlations between VIIRS FRP and the corresponding MODIS, Himawari-9, and FY-4A FRP were 0.67, 0.65, and 0.54, respectively. Relative to VIIRS, MODIS, Himawari-9, and FY-4A exhibited a higher proportion of overestimated FRP values at low FRP levels, with the relative differences gradually shifting toward underestimation as FRP increased. Among the three products, FY-4A showed the most pronounced negative relative differences at medium-to-high FRP levels. In addition, using VIIRS detections as the reference, the relative omission rate of FY-4A exceeded 88% for fires with VIIRS FRP below 5 MW but decreased to 17.1% for those with VIIRS FRP above 50 MW. These findings support more reliable use of FY-4A in multi-source FRP integration, fire radiative energy estimation, and biomass-burning emission inventories.",
+    "topics": [
+      "Retrieval",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/rs0004746281",
+    "source": "Crossref",
+    "title": "Optimizing BDS-3 Satellite Clock Offset Prediction: A Hybrid PSO-CNN-LSTM-SE Model",
+    "authors": [
+      "Jian Chen",
+      "Jiaming Lou",
+      "Wei Xu",
+      "Xingwang Zhao",
+      "Chao Liu",
+      "Shuai Nie"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004746281",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004746281",
+    "abstract": "The interplay of systematic drift, local nonlinear fluctuations, and stochastic disturbances in BeiDou-3 (BDS-3) satellite clock offset series poses challenges for existing prediction methods in simultaneously achieving high accuracy and effective error suppression. To address this issue, a hybrid satellite clock offset prediction model, termed PSO-CNN-LSTM-SE, is developed by integrating particle swarm optimization (PSO), a convolutional neural network (CNN), a long short-term memory (LSTM) network, and a squeeze-and-excitation (SE) channel attention mechanism. The CNN captures local variations in clock offset sequences, while the LSTM learns temporal dependencies from historical observations. The SE mechanism adaptively recalibrates feature channel weights, and PSO jointly optimizes the learning rate, L2 regularization coefficient, number of LSTM units, number of CNN filters, SE reduction ratio, and dropout rate to obtain adaptive hyperparameter configurations for different satellites and prediction horizons. Precise BDS-3 satellite clock offset products provided by the German Research Centre for Geosciences (GFZ) are employed to conduct prediction experiments with horizons of 3 h, 6 h, and 24 h. The proposed model is evaluated against three competing approaches: LSTM–multilayer perceptron (LSTM-MLP), Mamba–LSTM, and temporal convolutional network–transformer (TCN-Transformer). Over the 11-day testing period, the proposed model achieves satellite-averaged root mean square errors (RMSEs) of 0.230 ns, 0.294 ns, and 0.783 ns, respectively, with corresponding mean absolute errors (MAEs) of 0.159 ns, 0.219 ns, and 0.584 ns. Compared with LSTM-MLP, Mamba-LSTM, and TCN-Transformer, the average RMSE reductions are 4.56%, 3.80%, and 3.60% for the 3 h horizon; 11.67%, 7.91%, and 8.40% for the 6 h horizon; and 11.84%, 7.44%, and 5.83% for the 24 h horizon, respectively. These findings demonstrate the potential of the proposed model as an effective approach to high-precision short-term prediction of BDS-3 satellite clock offsets.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.33271/mining20.04.146",
+    "source": "Crossref",
+    "title": "Numerical investigation of microseismic event detection in mines using distributed acoustic sensing and signal processing",
+    "authors": [
+      "Yerik Alipuly",
+      "Gulbanu Daurbayeva",
+      "Zauresh Sailaubaeva",
+      "Bakhtiyar Ospanov",
+      "Almukhan Nuraliyev",
+      "Gulzhaina Tolen"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Mining of Mineral Deposits",
+    "url": "https://doi.org/10.33271/mining20.04.146",
+    "pdf_url": "",
+    "doi": "10.33271/mining20.04.146",
+    "abstract": "Purpose. To establish the characteristic patterns of microseismic signal generation recorded by a distributed acoustic sensing (DAS) system and assess the influence of source locations, sensing system parameters, signal-to-noise ratio and signal processing methods on microseismic event detection performance in underground mining environments. Methods. A two-dimensional staggered-grid finite-difference model of elastic wave propagation with spatial averaging of the axial strain rate along a virtual optical fibre was employed. Numerical modelling was performed for three microseismic source locations at different signal-to-noise ratios and channel spacings. Four microseismic event detection methods were comparatively evaluated under spatially correlated Gaussian noise conditions. Findings. For sources located at distances of 50, 100 and 200 m from the optical fibre, the maximum axial strain rate values were 5.60·10⁻5, 2.16·10⁻5 and 2.63·10⁻5 s⁻1, respectively. At a signal-to-noise ratio of −5 dB, the detection probability ranged from 66.0 to 86.0% for channel spacings of 5 and 10 m. The application of bandpass filtering and multichannel bandpass processing increased the detection probability from 83.3-95.0 to 100% within the test sample. For the nearest source, multichannel processing reduced the false-positive rate from 15.0 to 1.7%. Originality. The relationships between DAS signal amplitude characteristics, microseismic event detection probability and the relative spatial arrangement of sources and sensing channels were established. It was found that reducing channel spacing at a constant gauge length does not necessarily improve the probability of event detection. Practical implications. The obtained results can be used for the preliminary selection of distributed fibre-optic sensing system parameters and signal processing methods for microseismic monitoring of underground mine workings. Practical application of the established relationships requires further validation using field measurements.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.3390/plants0004738824",
+    "source": "Crossref",
+    "title": "Non-Invasive Sensing Technologies for Plant Disease Detection: A Review of Volatile, Spectral Imaging, and Hybrid Approaches",
+    "authors": [
+      "Mohamed Arame",
+      "Issam Meftah Kadmiri",
+      "Francois Bourzeix",
+      "Yahya Zennayi",
+      "Ahmed Laamrani",
+      "Ali El-Battay",
+      "Abdelghani Chehbouni"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Plants",
+    "url": "https://doi.org/10.3390/plants0004738824",
+    "pdf_url": "",
+    "doi": "10.3390/plants0004738824",
+    "abstract": "Non-invasive disease sensing measures plant responses that can precede visible injury, but diagnostic specificity and field transfer remain uneven. This narrative review critically compares volatile organic compound (VOC) sensing, hyperspectral and multispectral imaging, and emerging combinations of optical and volatile measurements. Electronic noses, gas chromatography–mass spectrometry (GC-MS), field asymmetric ion mobility spectrometry (FAIMS), and optical gas sensors are distinguished by their chemical information, sampling requirements, and validation context. Representative primary studies are examined alongside the methodological literature, with explicit separation of pathogen diagnosis, pest or abiotic stress detection, and non-plant gas-sensing demonstrations. Reported performance is interpreted according to the biological unit, disease stage, reference diagnosis, and test environment rather than pooled across incompatible tasks. Imaging currently provides the clearest route to spatial crop surveillance in the studies examined, whereas GC-MS remains valuable for biomarker discovery and VOC devices offer localized early-warning opportunities. Spectral–VOC fusion has shown a conditional benefit for postharvest fungal-load prediction, while evidence of improved independent disease diagnosis in growing plants remains limited. Direct gas spectroscopy is a separate analytical route and should not be confused with plant reflectance imaging. Priorities emerging from the comparison are independent plant and field validation, testing against competing stresses, harmonized headspace sampling, and evaluation of whether sensor fusion adds sufficient diagnostic value to justify its operational burden.",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.3390/rs0004730087",
+    "source": "Crossref",
+    "title": "Integrating Frequency Cues and Spatial Correspondence for Copy-Move Forgery Detection in Remote Sensing Images",
+    "authors": [
+      "Tianhui Zhang",
+      "Han Zhang",
+      "Chunjiang Bian",
+      "Hongbin Nie",
+      "Shi Chen"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004730087",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004730087",
+    "abstract": "Copy-move forgery duplicates a region within the same image, so the pasted content retains radiometric and textural similarities to its source. The resulting detection challenge is amplified in remote sensing images, where pervasive structural repetition and weak semantic saliency provide few cues for distinguishing genuine repetition from duplicated content. Domain-specific retraining of detectors developed for natural images can reduce the domain gap but does not address three architectural limitations: tampering evidence is confined to the spatial domain, correspondence is reduced to similarity values, and source/target labeling is derived separately from manipulation localization, so the two can disagree. To address these limitations, we propose a position-aware frequency-enhanced UCM-Net. Backbone features are fused with frequency cues from a blockwise discrete cosine transform via pixel-wise attention, such that pasted-target supervision propagates through the shared representation used for correlation. A position-aware top-K module preserves the coordinates of high-confidence correspondences and models their local consistency. A three-class source/target/background head jointly constrains the copy-paste and pasted-target logits, with uncertainty weighting balancing the three objectives. On RS-CMQA, a large-scale remote sensing copy-move forgery dataset, the model achieved a copy-paste-region F1-score of 0.8531, compared with 0.7243 for the retrained UCM-Net baseline and 0.8121 for the strongest retrained competitor, and achieved the highest F1-score in all 21 tested postprocessing configurations. These results provide a basis for localizing duplicated content when assessing the integrity of remote sensing imagery.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.3390/photonics0004743643",
+    "source": "Crossref",
+    "title": "High-Sensitivity MIM Plasmonic Waveguide Sensing with an ANN-Assisted Method: Near- and Mid-Infrared Spectral Prediction, Parameter Optimization, and Refractive-Index Response Analysis",
+    "authors": [
+      "Qingjie Cui",
+      "Benwei Lv",
+      "Bin Wang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Photonics",
+    "url": "https://doi.org/10.3390/photonics0004743643",
+    "pdf_url": "",
+    "doi": "10.3390/photonics0004743643",
+    "abstract": "This study presents a composite metal–insulator–metal (MIM) plasmonic waveguide sensor comprising a bus waveguide, a central ring resonator, and three rectangular perturbation cavities, in which an artificial neural network (ANN) performs full-spectrum prediction and surrogate-assisted parameter optimization. The cavity lengths (W1, W2, W3) and the sensing-region refractive index n are the inputs. A dataset of 20,000 spectra maps these inputs to transmission spectra over 1000–3500 nm. On the validation set, the ANN achieves a mean absolute error (MAE) of 0.0007248, a root mean square error (RMSE) of 0.0028332, and a coefficient of determination (R2) of 0.9501, with resonance-position MAEs of 0.37 and 0.40 nm. A constrained search on the forward surrogate screens refractive-index sensitivity and identifies W1 = 7 nm, W2 = 7 nm, and W3 = 31 nm, for which a maximum sensitivity of 2487.92 nm/RIU (Peak2) is obtained within the investigated design space. Prescribed concentration-to-index relations then give illustrative responses for glucose solution, a plasma model, and a hydrogen-sensitive effective medium, with shifts in the long-wavelength resonance (Peak2) of 0.2673 nm·L·g−1, 0.4305 nm·L·g−1, and −0.7157 nm·%−1 (a blue shift), respectively. The framework enables rapid full-spectrum prediction and surrogate-based optimization for MIM plasmonic sensing, with potential for gas detection, biochemical analysis, medical diagnostics, and environmental monitoring.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI",
+      "Ecology",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.54338/27382656-2026.si.2-19",
+    "source": "Crossref",
+    "title": "Drivers of Heritage Change: A Remote Monitoring Framework for Armenian Heritage Sites Using Satellite Imagery and Computer Vision",
+    "authors": [
+      "Arpi Mangasaryan",
+      "Davit Zalinyan",
+      "Emma Harutyunyan",
+      "Laurent Lescop",
+      "David Aznaurov",
+      "Davit Piliposyan",
+      "Robert Gadukyan"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Journal of Architectural and Engineering Research",
+    "url": "https://doi.org/10.54338/27382656-2026.si.2-19",
+    "pdf_url": "",
+    "doi": "10.54338/27382656-2026.si.2-19",
+    "abstract": "This research presents an automated remote-monitoring system for evaluating regional land-cover dynamics around monumental heritage sites in Armenia. Beyond object-oriented heritage monitoring, the system examines the territorial context in which monuments are situated. Based on open-access Sentinel-2 imagery, the system is tested at four heritage sites selected for their proximity to mining and industrial activity. AI-supported classification reveals substantial variability among non-urban land-cover categories, while changes in urban classification remain comparatively limited. Seasonal vegetation cycles influence the reported variations, limiting their interpretation as permanent landscape transformations. The system enables long-term monitoring of heritage landscapes and supports identifying potential environmental and industrial pressures that may require further investigation. By combining open-access satellite imagery with automated classification, the proposed framework facilitates monitoring in remote and difficult-to-access territories.",
+    "topics": [
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.1177/14759217261513569",
+    "source": "Crossref",
+    "title": "Disentangled representation learning method with multimodal and multitype data for structural damage diagnosis",
+    "authors": [
+      "Xinlei Zhang",
+      "Yong Huang",
+      "Shiyin Wei",
+      "Hui Li"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Structural Health Monitoring",
+    "url": "https://doi.org/10.1177/14759217261513569",
+    "pdf_url": "",
+    "doi": "10.1177/14759217261513569",
+    "abstract": "Amid the aging of extensive global transportation infrastructure, numerous in-service bridges exhibit performance degradation and cumulative damage from vehicle loads, environmental effects, and material aging. Accurate and reliable damage diagnosis methods are urgently required to ensure safe structural operation. Structural health monitoring systems acquire multimodal heterogeneous monitoring data; however, most existing data-driven methods extract damage features directly from coupled structural responses without disentangling structural states from variable vehicle load disturbances. This results in poor physical interpretability and high false-positive and false-negative rates under complex service conditions. To address these limitations, this paper proposes a bridge damage diagnosis model termed gated attention-based stacked gated recurrent unit (GAS–GRU), which integrates a gated attention mechanism with a stacked GRU architecture for disentangled representation learning. In the proposed model, the gated attention mechanism supersedes the conventional GRU reset gate, achieving deep integration of attention and recurrent gating structures. This enables adaptive weighting of multi-source sensor data from diverse spatial positions and effective extraction of damage-related features from long sequential data. Physics-guided priors governing vehicle spatial sparsity and temporal continuity are embedded into the latent space, yielding physically interpretable disentangled representations. By leveraging the lane-prior projection operator, the proposed method transforms grid-wise serial inference into parallel matrix operations, achieving a substantial reduction in computational complexity, which in turn greatly shortens both the training duration and the time needed for subsequent damage diagnosis. Furthermore, a multimodal data injection strategy integrating traffic surveillance videos and weigh-in-motion (WIM) measurements is proposed to calibrate latent representations, correct biases induced by environmental noise and inherent sensor errors, and enhance structural response reconstruction accuracy. Experimental validation and ablation analysis are conducted using field monitoring data from an in-service cable-stayed bridge. The results demonstrate that the GAS–GRU model achieves an overall damage diagnosis accuracy of 97.56%, and ablation results confirm that the gated attention module effectively captures intrinsic correlations across diverse structural response types, significantly improving the model’s disentanglement capability and diagnostic performance. Moreover, ablation studies also verify that incorporating multimodal information further enhances the accuracy and reliability of bridge damage diagnosis. Unlike conventional black-box data-driven models, the proposed method effectively integrates deep learning with structural physical priors through disentangled representation learning, thereby substantially enhancing the physical interpretability and engineering practicality of bridge structural damage diagnosis.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Geospatial AI",
+      "Urban"
+    ],
+    "category": "Foundation Model",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.1002/adfm.80396",
+    "source": "Crossref",
+    "title": "Decoupling Crystallographic From Electronic Dimensionality in 1D Hybrid Metal Halide Scintillators: Quasi‐0D Electronic States for Balanced Exciton Transport and Localization Toward X‐Ray Detection",
+    "authors": [
+      "Wenjun Fan",
+      "Jiameng Wei",
+      "Lei Shang",
+      "Mingyang Gu",
+      "Yanan Zhao",
+      "Huiya Li",
+      "Jialu Chen",
+      "Lei Zhou",
+      "Rongxing He"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Advanced Functional Materials",
+    "url": "https://doi.org/10.1002/adfm.80396",
+    "pdf_url": "",
+    "doi": "10.1002/adfm.80396",
+    "abstract": "ABSTRACT Structural dimensionality governs exciton transport, dissociation, and recombination, thereby determining the optoelectronic properties of materials. High‐performance scintillators require both efficient exciton transport and localized recombination, yet these two characteristics are intrinsically conflicting. Balancing them is critically important but remains challenging. Here, we demonstrate that crystallographic dimensionality and electronic dimensionality can be decoupled in a one‐dimensional (1D) organic‐inorganic metal halide, (H 2 ‐PyPi) 2 Cd 2 Cl 8 . The continuous inorganic chains serve as a transport‐active host framework for efficient energy collection, while luminescent dopants (Mn 2+ and Sb 3+ ) introduce quasi‐0D electronic states that act as localized emission centers. This decoupling enables near‐unity photoluminescence efficiencies in ion‐doped (H 2 ‐PyPi) 2 Cd 2 Cl 8 by integrating efficient host‐to‐dopant energy transfer with strong electronic localization. Mn 2+ ‐ and Sb 3+ ‐doped (H 2 ‐PyPi) 2 Cd 2 Cl 8 scintillators exhibit high light yields of 60 460 and 55 736 photons MeV −1 , respectively, enabling high‐spatial‐resolution (17 lp mm −1 ) X‐ray imaging. Furthermore, by exploiting the distinct K‐edge absorption of different hosts, a dual‐layer stacked detector is demonstrated for energy‐resolved imaging and material discrimination. These results suggest a promising design concept for high‐performance scintillators by embedding quasi‐0D electronic states within a transport‐active 1D host framework, extending the functionality of hybrid halide scintillators toward intelligent X‐ray imaging.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/rs0004713550",
+    "source": "Crossref",
+    "title": "DeLTA: A Decoupled Language–Trajectory Alignment Framework for Training-Free Referring Multi-Object Tracking in Satellite Videos",
+    "authors": [
+      "Peirong Zhang",
+      "Yidan Zhang",
+      "Jiayuan Wang",
+      "Xiaoxuan Liu",
+      "Lei Wang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004713550",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004713550",
+    "abstract": "Referring multi-object tracking in satellite videos (RMOT-SV) requires a system to maintain the identities and bounding boxes of all objects described by a natural-language expression. The task is difficult because satellite targets are small, visually similar, and easily confused with background clutter. Expressions may also describe motion, relative position, and quantity over complete trajectories. Existing RMOT-SV methods commonly rely on end-to-end vision–language training with paired annotations. General multimodal large language models (MLLMs) provide flexible semantic reasoning, but they have difficulty localizing tiny targets and maintaining precise identities across complete videos. We present A Decoupled Language–Trajectory Alignment Framework (DeLTA), the first training-free framework for RMOT-SV. A frozen remote-sensing tracker first generates and filters candidate trajectories. Each candidate is then converted into a magnified short video using a shared crop, which preserves target displacement and local scene context. A frozen MLLM evaluates the semantic agreement between the candidate clip and the complete expression. Language-Guided Trajectory Scoring (LGTS) derives geometric evidence from motion, size, direction, and position attributes, combines it with the MLLM score, and uses quantity cues to select the final trajectories. Experiments with multiple MLLMs and candidate trackers on the official test split of an RMOT-SV benchmark show that DeLTA achieves 39.68 HOTA without task-specific parameter training or fine-tuning. This result surpasses the strongest existing method by 6.91 points. Ablation studies verify the contribution and effectiveness of the framework components.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Agriculture",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3389/fnins.2026.2037335",
+    "source": "Crossref",
+    "title": "Cross-modal cascade registration for anatomical localization of mouse cortical fluorescence images",
+    "authors": [
+      "Huijie Hu",
+      "Qi Li",
+      "Fangfang Hua",
+      "Yuanlong Zhang",
+      "Jiaqi Fan",
+      "Zongpeng Li",
+      "Yi Yang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Frontiers in Neuroscience",
+    "url": "https://doi.org/10.3389/fnins.2026.2037335",
+    "pdf_url": "",
+    "doi": "10.3389/fnins.2026.2037335",
+    "abstract": "Background Intravital fluorescence microscopy is widely used to monitor cortical neuronal activity in the mouse brain. Anatomical interpretation, however, requires accurate registration of imaging data to a standardized brain atlas, such as the Allen Mouse Brain Common Coordinate Framework version 3 (CCFv3). Cranial window implantation removes skull landmarks such as Bregma and Lambda, making direct anatomical localization difficult. Existing approaches to CCFv3 mapping based on intrinsic signal optical imaging (ISOI) are limited by relatively low spatial resolution and signal-to-noise ratio and require dedicated optical instrumentation. Therefore, a simple, robust registration method that does not rely on intrinsic imaging signals is needed. New method We developed a two-stage cross-modal cascade registration framework, termed Cascade. In the first stage, we registered bright-field images acquired with a surgical stereomicroscope before and after craniotomy to transfer the location of Bregma to the exposed cortical surface. In the second stage, we used corresponding pial vascular patterns to register the post-craniotomy image to intravital fluorescence images acquired with a head-mounted miniature microscope, thereby propagating the anatomical reference to the fluorescence imaging data. Results The cascade strategy transferred the Bregma landmark into intravital fluorescence image space, enabling direct registration of the fluorescence images to CCFv3 and region-based neuronal quantification. In four mice, the regional neuronal proportions obtained with Cascade and ISOI were strongly correlated (Pearson's r = 0.9886–0.9973), with Bray–Curtis similarity coefficient of 0.9295–0.9755. Conclusion The proposed framework enables anatomical mapping of intravital fluorescence images to CCFv3 without dedicated ISOI instrumentation. By combining routine surgical imaging with vascular feature-based registration, the framework provides a practical approach for anatomically localizing cortical fluorescence imaging data. This method does not acquire additional set-up, and allows for a real-time registration right after fluorescence imaging.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.21203/rs.3.rs-11806792/v1",
+    "source": "Crossref",
+    "title": "Can structured microlearning compensate for limited access to operative observation? A pre–post study of a structured mobile microlearning curriculum for laparoscopic partial nephrectomy",
+    "authors": [
+      "L iyuan Ge",
+      "Xiushi Lin",
+      "Guodong Zhu",
+      "Hongxian Zhang",
+      "Lei Liu",
+      "Ke Liu",
+      "Lulin Ma",
+      "Shudong Zhang",
+      "Zhuo Liu"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11806792/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-11806792/v1",
+    "abstract": "Abstract Background Surgical expertise depends on repeated operative observation and deliberate practice, but access to live surgery is limited, concentrated in high-volume centres and cannot be replayed. This constraint is most restrictive for complex procedures such as laparoscopic partial nephrectomy (LPN) and for lower-resource surgeons. We examined learning gains from a structured mobile microlearning curriculum for LPN, testing whether gains were larger among urologists reporting limited operative observation (compensatory teaching effect). Methods A nationwide questionnaire-based single-arm pre–post study with prespecified subgroup analyses was conducted via the WeChat official account “Urological Surgery Study Notes” and its mobile platform. The questionnaire was developed through literature review, expert consultation and pilot testing, with quality-control rules (minimum response time, mobile-number deduplication and logic checks); Cronbach’s alpha and expert content validity were assessed. The curriculum comprised five structured modules: preoperative assessment, key anatomy, step-by-step illustration, technical pearls and complication prevention. The primary outcome was the change in self-rated understanding of nine key LPN steps (total 0–90); secondary outcomes included surgical confidence, preoperative-planning usefulness and clinical behaviour. Paired Wilcoxon tests, mixed linear models with a time × group interaction, analysis of covariance and sensitivity analyses were used. Results After data cleaning, 412 urologists from over 30 provincial-level regions were analysed; 182 (44.2%) reported limited operative observation. The mean total understanding score rose from 41.2 ± 15.6 to 67.8 ± 14.9 (gain 26.6, 95% CI 25.1–28.1, P < 0.001), and confidence in independent surgery improved. Adjusted gains were larger in the limited-observation group (adjusted mean difference 4.1, 95% CI 1.6–6.6, P = 0.001), and among surgeons from non-Grade-A tertiary hospitals, those lacking key equipment and those reporting larger regional practice gaps. Learning time correlated weakly with gain (r = 0.08). Improved understanding correlated with improved confidence (r = 0.42) and preoperative-planning usefulness (r = 0.31). Conclusions Structured mobile microlearning improved understanding of key LPN steps and surgical confidence, with potentially greater compensatory gains among low-resource surgeons with limited operative observation. As a low-cost, scalable supplement it may support standardised surgical training in primary hospitals and reduce unnecessary referrals, pending objective assessment, randomised comparisons and long-term follow-up. Trial registration: Not applicable. This was a questionnaire-based educational evaluation among physicians, not a controlled trial of a health-care intervention on patients.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
+    "id": "10.29121/shodhkosh.v7.i2.2026.9561",
+    "source": "Crossref",
+    "title": "CULTURALLY CONDITIONED SENTIMENT COLOR PREDICTION: A CRITICAL REVIEW OF COLOR–EMOTION ASSOCIATIONS, MULTIMODAL LEARNING, CROSS-ATTENTION, GRAPH NEURAL NETWORKS, AND COLOR PALETTE GENERATION",
+    "authors": [
+      "Vipashyana Jawale",
+      "Arvind Jagtap"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "ShodhKosh: Journal of Visual and Performing Arts",
+    "url": "https://doi.org/10.29121/shodhkosh.v7.i2.2026.9561",
+    "pdf_url": "",
+    "doi": "10.29121/shodhkosh.v7.i2.2026.9561",
+    "abstract": "Color may have emotional, identity, cultural and design implications. But these implications are not necessarily based solely on. Psychological studies have also reported variation in lightness, saturation, language, culture and context, as well as recurring associations between colors and emotions. In contrast, computer vision and multimodal learning have facilitated advanced visual-emotion analysis, cross-modal attention, graph-based representation learning, and automatic palette generation. In this review, we discuss the effect of these research areas on the prediction of sentiment-oriented color palettes from images, including cultural context and captions. It uses a thematic narrative analysis of the 25 studies identified in the literature review for this project. Details of selected publications are verified by reference to academic or publisher records. The review is organized into six topics: color-emotion psychology, cross-cultural color semantics, visual emotion analysis, multi-modal and vision-language learning, graph attention, and palette generation. To summarize, the research does not provide an end-to-end solution to predict culturally conditioned images to palettes validated. It does provide useful components, but they are not completely connected. Thus, a research direction is proposed in the review to integrate explicit cultural conditioning, vision-language cross-attention, spatial-semantic graph and graph attention for predicting palettes. Moreover, it shows the evaluation process with emotion metrics, perceptual color difference, cultural-appropriateness judgment, human evaluation, and ablation studies. The proposed framework is intended as a research direction, not a finished implementation or experimental results.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.21203/rs.3.rs-12071386/v1",
+    "source": "Crossref",
+    "title": "Benchmarking Object Detectors for Batsman Localization in Cricket Broadcast Images",
+    "authors": [
+      "Sarvesh Kumar",
+      "Konthalapalli Laalenthika",
+      "Sweedle Suares",
+      "Abhilash K Pai"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-12071386/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-12071386/v1",
+    "abstract": "Abstract Many cricket video analytics tasks, such as shot classification and batsman pose estimation, first need to locate the striker batsman, yet how well current object detectors perform this step has not been measured. This work contributes a manually annotated dataset of 19,036 frames from 447 broadcast cricket videos, split by source video, and a benchmark of fifteen detector configurations of YOLOv5, YOLOv8, YOLO11, YOLOv12, YOLO26, RT-DETRv2, and RF-DETR. Each configuration was trained with three random seeds and evaluated with the same code. The experiments show that all models detect the striker in almost every test frame, with a test mAP@0.50 of at least 0.988. RT-DETRv2-R34 trained with its native recipe reaches the highest mean test mAP@0.50:0.95 of 0.847, against 0.835 for the best YOLO model, YOLO26s. To confirm these results, we performed cross-dataset experiments on two independent cricket datasets, on which the ranking for striker localization holds and no model detects the non-striker in the 226 delivery images that also show this player. Considering detection accuracy, false detections, and computation together, YOLO26n is a good choice for downstream applications, as it needs the least computation of all models and stays within 0.013 of the highest mAP@0.50:0.95. This work serves as a benchmark for researchers and practitioners who need to choose a detector for a downstream cricket analytics task.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/land0004721552",
+    "source": "Crossref",
+    "title": "Automated Spatial Assessment of Visually Assessable Physical Attributes of Rural Landscapes Using Reality-Based 3D Models and Multimodal Large Language Models",
+    "authors": [
+      "Mingzhe Wu",
+      "Zhen Zeng",
+      "Chuangli Jing",
+      "Jiekan Zhao",
+      "Yujie Gao",
+      "Jian Liu",
+      "Chenhao Fang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Land",
+    "url": "https://doi.org/10.3390/land0004721552",
+    "pdf_url": "",
+    "doi": "10.3390/land0004721552",
+    "abstract": "Rural landscape improvement supports better living environments and rural tourism and recreation, but requires reliable assessment. Limited professional staff and funding constrain broad coverage across numerous, dispersed villages. Multimodal large language models (MLLMs) support image assessment, but rural applications remain constrained by manual image collection and incomplete workflow integration. We develop a spatial assessment method for visually assessable physical attributes of rural landscapes, combining existing reality-based three-dimensional (3D) models with MLLMs. Indicator design aligns with MLLM capabilities by restricting assessment to visually assessable content, grouping elements by the landscape attribute they jointly express, and specifying visual criteria, boundaries between rating levels, and image suitability conditions. After human-guided rule calibration, the workflow automates image generation, indicator matching, rating, and mapping. The workflow was applied to all 23 indicators in Chuanjiang Village, China, taking approximately 6.2 h per run, with estimated application programming interface (API) charges of approximately US$4. Comparisons with professional assessments showed broad agreement in visual assessability, while rating discrimination requires further validation. Limited reconstruction detail and difficulties interpreting nonstandard objects and complex scenes constrained assessment for some indicators. By reusing existing surveying and mapping data, the workflow offers a practical means of extending assessment coverage, provided the imagery and model capabilities support the required judgments.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.54338/27382656-2026.si.2-16",
+    "source": "Crossref",
+    "title": "Analysis of Tree Canopy Changes Using Image Processing Techniques",
+    "authors": [
+      "Varazdat Hovhannisyan"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Journal of Architectural and Engineering Research",
+    "url": "https://doi.org/10.54338/27382656-2026.si.2-16",
+    "pdf_url": "",
+    "doi": "10.54338/27382656-2026.si.2-16",
+    "abstract": "Methodological transparency is central to local green-cover monitoring: an interpretable image-processing workflow may identify candidate changes, but its measured area and apparent accuracy depend on imagery provenance, spatial registration, classification decisions and retained reference evidence. This paper develops a two-tier methodological audit and first-stage screening protocol for RGB/HSV vegetation-color change analysis in Armenia. Tier 1 examines the historical 2021-2024 aerial-image screening outputs from selected Yerevan and Lori locations, reconstructs what can still be checked, and documents the consequences of incomplete source-data archiving. Tier 2 tests an auditable supplementary workflow using Sentinel-2 Level-2A scene classification and B04/B08 export-band comparisons, together with a controlled HSV sensitivity check on the archived Figure 1 illustration. In the historical tier, the original author-reported reductions in green-classified area are 1,670 m² (13.4%) in Yerevan and 770 m² (8.8%) in Lori. They remain archival screening outputs, not independently remeasured tree-crown losses, because full-resolution aerial rasters, binary masks, original polygons, and geometric check records are unavailable. The historical three-site, non-blind 5,000-pixel exercise yields 92.3% agreement between operator-assisted visual labels and algorithmic classifications; it is an exploratory operator-consistency check, not independently validated map accuracy for the two sites. For the supplementary tier, we screen 500 × 500 m windows around the two reference coordinates for clouds and shadows using Sentinel-2 Level-2A data. On mutually valid 10 m export cells, the B04/B08 normalized-difference mean changes by approximately −0.0024 in Yerevan (21 May 2021 to 15 May 2024) and +0.0388 in Lori (31 May 2021 to 2 June 2024). A separate figure-level HSV test shows substantial threshold dependence in compressed panels. These checks are reproducible from the retained exports and stated procedures within their respective limits; neither test independently validates UAV area totals or establishes tree-felling causation. The paper thus offers a transparent screening protocol and evidence-status audit rather than a definitive canopy-loss inventory.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
+  },
+  {
+    "id": "10.54644/jte.2026.2104",
+    "source": "Crossref",
+    "title": "An Initial Investigation of Explainable Video-Based Emotion Recognition for Online Learning Using Vision Transformer",
+    "authors": [
+      "Minh-Tri Doan",
+      "Minh-Tan Le",
+      "Van-Dung Hoang"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Journal of Technical Education Science",
+    "url": "https://doi.org/10.54644/jte.2026.2104",
+    "pdf_url": "",
+    "doi": "10.54644/jte.2026.2104",
+    "abstract": "Recognizing learners' emotions in online environments helps evaluate learning effectiveness and supports educators in personalizing instruction. However, current deep learning models often operate as “black boxes”, making it difficult to explain and verify their predictions. This paper presents an initial empirical study on a video-based facial expression recognition model integrated with Explainable AI for online learning. The model uses the Video Vision Transformer (ViViT) as a spatio-temporal feature extractor combined with multi-label learning to simultaneously predict four emotional states on the DAiSEE dataset: boredom, engagement, confusion, and frustration. Spatio-Temporal Attention Attribution (STAA) is also integrated to generate attention maps explaining the model's decisions across both spatial and temporal dimensions. Experimental results show that the optimized ViViT model achieves an accuracy of 71% and a Macro-F1 score of 56%, compared with 61% and 51% for the ViViT baseline. These findings demonstrate the potential of Explainable AI for analyzing learners' emotional states.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"place recognition\" satellite"
+  },
+  {
+    "id": "10.21203/rs.3.rs-12139228/v1",
+    "source": "Crossref",
+    "title": "APICE: Appearance-Preserving Image Composition with Efficient Inference",
+    "authors": [
+      "Bing Yu",
+      "Yiheng Pi",
+      "Dongjin Huang",
+      "Youdong Ding"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-12139228/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-12139228/v1",
+    "abstract": "Abstract Image composition aims to seamlessly integrate a specified subject from a reference image into a target scene while preserving its distinctive appearance and maintaining visual coherence. Recent training-free approaches achieve effective object insertion using pretrained inpainting models, but preserving fine-grained subject appearance remains challenging, as existing strategies either rely on implicit reference–target interactions or require external personalization modules for subject-specific guidance. In this paper, we propose APICE, a training-free image composition framework that enhances subject appearance preservation and inference efficiency using only a pretrained inpainting model. Specifically, we stabilize the reference image and preserve unedited regions through noise-aligned latent restoration, while employing attention-guided blending to alleviate boundary artifacts. To further enhance subject consistency, we construct a spatially aligned subject prior and explicitly guide target-region generation with its noise-matched latent representation. Moreover, we exploit spatial redundancy in reference conditioning and temporal redundancy across denoising steps through foreground-preserving token pruning and residual caching. Experiments on SHINE-DreamEditBench demonstrate superior subject fidelity, while achieving competitive inference efficiency without additional training or external personalization modules.",
+    "topics": [
+      "Foundation Models",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"image retrieval\" satellite"
+  },
+  {
+    "id": "10.3390/photonics0004705465",
+    "source": "Crossref",
+    "title": "A High-Sensitivity Guided-Wave Surface Plasmon Resonance Sensor for Refractive Index Sensing with Potential Application in Influenza Biosensing",
+    "authors": [
+      "Rajeev Kumar",
+      "Varun Kumar Kaker",
+      "Chang-Won Yoon",
+      "Mangal Sain"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "Photonics",
+    "url": "https://doi.org/10.3390/photonics0004705465",
+    "pdf_url": "",
+    "doi": "10.3390/photonics0004705465",
+    "abstract": "This study proposes a highly sensitive biosensor based on guided-wave surface plasmon resonance (SPR). It uses a multilayer configuration of BK7/Ag/2S2G/black phosphorus (BP)/sensing medium (SM), suitable for detecting refractive index (RI) changes in the presence of influenza. To enhance light–matter interactions and modify resonance properties, the proposed structure incorporates an Ag plasmonic layer, a high-RI 2S2G guiding layer, and an ultrathin BP layer. Sensitivity (S), minimum reflectance (Rmin), detection accuracy (DA), and figure of merit (FoM) are all systematically analyzed as functions of Ag and 2S2G layer thicknesses. The results show that the maximum sensitivity occurs at Ag and 2S2G thicknesses of 39 and 12 nm, respectively. The maximum sensitivity of 346.14°/RIU is obtained at a 2S2G thickness of 12 nm with an RI of 1.3330–1.3504. Furthermore, an RI of 1.3365, 1.340, 1.343, 1.347, and 1.3504 for the influenza analyte at a 12 nm 2S2G thickness yields maximum sensitivities of 409.58°/RIU, 396.89°/RIU, 383.02°/RIU, 362.60°/RIU, and 346.14°/RIU at below of Rmin value 0.30 (a.u.), respectively. Furthermore, the proposed biosensor structure achieves the PD of 145.99 nm and 146.54 nm. These findings demonstrate the potential of combining a dielectric guiding layer and BP with a conventional Ag-based SPR configuration to enhance RI sensitivity. However, this study provides no experimental demonstration of influenza-virus detection or a virus-specific detection limit. For practical influenza biosensing, selective surface functionalization, experimental validation, stability assessment, and concentration-dependent calibration will be necessary. Hence, the proposed structure should be regarded as a theoretical framework for enhancing RI sensing, potentially for use in influenza biosensing.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "10.21203/rs.3.rs-12050852/v1",
+    "source": "Crossref",
+    "title": "A Desert in the Jungle: Multidecadal Remote Sensing of a Tropical Gypsum Landscape in Northeastern Guatemala",
+    "authors": [
+      "Chris Ploetz",
+      "Carlos Morales-Aguilar"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "venue": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-12050852/v1",
+    "pdf_url": "",
+    "doi": "10.21203/rs.3.rs-12050852/v1",
+    "abstract": "Abstract Gypsum-rich soils can support vegetation that differs markedly from the surrounding tropical forest, complicating the interpretation of satellite imagery. We investigated El Desierto, northeastern Guatemala, using multidecadal Landsat observations, Sentinel-2, Landsat 8 and 9 surface temperature, climate data and field documentation. Among the five classes represented by 500 fixed sampling locations, the core had the lowest mean normalized difference vegetation index (NDVI) in all 74 eligible historical comparisons covering 36 observation years between 1986 and 2024 (equal-year contrast with dense vegetation: −0.165). The contrast persisted across 104 alternative classifications and all 66 matched fixed-location comparisons using alternative seasonal windows. Historical classifications of Landsat imagery indicated a 53–57% reduction in classified candidate area between observations in 1986–1987 and 1995–1999, but the direction of recent Landsat 8 change depended on reference normalization. Seasonal variability in Sentinel-2 observations differed among vegetation indices. Daytime land surface temperatures in the core exceeded those of dense vegetation by 4.55°C in the original analysis (16 dates), 4.78°C in expanded fixed-location raster extraction (30 dates) and 3.54°C in a broader raster-based analysis (35 dates). Regional precipitation averaged 1,483 mm annually according to CHIRPS, but relationships with antecedent rainfall remained inconclusive after accounting for seasonality. El Desierto has remained spectrally distinct from the surrounding vegetation for nearly four decades and exhibited higher daytime surface temperatures during the thermal observation period. Estimates of the extent of exposed surfaces, however, depend on the classification method.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.1108/aeat-12-2025-0406",
+    "source": "Crossref",
+    "title": "The evolution and assessment of aircraft bleed air overheat detection technology: from thermal cables to distributed fiber-optic sensing",
+    "authors": [
+      "Xin Qu"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-22",
+    "venue": "Aircraft Engineering and Aerospace Technology",
+    "url": "https://doi.org/10.1108/aeat-12-2025-0406",
+    "pdf_url": "",
+    "doi": "10.1108/aeat-12-2025-0406",
+    "abstract": "Purpose This paper aims to clarify how overheating monitoring technology for aircraft bleed-air ducts has evolved and to identify the most promising technical route toward highly reliable future systems. It examines the transition from traditional heat-sensitive cables to distributed optical fiber sensing and summarizes how these technologies address safety, reliability and real-time health-monitoring requirements in modern aircraft. Design/methodology/approach A chronological narrative review and comparative synthesis of overheating-monitoring technologies for aircraft bleed-air ducts is presented. The review compares the working principles, sensing layouts, implementation constraints and application suitability of heat-sensitive cables with those of distributed optical-fiber sensing schemes based on Raman, Brillouin and fiber Bragg grating effects. Key performance indicators and representative aircraft application scenarios are systematically synthesized rather than experimentally tested. Findings Traditional heat-sensitive cables remain useful for conventional aircraft platforms because of their mature architecture and compatibility with existing maintenance procedures. However, they are limited by response latency, zone-level localization, limited diagnostic information and vulnerability to cable or connector degradation. Distributed optical-fiber sensing provides a more advanced route by enabling spatially resolved temperature monitoring, accurate abnormal-region localization, electromagnetic-interference immunity and potential multiparameter sensing of temperature, strain, vibration and acoustic signals. Rather than serving merely as a replacement for thermal cables, distributed optical-fiber sensing represents a transition from passive threshold-based alarms to data-rich and prognostics-oriented health monitoring. Originality/value This review provides a structured technology-to-application comparison of aircraft bleed-air overheat detection, tracing the evolution from cable-based detection to distributed fiber-optic sensing. By integrating sensing mechanisms, deployment architectures, performance metrics, engineering constraints and future implementation challenges into a single framework, the paper clarifies the remaining value of heat-sensitive cables, the application suitability of Raman-based DTS, Brillouin-based sensing and FBG sensor networks, and the role of fiber-optic sensing in future predictive health-management systems.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.62762/pij.2026.984328",
+    "source": "Crossref",
+    "title": "Autonomous Ground Vehicles and Aerial Robots for Plant Phenotyping and Precision Agriculture: A Review of Perception, Localization, and Intelligent Control",
+    "authors": [
+      "Aminreza Karamoozian"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-25",
+    "venue": "Plant Innovation Journal",
+    "url": "https://doi.org/10.62762/pij.2026.984328",
+    "pdf_url": "",
+    "doi": "10.62762/pij.2026.984328",
+    "abstract": "Robotics, artificial intelligence, and precision agriculture are converging to make plant-level crop management feasible at larger scales. Existing reviews mostly catalog systems by crop or task and rarely contrast studies on common axes or derive research gaps from the comparison. This critical narrative review covers autonomous ground vehicles, unmanned aerial vehicles (UAVs), and hybrid platforms for plant phenotyping, precision crop management, and autonomous farming, with sources, search terms, selection criteria, and evidence extraction reported transparently. It examines three pillars: (i) perception, from RGB to hyperspectral and thermal sensing and from You Only Look Once (YOLO)-family detectors and transformers to vision foundation models; (ii) localization and navigation, including global navigation satellite system (GNSS)/real-time kinematic (RTK) positioning and visual-LiDAR-inertial simultaneous localization and mapping (SLAM) for GNSS-denied orchards and greenhouses; and (iii) control and actuation, including variable-rate application, mechanical weeding, targeted spraying, and harvesting. Five comparative tables show shared dependence on environmental structure, single-site datasets, and detection-centric evaluation, together with the split between speed-oriented and accuracy-oriented detectors, the spraying-harvesting maturity gap, and the lack of an agricultural SLAM benchmark. A further table maps cases to the plant trait or decision they inform. Seven research gaps are audited against their supporting evidence, and a research agenda covering foundation-model perception, multi-robot fleets, calibrated autonomy, and standardized benchmarking proposes minimum study designs as recommendations rather than findings.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/rs0004736782",
+    "source": "Crossref",
+    "title": "U2D2: Dual-Conditioned Diffusion Refinement for Cross-Sensor Blind Super-Resolution of Aerial and Satellite Images",
+    "authors": [
+      "Sandeep Kumar Jangir",
+      "Manuel Nikolas Mühlhaus",
+      "Corentin Henry",
+      "Nina Merkle",
+      "Reza Bahmanyar"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004736782",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004736782",
+    "abstract": "Very-high-resolution remote sensing imagery acquired from aircraft and satellites is essential for mapping and monitoring applications. However, operational archives contain imagery from different sensors whose image quality can vary substantially, even at the same ground sampling distance (GSD). Super-resolution (SR) can increase the resolution of existing imagery, but most SR models are trained on synthetic image pairs and fail on unseen sensors. We present U2D2, a two-stage blind SR framework for 2× upsampling of overhead RGB imagery. A regression-trained upsampler first removes sensor artifacts, and a diffusion refiner then restores fine detail, guided by both the upsampler output and a bicubically upsampled copy of the input, which keeps the result faithful to the input. We show that the upsampler type is critical: an adversarially trained upsampler gives sharper intermediate images but worse final results, which we attribute to the refiner building on the content it introduces instead of correcting it. Trained only on EAGLE aerial and WorldView-4 satellite imagery, U2D2 was tested on eight unseen aerial and satellite sources from 12.5 cm to 1.2 m GSD with diverse blur, noise, and compression, and achieved the best mean no-reference scores and the most consistent ranking across sources in a comparison with ten competing methods. On a vehicle-detection benchmark that we built from Mini-France imagery and release publicly, U2D2 nearly triples detection performance (AP50) compared with bicubic upsampling.",
+    "topics": [
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.3390/rs0004696481",
+    "source": "Crossref",
+    "title": "Explainable Zero-Shot Building Footprint Segmentation Across Aerial and Satellite Domains with Open-Vocabulary Foundation Models",
+    "authors": [
+      "Samed Özdemir",
+      "Zeynep Akbulut",
+      "Fevzi Karsli",
+      "Taskin Kavzoglu"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-24",
+    "venue": "Remote Sensing",
+    "url": "https://doi.org/10.3390/rs0004696481",
+    "pdf_url": "",
+    "doi": "10.3390/rs0004696481",
+    "abstract": "Building footprint segmentation from aerial and satellite imagery is hindered by domain shifts caused by differences in sensors, acquisition conditions, and spatial resolution. This study evaluates Grounded SAM 2 (G-SAM 2) and SAM 3 for zero-shot building footprint extraction on four benchmarks: IEEE GRSS DFC 2018, ISPRS Vaihingen, WHU Aerial, and WHU Satellite. Inference thresholds were calibrated on 40 held-out images. The evaluation covered segmentation accuracy, HiResCAM-based explanations, prompt sensitivity, comparison with supervised models, and computational profiling. SAM 3 achieved macro F1-scores of 82.6%, 92.2%, 80.2%, and 71.0%, on IEEE, Vaihingen, WHU Aerial, and WHU Satellite, respectively, exceeding G-SAM 2 by 6.6-31.9 points. On WHU Aerial, SAM 3 reached a pixel-level IoU of 83.8% versus 92.0% for the supervised DeepSwinLite. HiResCAM analysis showed that SAM 3 concentrated its attribution on buildings more than Grounding DINO, with pointing-game scores (τ=5 px) of 0.948 and 0.796 versus 0.813 and 0.464 on aerial and satellite imagery; on densely built satellite tiles, Grounding DINO did not exceed a random baseline. With three prompts, SAM 3 was 2.5 times slower than G-SAM 2 and added about 1.2 s per prompt, whereas the cost of G-SAM 2 also grew with the number of detected boxes. These results demonstrate that explainable artificial intelligence (XAI) can complement conventional performance metrics by assessing the spatial alignment between model attributions and target objects.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "2612.38404v1",
+    "source": "arXiv",
+    "title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+    "authors": [
+      "Zhiyun Deng",
+      "Shuo Xing",
+      "Austin Case",
+      "Sichang Su",
+      "Zeping Liu",
+      "Qian Cao",
+      "Yutian Pang",
+      "John-Paul Clarke",
+      "Zhengzhong Tu",
+      "Gengchen Mai",
+      "Luis Sentis"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.38404v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38404v1",
+    "doi": "",
+    "abstract": "Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
     "query": "\"geospatial foundation model\""
   },
   {
@@ -4419,6 +5495,79 @@
     "query": "\"visual geo-localization\""
   },
   {
+    "id": "10.5194/isprs-archives-l-m-2-2026-147-2026",
+    "source": "Crossref",
+    "title": "Surface Water Extraction using Satellite Remote Sensing Images: A Comparative Assessment of Different Approaches",
+    "authors": [
+      "Arpit Verma",
+      "Sonam Agrawal"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+    "url": "https://doi.org/10.5194/isprs-archives-l-m-2-2026-147-2026",
+    "pdf_url": "",
+    "doi": "10.5194/isprs-archives-l-m-2-2026-147-2026",
+    "abstract": "Urban waterbodies play an important role in regulating urban microclimate, supporting biodiversity and promoting sustainable urban planning. Therefore, precise mapping and delineation of urban lakes is necessary. This study assessed the 10 lakes in Bengaluru, India, by comparing four approaches for urban water surface extraction: Sentinel-1 Synthetic Aperture Radar (SAR) thresholding, Landsat 8-derived Normalized Difference Water Index (NDWI) and Modified Normalized Difference Water Index (MNDWI), and land use and land cover (LULC) classification using the Maximum Likelihood Classification (MLC) algorithm. To enhance the identification of eutrophic lakes, Surface Scum Index (SSI) was calculated to increase the water extraction accuracy. The performance of the different approaches was evaluated using Overall Accuracy (OA), Kappa coefficient (κ) and F1 score as well as verified by SSI. MLC showed highest OA (93.33%), followed by MNDWI (OA=86.67%), NDWI (OA=83.33%) and SAR thresholding (OA=80%). The accuracy of different method depends upon the surrounding land features, complexity of edges of water boundary, water characteristics, presence of turbidity and algal blooms. The findings demonstrated that no single method or dataset is capable of providing the accurate water surface mapping in diverse urban settings. Therefore, multi-source and multi-indices framework is needed to increase the robustness of water surface extraction.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Ecology",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
+    "id": "10.30660/afinla.163767",
+    "source": "Crossref",
+    "title": "Interactional practices and multimodal resources for closing in-person and video-mediated breaks from work",
+    "authors": [
+      "Mari Holmström",
+      "Mirka Rauniomaa",
+      "Maarit Siromaa",
+      "Pauliina Siitonen"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "AFinLA-teema",
+    "url": "https://doi.org/10.30660/afinla.163767",
+    "pdf_url": "",
+    "doi": "10.30660/afinla.163767",
+    "abstract": "The study analyses and compares in-person and video-mediated interactions at work by focusing on breaks. More specifically, the study examines how shared break-taking is brought to a close, either by individual participants’ engaging in leave-taking and departing, or by all participants’ ending the break together and moving on to other, typically work, activities. The study draws on 60 hours of video recordings, out of which 50 hours are from onsite and 10 hours from online breaks. The data are in Finnish and English. The analytical framework of the study is multimodal conversation analysis, which allows for the examination of the sequential unfolding of break-time social interaction and for the identification of the linguistic, bodily, material and spatial resources that participants employ. By analysing closing of breaks, the study illustrates how participants orient to the varying possibilities of establishing and maintaining a sense of co-presence and community at work.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "10.30574/wjarr.2026.32.3.3172",
+    "source": "Crossref",
+    "title": "IMPLEMENTING MULTIMODAL SURGICAL SITE INFECTION PREVENTION IN RESOURCE-CONSTRAINED HOSPITALS: THE ROLES OF LEADERSHIP, INSTITUTIONAL CAPACITY AND IMPLEMENTATION FIDELITY",
+    "authors": [
+      "Cathel Mabuti",
+      "Francis Ngosa Mwenya",
+      "Munsaka Sody"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "World Journal of Advanced Research and Reviews",
+    "url": "https://doi.org/10.30574/wjarr.2026.32.3.3172",
+    "pdf_url": "",
+    "doi": "10.30574/wjarr.2026.32.3.3172",
+    "abstract": "Background: The availability of infection prevention and control (IPC) policies does not necessarily ensure their consistent implementation in healthcare facilities. Institutional capacity, organizational arrangements and implementation fidelity may influence the translation of recommended practices into routine clinical care. Objective: To assess institutional IPC practices, implementation fidelity and organizational conditions influencing the implementation of a multimodal IPC intervention across four Zambian hospitals. Methods: A multicenter quasi-experimental before-and-after evaluation was conducted at Levy Mwanawasa University Teaching Hospital, University Teaching Hospital (mother and Newborn), Livingstone General Hospital and Lewanika General Hospital between January and December 2025. Baseline assessments were undertaken from January to June, followed by intervention implementation from July to December. Infection Prevention and Control (IPC) performance was assessed across six domains: IPC structure and programme, water, sanitation and hygiene, environmental cleaning and disinfection, and preoperative, intraoperative and postoperative practices. Implementation fidelity was examined across activities aligned with the five components of the World Health Organization's multimodal improvement strategy. The analysis was informed by Donabedian's Structure–Process–Outcome framework, implementation science and the Capability–Opportunity–Motivation–Behavior model. Results: Baseline overall IPC scores ranged from 68% at Lewanika to 76% at Levy Mwanawasa. Intraoperative practices demonstrated comparatively strong performance, while institutional IPC structures and environmental cleaning presented notable gaps. Implementation fidelity varied across hospitals. Levy Mwanawasa demonstrated the broadest implementation of reported activities. At Levy Mwanawasa, the overall IPC score increased from 76% to 86%; UTH from 75% to 80% , Livingstone General Hospital from 70% to 78% , Lewanika 68% to 73% comparable post-intervention scores had a minimal difference between baseline and post intervention in the case of Lewanika General Hospital. Across all the facilities there was an improvement from the baseline scores to the post-intervention. Conclusion: Effective multimodal IPC implementation requires more than intervention introduction. Strengthening institutional leadership, governance, workforce training, infrastructure, resource availability and implementation monitoring is essential to improving IPC practices in resource-constrained healthcare settings.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Application",
+    "query": "\"multimodal\" satellite"
+  },
+  {
     "id": "10.46362/servire.v6i2.596",
     "source": "Crossref",
     "title": "Developing Professional Values of Future Educators through an Axiological Interiorization Model: A Community Service Framework in Higher Education",
@@ -4445,6 +5594,60 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "2612.39656v1",
+    "source": "arXiv",
+    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "authors": [
+      "Farhad Pourkamali-Anaraki",
+      "Nisar R. Ahmed"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.39656v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39656v1",
+    "doi": "",
+    "abstract": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to their class scores can produce substantially underconfident predictions, even when classification accuracy is high. To address this problem, we propose an analytic calibration framework that requires no separate calibration set. The framework recovers exact leave-one-out predictions from a single ridge fit by analytically removing each training sample's influence on its own fitted scores. These predictions are used to jointly select the regularization strength and a positive score scale, equivalent to inverse temperature, by minimizing the leave-one-out negative log-likelihood. The computational formulation relies on Cholesky factorization and triangular solves, avoiding both the construction of the full hat matrix and repeated classifier fitting. Experiments on two remote sensing imagery datasets, AIDERv2 and EuroSAT, across four pretrained backbones demonstrate substantial improvements in probabilistic prediction quality, with calibration performance generally comparable to held-out temperature scaling. We further examine the statistical and computational advantages of the proposed framework through comparisons with in-sample scaling, cross-validation-based calibration, and gradient-based linear probing. Among the studied backbones, MobileNet-V2 offers a particularly efficient configuration, with feature extraction taking tens of seconds and ridge fitting and calibration requiring less than a second on both benchmarks at a fixed regularization strength.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "10.54302/mausam.v78i1.7752",
+    "source": "Crossref",
+    "title": "<b>A combined bayesian-optimized semi-supervised SVM and MLP approach for enhanced satellite precipitation estimation from MSG data</b>",
+    "authors": [
+      "Mounir Sehad",
+      "Mourad Lazri",
+      "Yacine Mohia",
+      "Fethi Ouallouche",
+      "Karim Labadi",
+      "Rafik Absi",
+      "Samir Hamaci"
+    ],
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "venue": "MAUSAM",
+    "url": "https://doi.org/10.54302/mausam.v78i1.7752",
+    "pdf_url": "",
+    "doi": "10.54302/mausam.v78i1.7752",
+    "abstract": "This study focuses on improving precipitation estimation using high temporal and spatial resolution data provided by the Meteosat Second Generation (MSG). The proposed method combines a semi-supervised Support Vector Machine optimized by Bayesian Optimization (S3VM-BO) with Multilayer Perceptron models also optimized using Bayesian Optimization (MLP-BO). The S3VM-BO model performs an initial classification by identifying precipitating clouds and separating them into two classes: convective and stratiform. To enhance correlation, two variants are developed for daytime and nighttime data. The MLP models are then applied to refine the classification, with four variants: convective and stratiform for both day and night conditions. Bayesian Optimization is used to determine the optimal hyperparameters for all models. The developed model algorithms were trained using radar measurements and validated with independent data from the Sétif radar and the rain gauge network in northern Algeria. To benchmark the model performance, four reference approaches were also implemented: the hybrid Random Forest–ConvLSTM (RF–ConvLSTM) model, the Multi-Classifier Model (MCM), the AdaBoost–Bagging ANN (Ada/Bag-ANN), and the Dempster–Shafer fusion model (DST-ANN/SVM/RF). The results show that the S3VM-BO/MLP-BO model consistently outperforms all comparative methods, achieving the lowest bias (Instantaneous: 0.10 mm/h, 0.15 mm/3h, 0.25 mm/24h), mean absolute error MAE (Instantaneous: 2.50 mm/h, 4.20 mm/3h, 9.5 mm/24h), and root mean square deviation RMSD (Instantaneous: 3.6 mm/h, 5.80 mm/3h, 13.0 mm/24h), while attaining high correlation coefficients R (Instantaneous: 0.91/h, 0.94/3h, 0.96/24h). These performances are consistently superior to those of the other models, confirming the effectiveness of the combined S3VM-BO/MLP-BO approach for accurate precipitation estimation from MSG satellite data.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"geo-localization\" satellite"
   },
   {
     "id": "10.65927/fxab2n12",
@@ -5864,6 +7067,65 @@
     "query": "\"geo-localization\" satellite"
   },
   {
+    "id": "2612.36839v1",
+    "source": "arXiv",
+    "title": "When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs",
+    "authors": [
+      "Roie Kazoom",
+      "George Leifman",
+      "Genady Beryozkin"
+    ],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.36839v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36839v1",
+    "doi": "",
+    "abstract": "Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated without retraining.",
+    "topics": [
+      "Vision-Language",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Disaster"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" \"remote sensing\""
+  },
+  {
+    "id": "2612.36947v1",
+    "source": "arXiv",
+    "title": "What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling",
+    "authors": [
+      "Panwang Xia",
+      "Qiong Wu",
+      "Pufeng Huang",
+      "Changjun Zhu",
+      "Yi Liu",
+      "Mingtao Xiong",
+      "Zhi Zheng",
+      "Yongjun Zhang",
+      "Yi Wan"
+    ],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.36947v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36947v1",
+    "doi": "",
+    "abstract": "Satellite and ground imagery provide complementary views of urban environments, yet their joint use requires reliable geometric relationships across viewpoints. While existing cross-view benchmarks have substantially advanced image retrieval and localization, their evaluation protocols primarily focus on establishing correspondences and estimating camera poses, with limited emphasis on organizing spatially aligned observations for broader geographic applications. Beyond localization, an important question remains: how can dispersed cross-view observations be reliably aligned and assembled to support urban modeling and analysis? We introduce a benchmark and a standardized construction protocol for aggregating satellite and ground observations into shared geographic scenes. Using dense aerially reconstructed point clouds as a common 3D reference, the protocol refines ground-camera poses and aligns satellite imagery within a unified coordinate system. It further establishes consistent procedures for observation organization, registration provenance, and quality control, enabling reproducible construction and extension to additional regions. Building on this foundation, we benchmark cross-view retrieval and metric localization to evaluate the spatial associations underlying data aggregation. We further investigate regional 3D generation and reconstruction to examine how geometrically aligned ground observations can complement satellite imagery for urban modeling. Together, our benchmark and construction protocol provide a reusable foundation for extending cross-view research from correspondence and localization toward the aggregation and joint use of geographic observations.",
+    "topics": [
+      "Geo-localization",
+      "Retrieval",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"ground to satellite\" image"
+  },
+  {
     "id": "10.68336/b1yrtz42",
     "source": "Crossref",
     "title": "Vision-Based Foot Gesture Recognition: A Method for Landmark Signal Processing, Temporal Segmentation, Calibration, and Uncertainty-Aware Command Inference",
@@ -6118,6 +7380,34 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "2612.36846v1",
+    "source": "arXiv",
+    "title": "R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization",
+    "authors": [
+      "Yibin Ye",
+      "Xichao Teng",
+      "Shuo Chen",
+      "Xiaokai Song",
+      "Qifeng Yu",
+      "Zhang Li"
+    ],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.36846v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36846v1",
+    "doi": "",
+    "abstract": "Absolute visual localization enables UAVs to estimate their global pose in GNSS-denied environments. A common setting is to localize an onboard UAV image against a georeferenced map, such as a digital orthophoto map (DOM) or satellite map. Existing approaches typically rely on image retrieval, feature matching, and geometric pose estimation, requiring multiple processing stages. Feed-forward pose regression offers a more direct alternative, but existing models are primarily designed for perspective-to-perspective settings and do not explicitly model the asymmetric geometry of UAV-to-map localization. We present R2Loc, a Raster-and-Ray framework tailored to this asymmetry. R2Loc encodes reference-map tokens using local metric raster coordinates and UAV-image tokens using camera rays derived from known intrinsics. Lightweight visual-conditioned gates adaptively integrate these complementary geometric representations with visual features to directly regress metric horizontal position and full 3D orientation, without requiring additional 3D scene geometry at inference. To improve robustness to uncertain pose priors, we further introduce Pose-Prior Uncertainty-Aware Pair Construction, which diversifies training pairs across candidate-map extents and footprint overlaps. Experiments across six datasets demonstrate competitive localization accuracy, robustness to uncertain pose priors, and promising zero-shot generalization. In the comparative evaluation, R2Loc achieves a 2.7x inference speedup over RoMa v2-based localization. Code will be released at https://github.com/UAV-AVL/R2Loc.",
+    "topics": [
+      "Retrieval",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"image retrieval\" satellite"
   },
   {
     "id": "10.5750/ijme.v168ia6(s).2114",
@@ -150354,6 +151644,34 @@
     "query": "\"geo-localization\" satellite"
   },
   {
+    "id": "2610.18789v2",
+    "source": "arXiv",
+    "title": "Trust Before Autonomy: Evaluating Earth Observation Agents for Crisis Response",
+    "authors": [
+      "Georgios Angelidis",
+      "Aggelos Psiris",
+      "Spyridon Evangelatos",
+      "Thomas Lagkas",
+      "Panagiotis Sarigiannidis",
+      "Iraklis Varlamis",
+      "Georgios Th. Papadopoulos"
+    ],
+    "published": "2026-10-13",
+    "updated": "2026-12-23",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2610.18789v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.18789v2",
+    "doi": "",
+    "abstract": "Agents built on large language and vision-language models are increasingly used to analyze Earth Observation data. They plan multi-step workflows, call remote-sensing tools and run code over satellite imagery. Their evaluation counts how many questions they answer, while crisis response asks whether an answer can be relied on and how much of a decision may be handed to the agent. This perspective study argues that autonomy for Earth Observation agents should be earned, not assumed, in proportion to demonstrated reliability, epistemic honesty and verifiability. The position rests on a systematic audit of published Earth Observation benchmark studies, identified by a logged search procedure. The audit shows that few studies repeat runs, few include questions that the data cannot answer, and none measures calibration. Within-paper contrasts show that completed workflows and correct tool calls often do not yield correct answers, that errors grow with workflow length, and that the most capable models are not the ones that abstain correctly. Building on this evidence, the paper adapts general trust principles to Earth Observation, specifies a staged readiness protocol whose statistical gates have thresholds set from operational risk, and proposes an autonomy ladder for crisis tasks. It also proposes a trust card and a call to action, and it replies to the main opposing views. The main finding is that current evidence supports only assistive use under full analyst review, and no rung can yet be shown to pass its gates, because the required measurements are missing rather than failed.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" \"remote sensing\""
+  },
+  {
     "id": "https://openalex.org/W7222933835",
     "source": "OpenAlex",
     "title": "Data for \"Domain-specific language alignment of multimodal embeddings towards explainable predictions\"",
@@ -184569,6 +185887,30 @@
     ],
     "category": "Foundation Model",
     "query": "\"earth observation\" pretraining"
+  },
+  {
+    "id": "2612.37763v1",
+    "source": "arXiv",
+    "title": "When Old Is New: Can Aging Transportation Infrastructure Provide the Perfect Implementation Spots for Regional Air Mobility?",
+    "authors": [
+      "Donghyun Yoon",
+      "Seyun Kim",
+      "Yoonjin Yoon"
+    ],
+    "published": "2026-09-22",
+    "updated": "2026-09-22",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.37763v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37763v1",
+    "doi": "",
+    "abstract": "Objectives: Legacy public transit networks, particularly intercity bus systems, are contracting, requiring structural intervention to sustain regional connectivity. This study proposes a framework integrating Regional Air Mobility (RAM) into aging ground infrastructure through adaptive reuse of stranded transit facilities, operated as a public demand-responsive service rather than a premium air-taxi product. Methods: Using complex network theory and General Transit Feed Specification (GTFS) data, we develop a multistage topology optimization process. Consensus clustering (Leiden) and centrality profiling (PageRank, HITS) identify structural vulnerabilities and designate legacy terminals as regional RAM hubs. A demand-responsive transit (DRT) RAM overlay then bridges peripheral nodes to the central network. We demonstrate this on the South Korean intercity bus network across 110 scenarios. Findings: Under the selected configuration ($α=0.8$, PageRank, 30% inclusion), 404 aerial links reduce the effective network diameter from 3 to 2 and average travel time by 46% (43% after screening out metropolitan-rail satellite nodes); across the 110-scenario space, reductions reach 54%. The augmented multimodal network also exhibits enhanced structural robustness, delaying fragmentation under sequential removal of critical hubs. Novelty: This work reframes decommissioned transit terminals as strategically located stranded assets, providing a transferable, data-driven topology optimization procedure to convert them into vertiports anchoring a public RAM overlay. Practical Applications: The findings support retrofitting existing transport nodes as vertiports, offering regional planners a decision-support tool for scalable, resilient aerial mobility without the prohibitive capital costs of greenfield development.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Application",
+    "query": "\"multimodal\" satellite"
   },
   {
     "id": "10.21203/rs.3.rs-10929754/v1",
@@ -485837,6 +487179,28 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "source": "Semantic Scholar",
+    "title": "NGPS: GPS-Denied Aerial Geo-Localization and 2.5D Reconstruction via Deep Satellite Image Matching and Multi-Rate Sensor Fusion",
+    "authors": [
+      "Sanket Sharma"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+    "url": "https://www.semanticscholar.org/paper/f553c4a9c37262826b0c7700b0958f7b90f8f702",
+    "pdf_url": "https://arxiv.org/pdf/2607.18936",
+    "doi": "10.1109/IROS61738.2026.11776216",
+    "abstract": "We present NGPS (Next-Generation Positioning System), a visual geo-localization framework for high-altitude UAVs that provides GPS-free absolute positioning by matching down-facing images to georeferenced satellite imagery with deep features. The system combines (1) adaptive confidence-weighted UKF fusion, where NGPS covariance is modulated by RANSAC inlier ratio, reprojection error, and match confidence; (2) velocity-predictive kernel extraction, using VIO velocity to predict the satellite search region; and (3) an asynchronous multi-rate temporal priority queue that interleaves absolute position (1–2 Hz), VIO (10–20 Hz), and IMU (100–200 Hz) updates in chronological order. Globally optimized poses from VINS pose-graph optimization, anchored by NGPS corrections, further enable real-time 2.5D georeferenced orthomosaic reconstruction. On five flight sequences (60–150 m AGL), NGPS achieves 2.94 m position RMSE, with worst-case ATE 6.04 m at 150 m AGL and 2 m/s, yielding a 3.5× improvement over standalone monocular VIO. The system runs in real time on an NVIDIA Jetson Orin NX. Code will be open-sourced upon acceptance.",
+    "topics": [
+      "Geo-localization",
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
+  },
+  {
     "id": "8548d256270e77cfa1b30421d11f5f50d8f28ff4",
     "source": "Semantic Scholar",
     "title": "Multimodal information fusion for intelligent disaster response systems",
@@ -486289,6 +487653,34 @@
       "Remote Sensing",
       "Geospatial AI",
       "Urban",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
+  },
+  {
+    "id": "00e8b11400db7b0ede52a465107f9746c3db1f3d",
+    "source": "Semantic Scholar",
+    "title": "KERVL: Knowledge-Evidenced Remote Vision-Language Reasoning for Evidence-Aware Earth Observation.",
+    "authors": [
+      "Qian Li",
+      "Ya-Heng Wang",
+      "Yi-Fan Wu",
+      "Shang-Guang Wang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "url": "https://www.semanticscholar.org/paper/00e8b11400db7b0ede52a465107f9746c3db1f3d",
+    "pdf_url": "",
+    "doi": "10.1109/TPAMI.2026.3766721",
+    "abstract": "Remote-sensing vision-language models are used for retrieval and question answering over earth-observation imagery. High image-text similarity, however, does not ensure that a prediction is supported by visible regions, spatial relations, acquisition metadata, and domain priors. This paper studies evidence-aware remote vision-language reasoning: a prediction should be preferred only when its support can be traced through compact visual and nonvisual evidence and contradictory paths are suppressed. We propose KERVL, a framework that represents image regions, language claims, metadata, and geospatial priors as a typed evidence graph. Its core mechanism is contradiction-calibrated support scoring, which combines visual-language compatibility with support sufficiency, counterfactual evidence ordering, and contradiction penalties. At inference time, KERVL reranks retrieval candidates or candidate answers using both the task score and a compact support subgraph that passes an evidence gate. We evaluate the method on an evidence-annotated real-image diagnostic split and on public remote-sensing retrieval and VQA benchmarks, including RSICD, UCM-Captions, RSITMD, RSVQA-LR, RSVQA-HR, and VRSBench. The results indicate that evidence-aware scoring is most helpful for relation-sensitive retrieval, prior-sensitive questions, and near-miss cases where plausible geospatial priors conflict with the image.",
+    "topics": [
+      "Vision-Language",
+      "Retrieval",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
       "Benchmark"
     ],
     "category": "Foundation Model",
@@ -488760,6 +490152,35 @@
       "Remote Sensing"
     ],
     "category": "Downstream Task",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "source": "Semantic Scholar",
+    "title": "A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures",
+    "authors": [
+      "Timothy Agboada",
+      "Shikha V. Chandel",
+      "Yadav Raj Ghimire",
+      "L. Hashemi-Beni"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/cdaa316c22b0af1e9454791c57d37cc8ed19af35",
+    "pdf_url": "https://arxiv.org/pdf/2606.19277",
+    "doi": "10.1109/IGARSS60577.2026.11730619",
+    "abstract": "Visual Question Answering (VQA) in the Remote Sensing (RS) domain presents unique challenges due to the high resolution, multi-scale object distribution, and semantic complexity of aerial imagery. While general-domain Foundation Models have achieved remarkable success, their direct application to RS-VQA is hindered by massive domain shifts and the computationally prohibitive nature of full fine-tuning. This study presents a comparative analysis of RSAdapter, a Parameter-Efficient Fine-Tuning (PEFT) strategy, applied across three distinct Vision-Language Model (VLM) architectures: the Dual-Encoder CLIP, the Encoder-Decoder BLIP, and the Hybrid FLAVA. We introduce a unified \"architectural surgery\" pipeline that injects lightweight bottleneck adapters into the attention and MLP layers of frozen backbones, enabling rapid adaptation with less than 5% of trainable parameters. Experimental results on the high-resolution RSVQAx dataset demonstrate that while all adapted models achieve convergence, the Hybrid FLAVA architecture offers a superior balance of multimodal reasoning and retrieval capabilities compared to its unimodal counterparts. Our findings establish a new baseline for resource-efficient VQA in disaster assessment and urban monitoring.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing",
+      "Urban",
+      "Disaster",
+      "Data"
+    ],
+    "category": "Foundation Model",
     "query": "\"remote sensing\" visual question answering"
   },
   {
@@ -506045,6 +507466,32 @@
     "query": "\"remote sensing foundation model\""
   },
   {
+    "id": "f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "source": "Semantic Scholar",
+    "title": "Redundancy-Aware Pretraining of Vision-Language Foundation Models in Remote Sensing",
+    "authors": [
+      "Mathis Jürgen Adler",
+      "Leonard W. Hackel",
+      "Gencer Sumbul",
+      "B. Demir"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "url": "https://www.semanticscholar.org/paper/f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
+    "pdf_url": "https://arxiv.org/pdf/2505.11121",
+    "doi": "10.1109/IGARSS55030.2025.11243285",
+    "abstract": "The development of foundation models through pre-training of vision-language models (VLMs) has recently attracted great attention in remote sensing (RS). VLM pretraining aims to learn image and language alignments from a large number of image-text pairs. Each pretraining image is often associated with multiple captions with redundant information due to repeated or semantically similar phrases that result in increased pretraining and inference time of VLMs. To overcome this, we introduce a weighted feature aggregation (WFA) strategy for VLM pretraining in RS. Our strategy aims to extract and exploit complementary information from multiple captions per image, while reducing redundancies through feature aggregation with importance weighting. To calculate adaptive importance weights for different captions of each image, we propose two different techniques: i) non-parametric uniqueness; and ii) learning-based attention. In the first technique, importance weights are calculated based on the bilingual evaluation understudy (BLEU)-scores of the captions to emphasize unique sentences while removing the influence of repetitive sentences. In the second technique, importance weights are learned through an attention mechanism instead of relying on hand-crafted features. The effectiveness of the proposed WFA strategy with the two techniques is analyzed in terms of downstream performance on text-to-image retrieval in RS. Experimental results show that the proposed strategy enables efficient and effective pretraining of VLMs in RS. Based on the experimental analysis, we derive guidelines for the proper selection of techniques, considering downstream task requirements and resource constraints. The code of this work is publicly available at https://git.tu-berlin.de/rsim/redundacy-aware-rs-vlm.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Remote Sensing"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
     "id": "3ed5b5b367e8ac68c142f87b58e29a6aeb98086f",
     "source": "Semantic Scholar",
     "title": "Recurrent Semantic Change Detection in VHR Remote Sensing Images Using Visual Foundation Models",
@@ -509961,6 +511408,34 @@
     "query": "\"vision-language\" geospatial"
   },
   {
+    "id": "015998f1dc216d1e9e950ea707093aac850cd273",
+    "source": "Semantic Scholar",
+    "title": "Geo3DVQA: Evaluating Vision-Language Models for 3D Geospatial Reasoning from Aerial Imagery",
+    "authors": [
+      "Mai Tsujimoto",
+      "Jun-Jue Wang",
+      "Weihao Xuan",
+      "Naoto Yokoya"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+    "url": "https://www.semanticscholar.org/paper/015998f1dc216d1e9e950ea707093aac850cd273",
+    "pdf_url": "https://arxiv.org/pdf/2512.07276",
+    "doi": "10.1109/WACV61042.2026.00485",
+    "abstract": "Three-dimensional geospatial analysis is critical to applications in urban planning, climate adaptation, and environmental assessment. Current methodologies depend on costly, specialized sensors (e.g., LiDAR and multispectral), which restrict global accessibility. Existing sensor-based and rule-driven methods further struggle with tasks requiring the integration of multiple 3D cues, handling diverse queries, and providing interpretable reasoning. We hereby present Geo3DVQA, a comprehensive benchmark for evaluating vision-language models (VLMs) in height-aware, 3D geospatial reasoning using RGB-only remote sensing imagery. Unlike conventional sensor-based frameworks, Geo3DVQA emphasizes realistic scenarios that integrate elevation, sky view factors, and land cover patterns. The benchmark encompasses 110k curated question–answer pairs spanning 16 task categories across three complexity levels: single-feature inference, multi-feature reasoning, and application-level spatial analysis. The evaluation of ten state-of-the-art VLMs highlights the difficulty of RGB-to-3D reasoning. GPT-4o and Gemini-2.5-Flash achieved only 28.6% and 33.0% accuracy respectively, while domain-specific fine-tuning of Qwen2.5-VL-7B achieved 49.6% (+24.8 points). These results reveal both the limitations of current VLMs and the effectiveness of domain adaptation. Geo3DVQA introduces a new frontier of challenges for scalable, accessible, and holistic 3D geospatial analysis. The dataset and code will be released upon publication at https://github.com/mm1129/Geo3DVQA.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
+  },
+  {
     "id": "731c1a7350b0283deb22057ea8d4ba8347f4a02c",
     "source": "Semantic Scholar",
     "title": "Geo-hallucination in urban analytics: What it is and why it matters",
@@ -512567,6 +514042,41 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "source": "Semantic Scholar",
+    "title": "CartoMapQA: A Fundamental Benchmark Dataset Evaluating Vision-Language Models on Cartographic Map Understanding",
+    "authors": [
+      "H. Q. Ung",
+      "Guillaume Habault",
+      "Yasutaka Nishimura",
+      "Hao Niu",
+      "R. Legaspi",
+      "Tomoki Oya",
+      "Ryoichi Kojima",
+      "Masato Taya",
+      "Chihiro Ono",
+      "Atsunori Minamikawa",
+      "Yan Liu"
+    ],
+    "published": "2025-01-01",
+    "updated": "",
+    "venue": "SIGSPATIAL/GIS",
+    "url": "https://www.semanticscholar.org/paper/da4931c4fbd619dbcf60a1d8271099a0c116e67a",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3748636.3762755",
+    "doi": "10.1145/3748636.3762755",
+    "abstract": "The rise of Large Visual-Language Models (LVLMs) has unlocked new possibilities for seamlessly integrating visual and textual information. However, their ability to interpret cartographic maps remains largely unexplored. In this paper, we introduce CartoMapQA, a benchmark specifically designed to evaluate LVLMs' understanding of cartographic maps through question-answering tasks. The dataset includes over 2000 samples, each composed of a cartographic map, a question (with open-ended or multiple-choice answers), and a ground-truth answer. These tasks span key low-, mid- and high-level map interpretation skills, including symbol recognition, embedded information extraction, scale interpretation, and route-based reasoning. Our evaluation of both open-source and proprietary LVLMs reveals persistent challenges: models frequently struggle with map-specific semantics, exhibit limited geospatial reasoning, and are prone to Optical Character Recognition (OCR)-related errors. By isolating these weaknesses, CartoMapQA offers a valuable tool for guiding future improvements in LVLM architectures. Ultimately, it supports the development of models better equipped for real-world applications that depend on robust and reliable map understanding, such as navigation, geographic search, and urban planning. Our source code and data are openly available to the research community at: https://github.com/ungquanghuy-kddi/CartoMapQA.git",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Geospatial AI",
+      "Urban",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"vision-language\" geospatial"
   },
   {
     "id": "5968ae5fb58f4c2e9b9731401c3a56d486d959ae",
@@ -531811,6 +533321,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"remote sensing foundation model\""
+  },
+  {
+    "id": "d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "source": "Semantic Scholar",
+    "title": "FireRisk: A Remote Sensing Dataset for Fire Risk Assessment with Benchmarks Using Supervised and Self-supervised Learning",
+    "authors": [
+      "Shu-Chang Shen",
+      "Sachith Seneviratne",
+      "Xinye Wanyan",
+      "M. Kirley"
+    ],
+    "published": "2023-01-01",
+    "updated": "",
+    "venue": "International Conference on Digital Image Computing: Techniques and Applications",
+    "url": "https://www.semanticscholar.org/paper/d78e1a7889d05bcb49078fe3bea068280b16a217",
+    "pdf_url": "https://arxiv.org/pdf/2303.07035",
+    "doi": "10.1109/DICTA60407.2023.00034",
+    "abstract": "In recent decades, wildfires have caused tremendous property losses, fatalities, and extensive damage to forest ecosystems. Inspired by the abundance of publicly available remote sensing projects and the burgeoning development of deep learning in computer vision, our research focuses on assessing fire risk using remote sensing imagery.In this work, we propose a novel remote sensing dataset, FireRisk, consisting of 7 fire risk classes with a total of 91872 labelled images for fire risk assessment. This dataset is labelled with the fire risk classes supplied by the Wildfire Hazard Potential (WHP) raster dataset [9], and remote sensing images are collected using the National Agriculture Imagery Program (NAIP) [27], a high-resolution remote sensing imagery program. On FireRisk, we present benchmark performance for supervised and self-supervised representations, with Masked Autoencoders (MAE) [16] pre-trained on ImageNet1k [8] achieving the highest classification accuracy, 65.29%.This remote sensing dataset, FireRisk, provides a new direction for fire risk assessment, and we make it publicly available on https://github.com/CharmonyShen/FireRisk.",
+    "topics": [
+      "Foundation Models",
+      "Remote Sensing",
+      "Agriculture",
+      "Disaster",
+      "Ecology",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
     "id": "8ad7600c2f49291f8c4ed6a5119dd2fea2fc404f",

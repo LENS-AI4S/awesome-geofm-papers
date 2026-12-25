@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T02:17:03+00:00",
-    "paper_count_total": 20434,
+    "generated_at": "2026-12-25T02:20:43+00:00",
+    "paper_count_total": 20493,
     "paper_count_graph": 180,
     "paper_count": 180,
-    "node_count": 1066,
-    "link_count": 3916,
-    "cluster_count": 3,
+    "node_count": 1069,
+    "link_count": 3933,
+    "cluster_count": 2,
     "max_papers": 180,
     "max_related_per_paper": 3,
     "similarity_threshold": 0.34
@@ -140,7 +140,7 @@
       "id": "7",
       "name": "Remote Sensing",
       "type": "topic",
-      "cluster": 2,
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
         "0",
@@ -149,7 +149,7 @@
         "1020",
         "1040",
         "1045",
-        "1055",
+        "1064",
         "108",
         "112",
         "129",
@@ -313,6 +313,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1032",
         "11",
         "12",
         "13",
@@ -330,7 +331,7 @@
         "742",
         "809"
       ],
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "11",
@@ -497,7 +498,6 @@
         "10",
         "1032",
         "1040",
-        "1061",
         "166",
         "176",
         "201",
@@ -534,7 +534,7 @@
         "942",
         "971"
       ],
-      "degree": 39
+      "degree": 38
     },
     {
       "id": "21",
@@ -550,7 +550,8 @@
         "1036",
         "1045",
         "1051",
-        "1061",
+        "1059",
+        "1064",
         "121",
         "135",
         "143",
@@ -627,7 +628,7 @@
         "986",
         "996"
       ],
-      "degree": 83
+      "degree": 84
     },
     {
       "id": "22",
@@ -653,6 +654,7 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "1045",
+        "1064",
         "135",
         "21",
         "23",
@@ -665,7 +667,7 @@
         "30",
         "720"
       ],
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "23",
@@ -764,6 +766,7 @@
         "1020",
         "1040",
         "1045",
+        "1059",
         "143",
         "176",
         "22",
@@ -784,7 +787,7 @@
         "966",
         "980"
       ],
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30",
@@ -1332,6 +1335,7 @@
       "neighbors": [
         "1011",
         "1020",
+        "1059",
         "307",
         "353",
         "371",
@@ -1347,7 +1351,7 @@
         "755",
         "799"
       ],
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "59",
@@ -1660,6 +1664,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1064",
         "108",
         "272",
         "504",
@@ -1676,7 +1681,7 @@
         "983",
         "986"
       ],
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "76",
@@ -2786,6 +2791,7 @@
       "neighbors": [
         "0",
         "1040",
+        "1064",
         "136",
         "137",
         "138",
@@ -2798,7 +2804,7 @@
         "7",
         "8"
       ],
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "136",
@@ -4425,7 +4431,6 @@
       "neighbors": [
         "10",
         "1032",
-        "1061",
         "159",
         "166",
         "189",
@@ -4444,7 +4449,7 @@
         "580",
         "742"
       ],
-      "degree": 20
+      "degree": 19
     },
     {
       "id": "223",
@@ -5352,6 +5357,7 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1064",
         "108",
         "273",
         "274",
@@ -5362,7 +5368,7 @@
         "75",
         "983"
       ],
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "273",
@@ -6894,6 +6900,7 @@
       "neighbors": [
         "1011",
         "1020",
+        "1059",
         "21",
         "254",
         "354",
@@ -6903,7 +6910,7 @@
         "58",
         "9"
       ],
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "354",
@@ -7231,7 +7238,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1020",
         "372",
         "373",
         "374",
@@ -7244,7 +7250,7 @@
         "7",
         "755"
       ],
-      "degree": 12
+      "degree": 11
     },
     {
       "id": "372",
@@ -9866,7 +9872,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1011",
         "307",
         "481",
         "482",
@@ -9883,7 +9888,7 @@
         "755",
         "799"
       ],
-      "degree": 16
+      "degree": 15
     },
     {
       "id": "481",
@@ -18127,7 +18132,6 @@
       "cluster_label": "Downstream Task",
       "neighbors": [
         "1036",
-        "1061",
         "147",
         "20",
         "201",
@@ -18146,7 +18150,7 @@
         "911",
         "912"
       ],
-      "degree": 19
+      "degree": 18
     },
     {
       "id": "903",
@@ -20265,10 +20269,10 @@
         "1018",
         "1019",
         "1020",
+        "1059",
         "158",
         "353",
         "440",
-        "480",
         "58"
       ],
       "degree": 14
@@ -20438,9 +20442,9 @@
         "1023",
         "1024",
         "1025",
+        "1059",
         "29",
         "353",
-        "371",
         "58",
         "7"
       ],
@@ -20646,11 +20650,11 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "10",
         "1031",
         "1033",
         "1034",
         "1035",
-        "1061",
         "20",
         "21",
         "222",
@@ -20794,6 +20798,7 @@
         "1043",
         "1044",
         "1045",
+        "1064",
         "135",
         "164",
         "20",
@@ -20801,7 +20806,7 @@
         "346",
         "7"
       ],
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "1041",
@@ -20962,18 +20967,18 @@
     },
     {
       "id": "1051",
-      "name": "Multi-Physics Mathematical Models of a Traction Electric Motor for a Design-Oriented Digital Twin: Field-Based Parameterization, Electro-Thermal Coupling, and Model Reduction",
+      "name": "Deep learning-based localization of point spread function for robust nanoparticle tracking analysis in optofluidic fibers",
       "type": "paper",
-      "paper_id": "10.33042/2079-424x.2026.65.3.10",
+      "paper_id": "10.1364/oe.622468",
       "source_name": "Crossref",
       "year": "2026",
-      "published": "2026-12-25",
-      "updated": "2026-12-07",
-      "venue": "Lighting Engineering &amp; Power Engineering",
-      "url": "https://doi.org/10.33042/2079-424x.2026.65.3.10",
+      "published": "2026-12-28",
+      "updated": "2026-12-17",
+      "venue": "Optics Express",
+      "url": "https://doi.org/10.1364/oe.622468",
       "pdf_url": "",
-      "doi": "10.33042/2079-424x.2026.65.3.10",
-      "abstract": "A design-oriented digital twin of a traction electric motor can support optimization only if its mathematical models are interchangeable, parameterized from one source of design data, and supplied with explicit error estimates and validity domains. This paper develops such a system of models for interior permanent-magnet synchronous motors and squirrel-cage induction motors. Each model is represented by a unified tuple that contains a parameter-mapping operator, state and output operators, port variables, an adequacy domain, an error estimate, and a computational time; this representation allows models of different fidelity to replace one another without changing the vehicle model or the optimizer. The electromagnetic models are formulated in the rotor-oriented d–q frame with temperature-dependent resistance and remanence, saturation and cross-coupling represented by flux-linkage maps computed by the finite-element method, and current displacement in the cage bars. A torque-consistency invariant is introduced to block maps with insufficient current-grid density, coordinate errors, or sign inconsistency. Efficiency maps are constructed under a minimum-total-loss control law rather than maximum torque per ampere, and a bidirectional cycle energy efficiency is defined for motoring and regenerative operation. Copper losses include the Dowell alternating-current factor, iron losses follow the Bertotti separation with a technological factor identified on a scaled physical prototype. The thermal model is a lumped-parameter network whose time constants define the integration step, the time scaling of the prototype, and modal reduction; insulation life consumption and irreversible demagnetization are treated as thermal constraints. Driving cycles are compressed into energy-weighted representative points for field calculations. The integrated model is a differential-algebraic system solved quasi-statically, and a relaxed electro-thermal iteration is analysed to obtain an explicit thermal-stability condition whose contraction factor identifies designs that are sensitive to thermal-parameter errors. Fast models are built by balanced truncation with a guaranteed error bound and by Kriging metamodels refined at points of maximal misclassification probability near active constraints. Numerical verification, inter-level comparison, and validation against measurement uncertainty complete the framework, and admissible errors are assigned to query outputs rather than to models as a whole.",
+      "doi": "10.1364/oe.622468",
+      "abstract": "Fiber-assisted nanoparticle tracking analysis enables ultra-long and label-free single-particle detection, yet conventional data processing remains highly noise-sensitive and dependent on elaborate parameter tuning, limiting the detection of low signal-to-noise nanoparticles. Here, we integrate a lightweight U-Net convolutional neural network into the data processing to predict Gaussian heatmaps for robust nanoparticle detection, followed by sub-pixel refinement on the original images. Simulations demonstrate that this approach successfully recovers dim nanoparticles missed by conventional processing while maintaining comparable localization accuracy. In the experimental recording, U-Net improved trajectory continuity and yielded comparable hydrodynamic diameters, with an approximately 9% lower mean MSD intercept across all retained trajectory segments than Trackpy. This lightweight workflow improves the detection of weakly scattering nanoparticles in simulations and can be applied to experimental FaNTA images, with potential applications in nanomaterial characterization and biochemical sensing.",
       "topics": [
         "Geospatial AI"
       ],
@@ -20984,37 +20989,113 @@
         "1052",
         "1053",
         "1054",
+        "1055",
+        "1056",
+        "1057",
+        "1058",
         "21"
       ],
-      "degree": 4
+      "degree": 8
     },
     {
       "id": "1052",
-      "name": "Vladyslav Skurikhin",
+      "name": "Fengji Gui",
       "type": "author",
       "cluster": 1,
       "cluster_label": "Downstream Task",
       "neighbors": [
         "1051",
-        "1053"
+        "1053",
+        "1054",
+        "1055",
+        "1056",
+        "1057"
       ],
-      "degree": 2
+      "degree": 6
     },
     {
       "id": "1053",
-      "name": "Vladyslav Rybalka",
+      "name": "Hang Shu",
       "type": "author",
       "cluster": 1,
       "cluster_label": "Downstream Task",
       "neighbors": [
         "1051",
-        "1052"
+        "1052",
+        "1054",
+        "1055",
+        "1056",
+        "1057"
       ],
-      "degree": 2
+      "degree": 6
     },
     {
       "id": "1054",
-      "name": "Lighting Engineering &amp; Power Engineering",
+      "name": "Xuelin Lei",
+      "type": "author",
+      "cluster": 1,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1051",
+        "1052",
+        "1053",
+        "1055",
+        "1056",
+        "1057"
+      ],
+      "degree": 6
+    },
+    {
+      "id": "1055",
+      "name": "Zhengji Li",
+      "type": "author",
+      "cluster": 1,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1051",
+        "1052",
+        "1053",
+        "1054",
+        "1056",
+        "1057"
+      ],
+      "degree": 6
+    },
+    {
+      "id": "1056",
+      "name": "Ying Wan",
+      "type": "author",
+      "cluster": 1,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1051",
+        "1052",
+        "1053",
+        "1054",
+        "1055",
+        "1057"
+      ],
+      "degree": 6
+    },
+    {
+      "id": "1057",
+      "name": "Markus A. Schmidt",
+      "type": "author",
+      "cluster": 1,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1051",
+        "1052",
+        "1053",
+        "1054",
+        "1055",
+        "1056"
+      ],
+      "degree": 6
+    },
+    {
+      "id": "1058",
+      "name": "Optics Express",
       "type": "venue",
       "cluster": 1,
       "cluster_label": "Downstream Task",
@@ -21024,191 +21105,179 @@
       "degree": 1
     },
     {
-      "id": "1055",
-      "name": "The silicon ceiling: Artificial intelligence, critical thinking, and skill development in cybersecurity education",
+      "id": "1059",
+      "name": "Health Prediction of Lithium-Ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model",
       "type": "paper",
-      "paper_id": "10.20897/isophos/20229",
+      "paper_id": "10.1149/1945-7111/aecfb5",
       "source_name": "Crossref",
       "year": "2026",
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "venue": "ISophos: International Journal of Information, Technology and Philosophy",
-      "url": "https://doi.org/10.20897/isophos/20229",
+      "published": "2026-12-28",
+      "updated": "2026-12-16",
+      "venue": "Journal of The Electrochemical Society",
+      "url": "https://doi.org/10.1149/1945-7111/aecfb5",
       "pdf_url": "",
-      "doi": "10.20897/isophos/20229",
-      "abstract": "Artificial intelligence (AI) is transforming cybersecurity operations through automated threat detection, alert prioritization, and incident response. Although these technologies offer considerable operational benefits, successful AI-assisted performance does not necessarily reflect the development of independent analytical expertise. This paper introduces the Silicon Ceiling, a conceptual framework describing a potential developmental constraint in which AI-assisted performance improves while independent analytical competence develops more slowly, plateaus, or declines. Unlike existing concepts such as automation bias, cognitive offloading, skill degradation, and technological dependency, the framework emphasizes the relationship between assisted performance, skill acquisition, knowledge retention, and transfer over time. Drawing on foundational theories and contemporary research in educational psychology, human–AI interaction, critical thinking, and cybersecurity practice, the paper identifies four interconnected mechanisms that may contribute to this developmental disparity. A four-stage educational model is proposed, incorporating independent investigation, AI-assisted analysis, critical verification, and reflective knowledge transfer. Practical classroom applications, assessment criteria, and a comparative experimental design are presented to guide future empirical investigation. The paper also introduces the Performance–Competence Gap as a proposed indicator for examining differences between assisted and independent performance. Rather than treating AI reliance as inherently detrimental, the Silicon Ceiling provides a testable framework for understanding the conditions under which technological assistance may support or constrain independent cybersecurity expertise.",
+      "doi": "10.1149/1945-7111/aecfb5",
+      "abstract": "To address high-precision state-of-health (SOH) prediction for lithium-ion batteries under fast-charging conditions, this study proposes a cross-rate transfer learning framework based on an improved TCN-Transformer model with variable hyperparameter optimization. Full-lifecycle high-rate charge–discharge experiments are conducted on LG pouch cells, and multi-dimensional health features are extracted from multi-source public datasets (NASA, University of Maryland, Xi’an Jiaotong University) and selected via Pearson correlation analysis. A hybrid model is constructed: the upper layer uses a temporal convolutional network (TCN) to extract local temporal features, while the lower layer employs an enhanced Transformer encoder with variable relative position encoding and a causal mask to capture long-term dependencies. A pre-training and fine-tuning transfer strategy is adopted. During transfer to the high-rate target domain, TCN parameters are fixed, and the Golden Jackal Optimization (GJO) algorithm dynamically optimizes Transformer hyperparameters to mitigate feature mismatch. Cross-validation results show that the proposed GJO-TCN-Transformer model achieves excellent generalization and tracking accuracy, significantly outperforming comparison models. The method yields a mean absolute error (MAE) of 0.298% and a mean absolute percentage error (MAPE) of 0.325 %, effectively reducing the acquisition cost of high-rate aging data and providing a reliable solution for SOH estimation under complex working conditions.",
       "topics": [
-        "Remote Sensing"
+        "Foundation Models",
+        "Prediction",
+        "Geospatial AI",
+        "Data"
       ],
-      "category": "Downstream Task",
-      "cluster": 2,
+      "category": "Foundation Model",
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1056",
-        "1057",
-        "1058",
-        "1059",
+        "1011",
+        "1020",
         "1060",
-        "7"
+        "1061",
+        "1062",
+        "1063",
+        "21",
+        "29",
+        "353",
+        "58"
       ],
-      "degree": 6
-    },
-    {
-      "id": "1056",
-      "name": "Harun Gultekin",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1055",
-        "1057",
-        "1058",
-        "1059"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1057",
-      "name": "Ibrahim Yazar",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1055",
-        "1056",
-        "1058",
-        "1059"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1058",
-      "name": "Zehra Laforgia",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1055",
-        "1056",
-        "1057",
-        "1059"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1059",
-      "name": "Taha Kara",
-      "type": "author",
-      "cluster": 2,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1055",
-        "1056",
-        "1057",
-        "1058"
-      ],
-      "degree": 4
+      "degree": 10
     },
     {
       "id": "1060",
-      "name": "ISophos: International Journal of Information, Technology and Philosophy",
-      "type": "venue",
-      "cluster": 2,
+      "name": "Rong Zhang",
+      "type": "author",
+      "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1055"
+        "1059",
+        "1061",
+        "1062"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1061",
+      "name": "Xilong Li",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1059",
+        "1060",
+        "1062"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1062",
+      "name": "Hai Wang",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1059",
+        "1060",
+        "1061"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1063",
+      "name": "Journal of The Electrochemical Society",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1059"
       ],
       "degree": 1
     },
     {
-      "id": "1061",
-      "name": "The Visuals Changed, but the Story Didn't: Investigating Visual Continuity Gaps in Ai-Generated Drama Clips",
+      "id": "1064",
+      "name": "UAS-Based Preliminary Plant Disease Screening Through Leaf-Color Indicators Using an EfficientDet-Based Model",
       "type": "paper",
-      "paper_id": "10.21203/rs.3.rs-12171750/v1",
+      "paper_id": "10.15316/selcukjafsci.2022314",
       "source_name": "Crossref",
       "year": "2026",
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "venue": "",
-      "url": "https://doi.org/10.21203/rs.3.rs-12171750/v1",
+      "published": "2026-12-25",
+      "updated": "2026-12-24",
+      "venue": "Selcuk Journal of Agriculture and Food Sciences",
+      "url": "https://doi.org/10.15316/selcukjafsci.2022314",
       "pdf_url": "",
-      "doi": "10.21203/rs.3.rs-12171750/v1",
-      "abstract": "Abstract The rapid development of artificial intelligence (AI) transformed digital storytelling by enabling the generation of dramatic video sequences through text-to-video, image-to-video, and other generative technologies. Despite these developments, maintaining visual continuity across generated sequences remained a significant challenge, particularly in preserving character identities, clothing, accessories, objects, backgrounds, and movements. This study examined visual continuity gaps in AI-generated drama clips and investigated their possible implications for narrative coherence. Using a qualitative integrative literature review, the researchers synthesized scholarly publications addressing AI-generated video consistency, temporal coherence, character generation, and narrative event perception. The analysis was organized into five categories: character appearance, clothing and accessories, objects and props, background and setting, and movement and positioning. VBench evaluation dimensions, Event Segmentation Theory, and continuity editing principles guided the interpretation of the findings. The synthesis identified five interconnected areas of visual continuity challenges. Character identity preservation emerged as a central consideration in maintaining recognizable subjects, while clothing, accessories, and objects provided additional visual information supporting character and action continuity. Background and setting contributed to spatial coherence, whereas movement and positioning established temporal relationships between successive events. The comparative analysis further demonstrated that animated and realistic representations required similar continuity principles despite their different visual characteristics. The study established that technical visual consistency and narrative coherence represented complementary dimensions of AI-generated storytelling. It concluded that evaluating generated drama clips required attention not only to the visual quality of individual frames but also to the logical relationships connecting characters, objects, settings, and actions throughout a narrative.",
+      "doi": "10.15316/selcukjafsci.2022314",
+      "abstract": "Detecting anomalies in plant leaves can be challenging due to varying illumination, complex backgrounds and seasonal variation. Dogwood leaves will also have varying colours based on their maturity and environmental factors which can cause confusion when identifying symptoms of disease.This study presents a framework that combines an Unmanned Aerial System (UAS) with an optimized EfficientDet-B0 model to identify and locate visible color variations in dogwood leaves. A UAS equipped with a ZED stereo camera and NVIDIA Jetson Nano was used to collect images under outdoor conditions. The dataset included 229 leaf images with 9,158 annotated instances representing ten color-based categories. Of these, 181 images containing 7,028 instances were used for training, and 48 images containing 2,130 instances were used for evaluation. The proposed model uses an EfficientNet-B0 backbone and a Bidirectional Feature Pyramid Network (BiFPN), with improvements to feature fusion that emphasize high-resolution P3 and P4 features. Model performance was evaluated using standard object detection metrics and an ablation study. The optimized model achieved an mAP@0.5 of 86.1%, compared with 78.6% for the baseline model, an improvement of 7.5 percentage points. These findings suggest that the proposed approach can improve the detection of visible leaf-color variations and support preliminary plant health screening. However, leaf color alone cannot confirm the presence of a disease because similar changes may result from seasonal processes, nutrient deficiencies, or environmental stress. The study is also limited by its relatively small dataset and the absence of quantitative onboard inference testing. Future work will focus on expanding the dataset, improving evaluation across different field conditions, and testing real-time model performance on embedded hardware.",
       "topics": [
-        "Segmentation",
-        "Geospatial AI"
+        "Detection",
+        "Remote Sensing",
+        "Geospatial AI",
+        "Data"
       ],
       "category": "Downstream Task",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1032",
-        "1062",
-        "1063",
-        "1064",
+        "1040",
         "1065",
-        "20",
+        "1066",
+        "1067",
+        "1068",
+        "135",
         "21",
-        "222",
-        "902"
+        "22",
+        "272",
+        "7",
+        "75"
       ],
-      "degree": 9
-    },
-    {
-      "id": "1062",
-      "name": "KRISTINA CASSANDRA AMPOSTA",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1061",
-        "1063",
-        "1064",
-        "1065"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1063",
-      "name": "ALLYSSA NICOLE A. NAVARETTE",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1061",
-        "1062",
-        "1064",
-        "1065"
-      ],
-      "degree": 4
-    },
-    {
-      "id": "1064",
-      "name": "JANNA BLESSIE B. SEVA",
-      "type": "author",
-      "cluster": 0,
-      "cluster_label": "Downstream Task",
-      "neighbors": [
-        "1061",
-        "1062",
-        "1063",
-        "1065"
-      ],
-      "degree": 4
+      "degree": 11
     },
     {
       "id": "1065",
-      "name": "Clark Dominic ALIPASA",
+      "name": "Pankaj Mishra",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1061",
-        "1062",
-        "1063",
+        "1064",
+        "1066",
+        "1067"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1066",
+      "name": "Erdem Erdemir",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1064",
+        "1065",
+        "1067"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1067",
+      "name": "Suryadip Chakraborty",
+      "type": "author",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
+        "1064",
+        "1065",
+        "1066"
+      ],
+      "degree": 3
+    },
+    {
+      "id": "1068",
+      "name": "Selcuk Journal of Agriculture and Food Sciences",
+      "type": "venue",
+      "cluster": 0,
+      "cluster_label": "Downstream Task",
+      "neighbors": [
         "1064"
       ],
-      "degree": 4
+      "degree": 1
     }
   ],
   "links": [
@@ -29195,6 +29264,30 @@
     {
       "source": "1051",
       "target": "1054",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1051",
+      "target": "1055",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1051",
+      "target": "1056",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1051",
+      "target": "1057",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1051",
+      "target": "1058",
       "type": "published_in",
       "weight": 0.8
     },
@@ -29205,73 +29298,85 @@
       "weight": 0.9
     },
     {
-      "source": "1055",
-      "target": "1056",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1055",
-      "target": "1057",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1055",
-      "target": "1058",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1055",
-      "target": "1059",
-      "type": "authored_by",
-      "weight": 1.0
-    },
-    {
-      "source": "1055",
+      "source": "1059",
       "target": "1060",
-      "type": "published_in",
-      "weight": 0.8
+      "type": "authored_by",
+      "weight": 1.0
     },
     {
-      "source": "1055",
-      "target": "7",
-      "type": "has_topic",
-      "weight": 0.9
+      "source": "1059",
+      "target": "1061",
+      "type": "authored_by",
+      "weight": 1.0
     },
     {
-      "source": "1061",
+      "source": "1059",
       "target": "1062",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1061",
+      "source": "1059",
       "target": "1063",
-      "type": "authored_by",
-      "weight": 1.0
+      "type": "published_in",
+      "weight": 0.8
     },
     {
-      "source": "1061",
-      "target": "1064",
-      "type": "authored_by",
-      "weight": 1.0
+      "source": "1059",
+      "target": "58",
+      "type": "has_topic",
+      "weight": 0.9
     },
     {
-      "source": "1061",
+      "source": "1059",
+      "target": "29",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1059",
+      "target": "21",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1064",
       "target": "1065",
       "type": "authored_by",
       "weight": 1.0
     },
     {
-      "source": "1061",
-      "target": "20",
+      "source": "1064",
+      "target": "1066",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1064",
+      "target": "1067",
+      "type": "authored_by",
+      "weight": 1.0
+    },
+    {
+      "source": "1064",
+      "target": "1068",
+      "type": "published_in",
+      "weight": 0.8
+    },
+    {
+      "source": "1064",
+      "target": "75",
       "type": "has_topic",
       "weight": 0.9
     },
     {
-      "source": "1061",
+      "source": "1064",
+      "target": "7",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1064",
       "target": "21",
       "type": "has_topic",
       "weight": 0.9
@@ -42171,74 +42276,122 @@
       "weight": 1.0
     },
     {
-      "source": "1056",
+      "source": "1052",
+      "target": "1054",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1052",
+      "target": "1055",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1052",
+      "target": "1056",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1052",
+      "target": "1057",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1053",
+      "target": "1054",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1053",
+      "target": "1055",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1053",
+      "target": "1056",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1053",
+      "target": "1057",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1054",
+      "target": "1055",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1054",
+      "target": "1056",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1054",
+      "target": "1057",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1055",
+      "target": "1056",
+      "type": "coauthor",
+      "weight": 1.0
+    },
+    {
+      "source": "1055",
       "target": "1057",
       "type": "coauthor",
       "weight": 1.0
     },
     {
       "source": "1056",
-      "target": "1058",
+      "target": "1057",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1056",
-      "target": "1059",
+      "source": "1060",
+      "target": "1061",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1057",
-      "target": "1058",
+      "source": "1060",
+      "target": "1062",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1057",
-      "target": "1059",
+      "source": "1061",
+      "target": "1062",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1058",
-      "target": "1059",
+      "source": "1065",
+      "target": "1066",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1062",
-      "target": "1063",
+      "source": "1065",
+      "target": "1067",
       "type": "coauthor",
       "weight": 1.0
     },
     {
-      "source": "1062",
-      "target": "1064",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1062",
-      "target": "1065",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1063",
-      "target": "1064",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1063",
-      "target": "1065",
-      "type": "coauthor",
-      "weight": 1.0
-    },
-    {
-      "source": "1064",
-      "target": "1065",
+      "source": "1066",
+      "target": "1067",
       "type": "coauthor",
       "weight": 1.0
     },
@@ -44157,6 +44310,12 @@
       "weight": 0.4257
     },
     {
+      "source": "1040",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4254
+    },
+    {
       "source": "186",
       "target": "190",
       "type": "related_paper",
@@ -44191,6 +44350,12 @@
       "target": "449",
       "type": "related_paper",
       "weight": 0.4184
+    },
+    {
+      "source": "135",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4174
     },
     {
       "source": "258",
@@ -44241,6 +44406,12 @@
       "weight": 0.4146
     },
     {
+      "source": "1011",
+      "target": "1059",
+      "type": "related_paper",
+      "weight": 0.4146
+    },
+    {
       "source": "135",
       "target": "1040",
       "type": "related_paper",
@@ -44257,6 +44428,12 @@
       "target": "720",
       "type": "related_paper",
       "weight": 0.4132
+    },
+    {
+      "source": "272",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4123
     },
     {
       "source": "147",
@@ -44319,6 +44496,12 @@
       "weight": 0.4104
     },
     {
+      "source": "1020",
+      "target": "1059",
+      "type": "related_paper",
+      "weight": 0.4098
+    },
+    {
       "source": "22",
       "target": "135",
       "type": "related_paper",
@@ -44343,12 +44526,6 @@
       "weight": 0.4071
     },
     {
-      "source": "1032",
-      "target": "1061",
-      "type": "related_paper",
-      "weight": 0.4069
-    },
-    {
       "source": "10",
       "target": "166",
       "type": "related_paper",
@@ -44359,6 +44536,18 @@
       "target": "222",
       "type": "related_paper",
       "weight": 0.4063
+    },
+    {
+      "source": "10",
+      "target": "1032",
+      "type": "related_paper",
+      "weight": 0.4061
+    },
+    {
+      "source": "22",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4059
     },
     {
       "source": "166",
@@ -44439,18 +44628,6 @@
       "weight": 0.4029
     },
     {
-      "source": "222",
-      "target": "1061",
-      "type": "related_paper",
-      "weight": 0.4025
-    },
-    {
-      "source": "902",
-      "target": "1061",
-      "type": "related_paper",
-      "weight": 0.402
-    },
-    {
       "source": "402",
       "target": "565",
       "type": "related_paper",
@@ -44477,6 +44654,12 @@
     {
       "source": "267",
       "target": "720",
+      "type": "related_paper",
+      "weight": 0.3992
+    },
+    {
+      "source": "353",
+      "target": "1059",
       "type": "related_paper",
       "weight": 0.3992
     },
@@ -44553,12 +44736,6 @@
       "weight": 0.3955
     },
     {
-      "source": "371",
-      "target": "1020",
-      "type": "related_paper",
-      "weight": 0.3949
-    },
-    {
       "source": "1009",
       "target": "1045",
       "type": "related_paper",
@@ -44581,12 +44758,6 @@
       "target": "1002",
       "type": "related_paper",
       "weight": 0.3915
-    },
-    {
-      "source": "480",
-      "target": "1011",
-      "type": "related_paper",
-      "weight": 0.3912
     },
     {
       "source": "676",
