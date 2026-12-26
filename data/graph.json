@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T02:20:43+00:00",
-    "paper_count_total": 20493,
+    "generated_at": "2026-12-26T02:08:55+00:00",
+    "paper_count_total": 20633,
     "paper_count_graph": 180,
     "paper_count": 180,
     "node_count": 1069,
-    "link_count": 3933,
+    "link_count": 3930,
     "cluster_count": 2,
     "max_papers": 180,
     "max_related_per_paper": 3,
@@ -149,7 +149,6 @@
         "1020",
         "1040",
         "1045",
-        "1064",
         "108",
         "112",
         "129",
@@ -256,7 +255,7 @@
         "983",
         "989"
       ],
-      "degree": 112
+      "degree": 111
     },
     {
       "id": "8",
@@ -796,11 +795,12 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
+        "1064",
         "164",
         "22",
         "449"
       ],
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "31",
@@ -1664,7 +1664,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1064",
         "108",
         "272",
         "504",
@@ -1681,7 +1680,7 @@
         "983",
         "986"
       ],
-      "degree": 16
+      "degree": 15
     },
     {
       "id": "76",
@@ -5357,7 +5356,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1064",
         "108",
         "273",
         "274",
@@ -5368,7 +5366,7 @@
         "75",
         "983"
       ],
-      "degree": 10
+      "degree": 9
     },
     {
       "id": "273",
@@ -20798,7 +20796,6 @@
         "1043",
         "1044",
         "1045",
-        "1064",
         "135",
         "164",
         "20",
@@ -20806,7 +20803,7 @@
         "346",
         "7"
       ],
-      "degree": 12
+      "degree": 11
     },
     {
       "id": "1041",
@@ -21193,21 +21190,19 @@
     },
     {
       "id": "1064",
-      "name": "UAS-Based Preliminary Plant Disease Screening Through Leaf-Color Indicators Using an EfficientDet-Based Model",
+      "name": "Hybrid K-means and C4.5 Classification Machine Learning Model for Identifying School Dropout Risk Patterns",
       "type": "paper",
-      "paper_id": "10.15316/selcukjafsci.2022314",
+      "paper_id": "10.51967/tanesa.v27i2.3968",
       "source_name": "Crossref",
       "year": "2026",
-      "published": "2026-12-25",
-      "updated": "2026-12-24",
-      "venue": "Selcuk Journal of Agriculture and Food Sciences",
-      "url": "https://doi.org/10.15316/selcukjafsci.2022314",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "venue": "Buletin Poltanesa",
+      "url": "https://doi.org/10.51967/tanesa.v27i2.3968",
       "pdf_url": "",
-      "doi": "10.15316/selcukjafsci.2022314",
-      "abstract": "Detecting anomalies in plant leaves can be challenging due to varying illumination, complex backgrounds and seasonal variation. Dogwood leaves will also have varying colours based on their maturity and environmental factors which can cause confusion when identifying symptoms of disease.This study presents a framework that combines an Unmanned Aerial System (UAS) with an optimized EfficientDet-B0 model to identify and locate visible color variations in dogwood leaves. A UAS equipped with a ZED stereo camera and NVIDIA Jetson Nano was used to collect images under outdoor conditions. The dataset included 229 leaf images with 9,158 annotated instances representing ten color-based categories. Of these, 181 images containing 7,028 instances were used for training, and 48 images containing 2,130 instances were used for evaluation. The proposed model uses an EfficientNet-B0 backbone and a Bidirectional Feature Pyramid Network (BiFPN), with improvements to feature fusion that emphasize high-resolution P3 and P4 features. Model performance was evaluated using standard object detection metrics and an ablation study. The optimized model achieved an mAP@0.5 of 86.1%, compared with 78.6% for the baseline model, an improvement of 7.5 percentage points. These findings suggest that the proposed approach can improve the detection of visible leaf-color variations and support preliminary plant health screening. However, leaf color alone cannot confirm the presence of a disease because similar changes may result from seasonal processes, nutrient deficiencies, or environmental stress. The study is also limited by its relatively small dataset and the absence of quantitative onboard inference testing. Future work will focus on expanding the dataset, improving evaluation across different field conditions, and testing real-time model performance on embedded hardware.",
+      "doi": "10.51967/tanesa.v27i2.3968",
+      "abstract": "The high dropout rate among students at Vocational High Schools is one of the pressing educational problems in Indonesia. This phenomenon occurs at the Vocational High School level through several aspects such as academic, economic, geographic, and psychosocial factors. Based on this problem, this study aims to apply a hybrid Machine Learning approach combining the K-Means Clustering algorithm and C4.5 Classification to identify school dropout risk patterns at Vocational High School Negeri 1 Sumatera Barat. K-Means Clustering is used to group students based on multidimensional profile similarity into three risk clusters (low, medium, and high). C4.5 Classification is used to build a classification model from the K-Means cluster labels to produce decision rules in the form of if-then rules that are transparent and easily interpreted by school counselors (School Counseling teachers) and homeroom teachers. This study uses a dataset of 500 student records obtained directly from the school. Model evaluation shows an accuracy of 97%, precision of 80%, recall of 100%, and an F1-score of 88.89%. The resulting decision tree identifies the School Counseling Record variable as the primary predictor, producing six interpretable if-then rules that map directly onto the three underlying risk levels, so that school counselors do not need statistical expertise to apply them. The findings are expected to contribute as a basis for developing an early warning system within vocational high schools to support more targeted interventions and reduce the dropout rate.",
       "topics": [
-        "Detection",
-        "Remote Sensing",
         "Geospatial AI",
         "Data"
       ],
@@ -21215,7 +21210,6 @@
       "cluster": 0,
       "cluster_label": "Downstream Task",
       "neighbors": [
-        "1040",
         "1065",
         "1066",
         "1067",
@@ -21223,15 +21217,13 @@
         "135",
         "21",
         "22",
-        "272",
-        "7",
-        "75"
+        "30"
       ],
-      "degree": 11
+      "degree": 8
     },
     {
       "id": "1065",
-      "name": "Pankaj Mishra",
+      "name": "Farah Nurjannah",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21244,7 +21236,7 @@
     },
     {
       "id": "1066",
-      "name": "Erdem Erdemir",
+      "name": "Sarjon Defit",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21257,7 +21249,7 @@
     },
     {
       "id": "1067",
-      "name": "Suryadip Chakraborty",
+      "name": "Larissa Navia Rani",
       "type": "author",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -21270,7 +21262,7 @@
     },
     {
       "id": "1068",
-      "name": "Selcuk Journal of Agriculture and Food Sciences",
+      "name": "Buletin Poltanesa",
       "type": "venue",
       "cluster": 0,
       "cluster_label": "Downstream Task",
@@ -29365,19 +29357,13 @@
     },
     {
       "source": "1064",
-      "target": "75",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1064",
-      "target": "7",
-      "type": "has_topic",
-      "weight": 0.9
-    },
-    {
-      "source": "1064",
       "target": "21",
+      "type": "has_topic",
+      "weight": 0.9
+    },
+    {
+      "source": "1064",
+      "target": "30",
       "type": "has_topic",
       "weight": 0.9
     },
@@ -44310,12 +44296,6 @@
       "weight": 0.4257
     },
     {
-      "source": "1040",
-      "target": "1064",
-      "type": "related_paper",
-      "weight": 0.4254
-    },
-    {
       "source": "186",
       "target": "190",
       "type": "related_paper",
@@ -44350,12 +44330,6 @@
       "target": "449",
       "type": "related_paper",
       "weight": 0.4184
-    },
-    {
-      "source": "135",
-      "target": "1064",
-      "type": "related_paper",
-      "weight": 0.4174
     },
     {
       "source": "258",
@@ -44428,12 +44402,6 @@
       "target": "720",
       "type": "related_paper",
       "weight": 0.4132
-    },
-    {
-      "source": "272",
-      "target": "1064",
-      "type": "related_paper",
-      "weight": 0.4123
     },
     {
       "source": "147",
@@ -44544,16 +44512,22 @@
       "weight": 0.4061
     },
     {
-      "source": "22",
-      "target": "1064",
-      "type": "related_paper",
-      "weight": 0.4059
-    },
-    {
       "source": "166",
       "target": "488",
       "type": "related_paper",
       "weight": 0.4059
+    },
+    {
+      "source": "22",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4051
+    },
+    {
+      "source": "135",
+      "target": "1064",
+      "type": "related_paper",
+      "weight": 0.4051
     },
     {
       "source": "287",
