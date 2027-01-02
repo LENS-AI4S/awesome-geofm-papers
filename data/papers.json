@@ -80,6 +80,197 @@
     "query": "\"remote sensing foundation model\""
   },
   {
+    "id": "https://openalex.org/W7255379978",
+    "source": "OpenAlex",
+    "title": "Why Modern GIS Professionals Must Become Full-Stack Developers",
+    "authors": [
+      "Medjon Hysenaj",
+      "Siditë Duraj"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "University of Zagreb University Computing Centre (SRCE)",
+    "url": "https://doi.org/10.7906/indecs.25.1.9",
+    "pdf_url": "https://hrcak.srce.hr/file/515340",
+    "doi": "10.7906/indecs.25.1.9",
+    "abstract": "The rapid evolution of geospatial technologies has transformed the professional profile of GIS specialists from map designers to full-stack developers capable of integrating spatial, analytical, and programming competencies. This study examines how programming extends the analytical and operational scope of GIS beyond the limits of traditional graphical interfaces such as ArcGIS and QGIS. Through a conceptual framework supported by four schematic figures and a comparative table, the research identifies key dimensions automation, scalability, reproducibility, and interoperability that distinguish code-driven workflows from GUI-based operations. Practical demonstrations using Google Earth Engine and QGIS/PyQGIS further illustrate how scripting enables tasks unattainable through manual tools, including real-time data ingestion, artificial intelligence-assisted classification, and dynamic web-map generation. The results confirm that programming functions as the connective layer linking data acquisition, modeling, and visualization across cloud and desktop environments. Consequently, GIS education and practice must adopt a full-stack paradigm, preparing professionals to bridge spatial reasoning with software engineering, and positioning GIS as a dynamic, data-driven discipline within the broader ecosystem of digital science.",
+    "topics": [
+      "Geospatial AI",
+      "Ecology"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "https://openalex.org/W7255054631",
+    "source": "OpenAlex",
+    "title": "Sparse-Attention Spatiotemporal Learning for Hourly Precipitation Forecasting",
+    "authors": [
+      "Cong Li",
+      "Shuo Han",
+      "Yiteng Xing",
+      "Bingyu Yang",
+      "Xupeng Ren"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "Computer Modeling in Engineering & Sciences",
+    "url": "https://doi.org/10.32604/cmes.2027.096160",
+    "pdf_url": "https://cdn.techscience.cn/files/onlinefirst/2026/12.29/TSP_CMES_96160/TSP_CMES_96160.pdf",
+    "doi": "10.32604/cmes.2027.096160",
+    "abstract": "Accurate precipitation forecasts are essential for flood warnings, water management, agriculture, and transport safety. Hourly precipitation is spatially sparse and varies rapidly as atmospheric processes interact across time scales. With limited computing resources and labeled data, forecasting models often smooth local precipitation patterns and miss isolated events. We present STP-Longformer, a framework that combines three-dimensional spatiotemporal patches with a sparse-attention encoder. The encoder learns transferable representations of local structure and longer-term changes in multivariate atmospheric fields. We adapt these representations to regional precipitation forecasting and give wet grid cells greater weight in the training loss to improve event detection and precipitation estimates. We use the fifth-generation atmospheric reanalysis (ERA5) from the European Centre for Medium-Range Weather Forecasts at a spatial resolution of 0.25°. Given 24 h of input fields, the model forecasts ERA5 precipitation over Gansu Province and neighboring areas for the next hour. At a threshold of 0.1 mm/h, STP-Longformer achieved a critical success index of 0.670. Compared with full fine-tuning, low-rank adaptation (LoRA) reduced the number of trainable parameters and lowered the mean absolute error at wet grid cells from 0.196 to 0.182 mm/h. The critical success index fell from 0.693 to 0.670, and the false alarm ratio rose from 0.167 to 0.246. During the first epoch of LoRA fine-tuning, peak GPU memory use was 7.58 GB for Longformer and 17.82 GB for the standard Transformer. These results illustrate the trade-offs among computational cost, precipitation amount errors, and event detection in regional hourly forecasting.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI",
+      "Flood",
+      "Agriculture"
+    ],
+    "category": "Downstream Task",
+    "query": "\"satellite image\" pretraining"
+  },
+  {
+    "id": "https://openalex.org/W7255422597",
+    "source": "OpenAlex",
+    "title": "Prithvi Vision Transformer With Farm-Management Data for Maize Yield Prediction: A Leakage-Controlled Evaluation in Ethiopia, Kenya and Turkey",
+    "authors": [
+      "Khalid Hasan Milu",
+      "Mejbah Uddin",
+      "Umme Kawser"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "International Journal of Applied Data Analytics",
+    "url": "https://doi.org/10.51137/wrp.ijada.1166",
+    "pdf_url": "",
+    "doi": "10.51137/wrp.ijada.1166",
+    "abstract": "Satellite images show what a crop canopy looks like, but not how the crop was managed, and management explains much of the yield difference between smallholder fields. We asked whether plot-level farm management records improve a geospatial foundation model's ability to predict maize yield, and we used a test design that excludes shared information from the test data. We fine-tuned Prithvi-EO-2.0, a Vision Transformer pre-trained on Harmonized Landsat and Sentinel-2 (HLS) data, on eight 14-day HLS composites. One version also received layers for fertilizer nitrogen, irrigation and improved seed (M2), and one did not (M1). We compared both models with CNN–LSTM and Conv3D. The reference data were 942 maize plots from the 2021 Ethiopia Socioeconomic Survey and official yields for 41 Kenyan counties and 45 Turkish provinces in 2020–2023. No management statistics exist for the Kenyan and Turkish units. We used five-fold cross-validation in which whole spatial blocks, counties or provinces were held out. On Ethiopian plots no model clearly beat the training mean: R² was −0.03 for M2, −0.13 for M1, 0.03 to 0.05 for the baselines and 0.05 for a regression on the three management variables alone. Adding management layers raised R² by only 0.10 (95% CI −0.07 to 0.20), but it removed a large underprediction on heavily fertilized plots (mean bias −2,087 kg ha⁻¹ for M1 and −19 kg ha⁻¹ for M2). At unit level, M2 reached R² = 0.50 for Turkish provinces but failed for Kenyan counties (R² = −1.52). Cross-validation that ignored the units raised R² to 0.18, 0.42, and 0.83, showing how much shared information can inflate reported accuracy. Ending the imagery four or six weeks before harvest rarely lowered R² (except in Turkey at six weeks) because late-season imagery added little where baseline skill was low, and models moved from Ethiopia to the other countries needed local data. With displaced survey coordinates and farmer-reported yields, the images added little plot-level information, while management records mainly corrected bias linked to input use. Yield models built on foundation models should be tested with designs that hold out whole units before they are used to fill gaps in official statistics.",
+    "topics": [
+      "Foundation Models",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture"
+    ],
+    "category": "Foundation Model",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "10.1126/sciadv.aek7884",
+    "source": "Crossref",
+    "title": "Physics-prior fusion learning empowers super-resolution tactile sensing with a spider-inspired array-free architecture",
+    "authors": [
+      "Hui Wu",
+      "Zicheng Shen",
+      "Geng Yang",
+      "Yibo Li",
+      "Qincheng Sheng",
+      "Yangtian Ye",
+      "Chengqian Xie",
+      "Junchi Ma",
+      "Yuyao Lu",
+      "Jian Tang",
+      "Shichao Niu",
+      "Wei You",
+      "Yongqiang Xiao",
+      "Jun Zou",
+      "Huayong Yang",
+      "Kaichen Xu"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "Science Advances",
+    "url": "https://doi.org/10.1126/sciadv.aek7884",
+    "pdf_url": "",
+    "doi": "10.1126/sciadv.aek7884",
+    "abstract": "High-resolution tactile perception is essential for human-robot interaction, yet conventional dense taxel arrays often suffer from signal cross-talk, and complex wiring. Alternative nonarrayed or sparse layouts mitigate hardware complexity, but typically compromise spatial accuracy or require extensive calibration. Here, we report a spider-inspired, dual-modal, nonarrayed tactile sensor based on laser-induced graphene, driven by a physics-prior dual-branch fusion network (PDFN), enabling data-efficient, submillimeter localization. Across a 1963 mm 2 sensing area, the sensor achieves an average localization error of 0.63 mm at unsampled positions with only five datasets (377 points per dataset), which is further minimized to 0.44 mm. This optimization represents a nearly sixfold precision improvement over only physical reconstruction (super-resolution factor: 202). Concurrently, the system classifies eight dynamic gestures with 98.79% accuracy. The sensor is integrated onto the freeform faces and large-area torsos of humanoid robots to enable intimate bidirectional interactions. This structurally simplified, highly precise perception architecture paves a viable pathway for high-fidelity human-machine interactions.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "https://openalex.org/W7255213404",
+    "source": "OpenAlex",
+    "title": "MBiCMF: Multimodal Bidirectional Cross-Modal Fusion of Camera and Light Detection and Ranging (LiDAR) for Object Detection in Autonomous Driving",
+    "authors": [
+      "Hurair Mohammad",
+      "Farman Ullah",
+      "Junghee Han"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "Computer Modeling in Engineering & Sciences",
+    "url": "https://doi.org/10.32604/cmes.2027.092012",
+    "pdf_url": "https://www.techscience.com/CMES/online/detail/29705/TSP_CMES_92012.pdf",
+    "doi": "10.32604/cmes.2027.092012",
+    "abstract": "Robust and accurate object detection is important for safe autonomous vehicle driving, yet single-modality perception systems remain vulnerable to environmental variations and sensor-specific limitations. These limitations can affect the reliability of perception systems, particularly in complex driving environments where accurate identification and localization of surrounding objects are essential. To address these limitations, multi-modal sensing approaches have been explored. Camera sensors provide rich semantic information, such as object appearance, color, and texture, while Light Detection and Ranging (LiDAR) sensors capture precise structural information. However, effectively combining these complementary modalities remains a challenging problem. To address these challenges, we present a multimodal object detection system that combines camera and LiDAR data using multi-modal fusion. Specifically, we propose Multimodal Bidirectional Cross-Modal Fusion (MBiCMF), which employs bidirectional cross-attention to enable effective feature interaction between the two modalities. Unlike fusion approaches that primarily combine features through weighting or gating mechanisms, the proposed method facilitates information exchange in both directions, allowing camera features to attend to LiDAR features and vice versa. Our proposed framework aims to capture information from both the camera and the LiDAR. The nuScenes dataset is used for experiments to assess the effectiveness of our proposed approach. We also compare MBiCMF with some popular mid-level fusion strategies, such as Multimodal Gated Fusion (MGF), Multimodal Learnable Gated Bilinear Fusion (MLGBF), and Multimodal Adaptive Weighted Fusion (MAWF). With Mean Average Precision at an Intersection over Union (IoU) threshold of 0.5 ([email protected]) of 83.36% and a harmonic mean of precision and recall (F1-score) of 79.9%, the experimental results demonstrate that the proposed MBiCMF module can reliably produce high mAP, outperforming the evaluated fusion methods across multiple assessment metrics. These findings demonstrate how bidirectional cross-modal attention might improve multimodal perception in autonomous driving situations.",
+    "topics": [
+      "Vision-Language",
+      "Detection",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"large multimodal model\" \"remote sensing\""
+  },
+  {
+    "id": "https://openalex.org/W7247763882",
+    "source": "OpenAlex",
+    "title": "Heatmap for Energy Decentralization Assessment: A Case Study for Russian Federation",
+    "authors": [
+      "A.V. Kiselev",
+      "Anzhelika Karaeva",
+      "Elena Romenovna Magaril"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "Energy Engineering",
+    "url": "https://doi.org/10.32604/ee.2026.093050",
+    "pdf_url": "https://www.techscience.com/energy/online/detail/29400/TSP_EE_93050.pdf",
+    "doi": "10.32604/ee.2026.093050",
+    "abstract": "Currently, there are no robust and universal methodologies for assessing progress in the development of decentralized energy. Existing tools require high-quality baseline data, which are typically available only for individual projects but are lacking at the scale of entire territories. This creates a demand for a methodological toolkit with low requirements for input data quality and minimal computational costs. The aim of this study is to develop a universal approach for assessing the current status and progress of decentralized energy implementation at the territorial level, leveraging modern IT services to support managerial decision-making in the energy sector. As the primary tool for geospatial analysis, the open-source web service Heatmapper2 was employed. A vector display mode was used to visualize energy generation facilities, while raster rendering was applied to map greenhouse gas emissions (in CO2 equivalent). The degree of decentralization was assessed based on the spatial density of generation facilities and their proximity to end consumers (residential and industrial areas). Using the case-study region as an example, the predominance of centralized generation based on non-renewable energy sources was confirmed. The proposed toolkit enables clear identification of decentralized energy concentration zones, assessment of the territory’s energy decentralization level, detection of areas with critical greenhouse gas emission levels, and formation of a basis for energy sector master plans and identification of investment-attractive sites. The developed method also facilitates the engagement of stakeholders in the process of making informed decisions toward achieving climate goals and advancing the circular economy paradigm.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "https://openalex.org/W7204759009",
+    "source": "OpenAlex",
+    "title": "Effectiveness of IoT and Deep Learning for Detection and Severity Assessment of Postelectrotermes militaris in Tea Plantations",
+    "authors": [
+      "D. B. Senevirathna",
+      "A.A.E. Nanayakkara",
+      "H.M.C.K. Kulathunga",
+      "J.K.D.P. Nadula",
+      "R.M. Mapatuna",
+      "Malithi Nawarathne",
+      "Jaliya L. Wijayaraja",
+      "P.D. Senanayake",
+      "Samitha Vidhanaarachchi",
+      "Kalpani Manathunga"
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "venue": "Journal of Agricultural Sciences – Sri Lanka",
+    "url": "https://doi.org/10.4038/jas.v22i1.12534",
+    "pdf_url": "",
+    "doi": "10.4038/jas.v22i1.12534",
+    "abstract": "Purpose: Tea plantations are vulnerable to Postelectrotermes militaris, commonly known as the Upcountry Live Wood Termite (ULWT), which can cause substantial damage when infestations remain undetected. This study proposes an IoT-enabled acoustic monitoring framework integrated with deep learning for early detection and severity assessment of ULWT infestations in tea plantations. Research Method: Audio signals were captured non-invasively from tea trunks using a high sensitivity microphone connected to a Raspberry Pi-based IoT device, with geographic coordinates recorded for spatial tracking. After trimming, resampling, and segmentation, 2,000 ten-second samples were obtained– comprising 1,000 healthy and 1,000 infested samples– and divided into 1,600 training, 200 validation, and 200 test samples. The dataset used in this study is publicly available on Kaggle (Senevirathna et al. 2026). Fourier-derived spectrograms trained a CNN for infestation classification and probability estimation. A weighted severity model combined CNN probability, mean acoustic amplitude, and nearby infested plants within 5 m, with geospatial mapping used to visualize infestation distribution. Findings and Values: Field trials in a ULWT-affected tea plantation in Pundaluoya demonstrated feasibility under realistic environmental noise. On the held-out test set, the CNN achieved 81.5% accuracy, 80.6% precision, 83.0% recall, 81.8% F1-score, and 0.819 ROC-AUC. Beyond binary infestation detection, the framework introduced quantitative severity assessment using infestation probability, acoustic amplitude, and nearby infested plants. The resulting severity and geospatial outputs can support plantation managers in identifying high-risk areas, prioritizing field inspections, and implementing more timely and targeted control measures.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Agriculture",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"representation learning\""
+  },
+  {
     "id": "https://openalex.org/W7253073921",
     "source": "OpenAlex",
     "title": "Toward a Theory of Geospatial General Intelligence",
@@ -5609,6 +5800,582 @@
     "query": "\"GeoFM\""
   },
   {
+    "id": "https://openalex.org/W7255435902",
+    "source": "OpenAlex",
+    "title": "Where on Earth Was That? Aligning Maps through Time",
+    "authors": [
+      "Hua Zhou",
+      "Junho Kim",
+      "Junhyeong Cho",
+      "Hadar Averbuch‐Elor"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://openalex.org/W7255435902",
+    "pdf_url": "https://arxiv.org/pdf/2612.49766",
+    "doi": "",
+    "abstract": "From Ptolemy's world map to Google Maps, maps have served for centuries as one of the most fundamental representations for depicting geographic reality. Yet for maps spanning diverse geographic regions and eras, answering a seemingly simple question-\"where on Earth was that?\"-remains challenging, as their alignment with modern geographic coordinates still relies heavily on manually identified correspondences. To address this challenge, we introduce a new dataset, Atlas through Time, that assembles maps depicting places around the world across several centuries into an atlas grounded to modern geographic coordinates through crowdsourced point correspondences. Building on our dataset, we propose MapAligner, a fully automated coarse-to-fine pipeline that uses a multimodal large language model for coarse geographic localization and a fine-tuned 2D foundation model for estimating fine-grained correspondences. We demonstrate that our approach outperforms existing methods and generalizes to unseen cartographic styles, even supporting direct alignment between maps drawn in different eras, despite being trained only to match historical maps with modern maps rendered in a single style. Moreover, we show that our method can bootstrap its own training using predicted correspondences from additional maps that lack ground-truth point matches, yielding further improvements in alignment accuracy.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"satellite\" \"vision-language\""
+  },
+  {
+    "id": "https://openalex.org/W7253928209",
+    "source": "OpenAlex",
+    "title": "Where Did the Particles Come from? Hydrodynamic Controls on Particle-Source Attribution in Long Island Sound",
+    "authors": [
+      "Leyun Feng",
+      "Jinkun Ni",
+      "Sunghwan Jung"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "ACS ES&T Water",
+    "url": "https://doi.org/10.1021/acsestwater.6c01280",
+    "pdf_url": "",
+    "doi": "10.1021/acsestwater.6c01280",
+    "abstract": "Long Island Sound (LIS) is a semienclosed, tidally dominated estuary characterized by a pronounced spatial asymmetry, with relatively weak circulation in central LIS and energetic tidal exchange in eastern LIS, particularly near The Race. Using hourly NECOFS FVCOM surface velocities, we simulated passive particles released from six Connecticut shoreline locations and quantified their source-dependent transport. Central LIS sources such as Stratford remained strongly anisotropic and tide-aligned, whereas eastern LIS sources such as Niantic experienced greater cross-sound spreading and more isotropic dispersion near The Race. A recurrent backward finite-time Lyapunov exponent (FTLE) ridge network highlighted the eastern entrance as a region of elevated finite-time deformation, and trajectory-averaged FTLE was consistently higher for the three eastern sources than for the three central sources. Month-specific forcing and inertial effects modified dispersion without overturning this geographic hierarchy, while matched 2025–2026 simulations reproduced the same source-location trend. Bayesian inversion of the forward particle ensembles revealed a clear geographic pattern in source attribution. Western nearshore detections retained a strong Bridgeport signature, whereas detections farther east were distributed among multiple possible sources and showed stronger north–south differences. This geographic transition is consistent with stronger stretching and cross-sound redistribution near The Race, which can increase overlap among particles originating from different sources and reduce source discrimination. Together, these results link particle dispersal and Lagrangian stretching to inverse source attribution. Nearshore detection geography provides a useful baseline, while tidal phase, FTLE, flow state, and physics-guided features can further improve source tracking.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"multimodal\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7255380225",
+    "source": "OpenAlex",
+    "title": "Transforming Traditional IT Operations to AIOps: A Practical Implementation Framework",
+    "authors": [
+      "Devendra Gairola"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "World Journal of Engineering and Technology",
+    "url": "https://doi.org/10.4236/wjet.2027.151006",
+    "pdf_url": "https://content.scirp.org/pdf/wjet_1562027.pdf",
+    "doi": "10.4236/wjet.2027.151006",
+    "abstract": "Modern IT environments are increasingly complex, featuring a mix of cloud platforms, microservices, containers, and hybrid systems. These interconnected architectures create operational challenges that traditional, manual IT operations struggle to address, resulting in alert fatigue, slow incident resolution, and reduced service reliability. This paper presents a practical, step-by-step framework for transforming traditional IT operations into AI-driven operations (AIOps). Central to this approach is the adoption of observability, centralized data collection, and the use of machine learning for automated anomaly detection, event analysis, and root cause remediation. The proposed framework outlines specific phases: operational assessment, observability enablement, data engineering, AI model integration, workflow automation, and continuous learning. A reference architecture and migration roadmap are provided to guide seamless integration with existing IT service management systems. Key performance indicators, including incident detection accuracy, incident reduction, mean time to resolve (MTTR), automation effectiveness, and overall operational efficiency, are used to assess impact. Findings demonstrate that organizations adopting AIOps can significantly reduce service resolution times and operational overhead, resulting in more resilient and intelligent IT operations.",
+    "topics": [
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"cross-view matching\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7255187339",
+    "source": "OpenAlex",
+    "title": "The Correlation Between Perceived Public Park Maintenance Standards and Perceived Residential Property Value: A Case Study of Central Park, Bandar Seri Coalfields",
+    "authors": [
+      "Nur Syazliana Asilah Shafie",
+      "Nurhayati Abdul Malek"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Electronic Journal of Landscape Architecture",
+    "url": "https://doi.org/10.70517/ejla202642-02",
+    "pdf_url": "https://landscarchitmag.org/articles/2026/202642-02.pdf",
+    "doi": "10.70517/ejla202642-02",
+    "abstract": "This study examines the relationship between perceived public park maintenance standards and perceived residential property value around Central Park in Bandar Seri Coalfields, Malaysia. Public parks benefit communities by providing opportunities for recreation and social interaction. However, insufficient maintenance, damaged facilities, cleanliness problems and safety concerns may diminish their perceived quality and the attractiveness of surrounding neighbourhoods. A cross-sectional case study combined structured site observations, maintenance mapping and a visual quality assessment (VQA) with a questionnaire survey of 100 reported respondents, including residents and prospective homebuyers. The objectives were to assess the maintenance condition of park facilities, examine users’ perceptions of park maintenance and nearby residential property value, and investigate the association between these perceptions. Of the ten rated facilities, three were in excellent condition, four were in good condition, and three were in moderate condition. The overall mean scores for perceived park maintenance and perceived residential property value were 4.13 and 4.30, respectively, on the five-point response scale. Pearson correlation analysis indicated a positive association between the two respondent-level perception measures ( r = 0.663 , p < 0.001 , as reported). The results suggest that upkeep is an important consideration in respondents’ evaluations of the neighbourhood and nearby housing. However, the survey does not establish causality or measure actual housing transaction prices. These findings identify practical maintenance priorities and provide a basis for future research linking park condition to independently measured property market outcomes.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "https://openalex.org/W7255436384",
+    "source": "OpenAlex",
+    "title": "Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation",
+    "authors": [
+      "Azwad Raza Chowdhury"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://openalex.org/W7255436384",
+    "pdf_url": "https://arxiv.org/pdf/2612.49549",
+    "doi": "",
+    "abstract": "Cross-image visual place recognition (VPR) models let the images of a test batch attend to each other. On benchmarks with order-paired query and database lists, the released evaluation code sorts both lists by file name, so corresponding query and database batches hold the same places. For CricaVPR, SuperVLAD and D2-VPR, shuffling only the query order lowers Recall@1 by 2 to 19 percentage points on AmsterTime, SPED and Nordland. Pre-registered tests attribute this largely to matched batch membership: matched batches of random places recover 89-122% of the difference on AmsterTime and SPED, and inducing them on a diagnostic MSLS subset raises Recall@1 by 3 to 4 points for CricaVPR and SuperVLAD; on Nordland, route context also matters. The effect falls with batch size. Fair order changes the statistical outcome of 28 of 54 comparisons with single-image models, including 6 significant reversals. For a robot, the published order overstates accuracy at a cold start and with a short history; on recorded routes a Bayes filter largely hides model differences on dense maps, while sparse maps restore them. We release a three-stage audit that separates leakage from legitimate context.",
+    "topics": [
+      "Geo-localization",
+      "Segmentation",
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"visual geo-localization\""
+  },
+  {
+    "id": "https://openalex.org/W7255436611",
+    "source": "OpenAlex",
+    "title": "TARA: The Implicit Weights in Products of Anomaly Scores",
+    "authors": [
+      "Joongwon Chae",
+      "Lihui Luo",
+      "Yang Liu",
+      "Yiyi Cai",
+      "Roger Guangxuan Liu",
+      "Wenjie Li",
+      "Peiwu Qin",
+      "Ilmoon Chae",
+      "Runming Wang"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://openalex.org/W7255436611",
+    "pdf_url": "https://arxiv.org/pdf/2612.49874",
+    "doi": "",
+    "abstract": "Industrial anomaly detectors must identify defective items and localize defective pixels using only normal reference images. Without defect labels to learn fusion weights, many detectors multiply anomaly signals at inference time. Multiplication appears weight-free, yet to first order it weights each standardized score by its relative variation on normal images, $σ/m$, the standard deviation divided by the median. Even when two scores rank all images identically, a score with a high normal baseline receives little implicit weight and cedes the final ranking to the other signal. We isolate this effect with rank-preserving controls and predict product AUROC from factor AUROCs and class correlations without fitted parameters across industrial, medical, and tabular benchmarks. Guided by this insight, we introduce Tail-Aware Reference Anchoring (TARA), a training-free detector that stretches upper-tail map responses and removes normal baselines before multiplying a cross-encoder verification signal. Across seven detection and localization metrics, TARA ranks first overall among 12 configurations on both MVTec AD and VisA, and reaches 97.55% item AUROC on Real-IAD.",
+    "topics": [
+      "Geospatial AI",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"satellite\" \"vision-language\""
+  },
+  {
+    "id": "https://openalex.org/W7255401041",
+    "source": "OpenAlex",
+    "title": "Secondary Analysis of Existing Data Funded by the National Science Foundation (SAED-NSF)",
+    "authors": [
+      "Shervin Assari"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-12243886/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-12243886/v1.pdf?c=1798720224000",
+    "doi": "10.21203/rs.3.rs-12243886/v1",
+    "abstract": "Background: A large share of new knowledge can come from records that already exist—surveys fielded years earlier, censuses, administrative files, observatory archives, and environmental time series—rather than from launching another round of collection. How the National Science Foundation (NSF) has funded that kind of work, taken as one portfolio, has not been mapped. Objective: To chart NSF awards that analyze existing data (SAED-NSF) across calendar time, organizational home, named resources, stated aims, subject matter, award type, and dollars, with closer attention to Social and Economic Sciences (SES) and Behavioral and Cognitive Sciences (BCS). Methods: Public NSF Award Search records were gathered with reuse vocabulary (existing, archival, survey, longitudinal, census, administrative, and microdata terms; secondary-analysis phrasing) and with full names of well-known data resources, yielding 4,015 awards. Records indicating that the project itself would gather new observations, create a resource or repository, run a field campaign, deploy or build instruments, or operate a flagship survey were taken out. The analytic file held 2,754 awards. Only descriptive statistics were computed; no correlational or outcome models were fitted. Results: Start dates ran from 1972 to 2026, and 53.7% began in 2010 or later. Social, Behavioral and Economic Sciences (SBE) held 1,160 awards (42.1%) and Geosciences (GEO) 594 (21.6%); SES was the single largest division (793, 28.8%) and BCS contributed 234 (8.5%). Census material was named in 280 awards (10.2%), archival material in 232 (8.4%), and survey or longitudinal/panel material in 222 each. Flagship social-science resources appeared far less often by name: National Longitudinal Survey 51, Panel Study of Income Dynamics 50, General Social Survey 24, Add Health 16, Health and Retirement Study 15, and American National Election Studies 4. Numbered aims appeared in only 35 abstracts, while 544 mentioned aims without numbering them. The median estimated award total was $188,080; Standard Grants made up 72.8% and Continuing Grants 24.7%. Across periods, methods/models language rose from 38.1% (1972–1989) to 51.8% (2020–2026), prediction from 1.6% to 12.4%, and networks from 5.6% to 25.2%, whereas longitudinal/life-course language fell from 31.0% to 18.6%. Estimated totals summed to about $811 million in nominal dollars, with period medians rising from $80,000 before 1990 to $330,000 in 2020–2026. The most frequent awardee institutions were the National Bureau of Economic Research (82 awards), the University of Michigan–Ann Arbor (68), and Columbia University (55), among 497 distinct institutions. Conclusions: Reuse funded by NSF is long-running, organizationally broad, and anchored in SBE and GEO, with SES at its center. Abstracts usually describe the kind of material being reused rather than naming a flagship resource. Because identification rests on abstract wording and explicit exclusion rules, the counts are best read as a floor rather than a complete census.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"cross-view matching\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7252836545",
+    "source": "OpenAlex",
+    "title": "SNPs Reveal High Levels of Heterogeneity in Brood Parasitism Rate of a Common Bumblebee Species",
+    "authors": [
+      "Sofia Dartnell",
+      "Kathryn H. Maher",
+      "Rachel Tucker",
+      "Deborah A. Dawson",
+      "Lucy S. Knowles",
+      "Ewan Harney",
+      "Jon Slate",
+      "Emma Gardner",
+      "Lynn V. Dicks"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Ecology and Evolution",
+    "url": "https://doi.org/10.1002/ece3.74930",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74930",
+    "doi": "10.1002/ece3.74930",
+    "abstract": "Cuckoo bumblebee Bombus vestalis is an obligate parasite that cannot produce its own workers. This species must invade a colony of its host bumblebee species Bombus terrestris and relies on those resident workers to raise its parasitic offspring. While the success of typical bumblebees depends on floral and nesting resources, the density of cuckoo bumblebees is thought to rely upon the number of host colonies available within the landscape. We estimated the rate of brood parasitism across four levels of predicted host density provided by the poll4pop model, a process‐based model that predicts bumblebee abundance across the UK. Here, for the first time, we used single nucleotide polymorphisms (SNPs) to determine the relatedness between bumblebees, predict the density of colonies, and estimate the rate of parasitism for eight 1 km 2 sites. Even within a small geographic region, we observed large differences in estimated brood parasitism rates across sites, ranging from ~3% to 51%. Brood parasitism rates appeared to increase in areas of higher colony density, but there was little correlation between our results and the poll4pop model predictions. While the relationship between host density, brood parasitism, and land cover cannot be disentangled in this study, our results demonstrate that brood parasitism rates vary widely within a small geographic area, and that SNP genotyping can be used to study bumblebee populations on the landscape scale.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "https://openalex.org/W7255388425",
+    "source": "OpenAlex",
+    "title": "Regulatory Model for Destroyed Land Protection and Coastal Area Conversion into the Right to Build: A Comparative Study of Indonesia and the Philippines Based on Agrarian Justice and Maritime Sovereignty",
+    "authors": [
+      "Stella Delarosa",
+      "Putri Purbasari Raharningtyas Marditia",
+      "Samuel Hutabarat",
+      "Jennifer Citra"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "International Journal of Business, Economics, and Social Development",
+    "url": "https://doi.org/10.46336/ijbesd.v7i4.1426",
+    "pdf_url": "https://journal.rescollacomm.com/index.php/ijbesd/article/download/1426/1133",
+    "doi": "10.46336/ijbesd.v7i4.1426",
+    "abstract": "The existence of Indonesia as a maritime nation requires robust protection of its coastal areas against private appropriation that weakens public control over marine space. This study examines the legal weaknesses that allow coastal zones to be converted into private commercial Right to Build (HGB) titles by exploiting the \"destroyed land\" regulatory loophole in Government Regulation No. 18 of 2021, as exemplified by the critical precedent of a 656-hectare HGB certificate issued over Sidoarjo's marine waters, valid until 2026. Utilizing a normative juridical method, this article maps the structural weaknesses of Indonesia's negative land publication system with a positive tendency, which triggers discrepancies between physical realities and juridical records. Through a comparative legal analysis with the Philippines, which strictly implements the Regalian Doctrine, the Public Trust doctrine, and the Foreshore Lease Agreement (FLA) instrument, a new regulatory model is formulated. The analysis finds that the “priority right” under Article 66 of Government Regulation No. 18 of 2021, combined with a negative registration system that does not verify physical data, allows submerged coastal parcels to remain under private titles, whereas the Philippines treats foreshore and submerged lands as inalienable public domain and permits only time-limited foreshore leases. Five transferable practices are identified: a public trust reading of the State’s Right of Control, statutory classification of marine areas as res communes, removal of the private reclamation priority right, a limited coastal lease scheme, and enforceable coastal setbacks with public access. This solution is operationalized through a Hexahelix collaborative governance approach, integrating the roles of Government, Academics, Business, Fishermen Communities, Law/Regulation, and Mass Media, accompanied by a proposed implementation timeline from 2026 to 2030.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" landslide model"
+  },
+  {
+    "id": "https://openalex.org/W7255399983",
+    "source": "OpenAlex",
+    "title": "Reexamining the association between streetscape environment and crime based on street view imagery and spatial quantile regression: how crime rate and crime type matter",
+    "authors": [
+      "Fubin Luo",
+      "Yunzheng Zhang",
+      "Zimeng Kong"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Applied Geography",
+    "url": "https://doi.org/10.1016/j.apgeog.2026.104296",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0143622826004066/pdf",
+    "doi": "10.1016/j.apgeog.2026.104296",
+    "abstract": "Understanding the influence of the streetscape environment on crime is important for crime prevention policies. New forms of urban data sources, notably street view imagery, have significantly advanced our understanding of this relationship. However, findings on the built environment–crime relationship remain inconsistent. Previous research suggests that the inconsistency may stem from varying local crime rates and differences across crime types. This study employed deep learning-based semantic segmentation to extract streetscape features from 579,400 street view images and applied spatial quantile regression to analyse crime data in Sydney, Australia, to examine how streetscape environmental features are associated with crime across neighbourhoods with different levels of crime rates. The findings reveal significant conditional effects: streetscape elements such as enclosure, openness, and greenness are negatively associated with crime only in low-crime areas (below the 0.6, 0.1, and 0.5 quantiles, respectively) but show no significant effects in high-crime areas. Furthermore, the results show that the associations between streetscape environment and crime vary by crime type. By quantifying these quantile-specific and crime-type heterogeneous effects, this study advances environmental criminology theory and provides a practical framework for contextually adaptive crime prevention policies, underscoring that effective streetscape environmental design must be tailored to both local crime rate levels and the predominant crime types.",
+    "topics": [
+      "Segmentation",
+      "Geospatial AI",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "https://openalex.org/W7255399292",
+    "source": "OpenAlex",
+    "title": "LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding",
+    "authors": [
+      "Keyu Lu",
+      "Xin Zhao",
+      "Manchun Li"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Remote Sensing of Environment",
+    "url": "https://doi.org/10.1016/j.rse.2026.115844",
+    "pdf_url": "",
+    "doi": "10.1016/j.rse.2026.115844",
+    "abstract": "",
+    "topics": [
+      "Vision-Language"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" multimodal"
+  },
+  {
+    "id": "https://openalex.org/W7255388854",
+    "source": "OpenAlex",
+    "title": "GeoWASH Atlas: Spatially-Augmented Machine Learning with Multi-Method Attribution for Global WASH SDG 6 Gap Prediction",
+    "authors": [
+      "Kiran Kishor Maharana",
+      "Prasenjit Bhavathankar",
+      "Bhushankumar Nemade",
+      "Renuka Pawar",
+      "Sujata S. Alegavi",
+      "Archana Talhar Belge",
+      "Umesh S. Bhadade"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Journal of Computers Mechanical and Management",
+    "url": "https://doi.org/10.57159/jcmm.5.6.261520",
+    "pdf_url": "https://jcmm.co.in/index.php/jcmm/article/download/1520/214",
+    "doi": "10.57159/jcmm.5.6.261520",
+    "abstract": "Accurate prediction of national Water, Sanitation, and Hygiene (WASH) SDG 6 gaps is essential for evidence-based policy, yet existing machine learning models lack spatial autocorrelation encoding as predictive features and geographically stratified cross-validation. We present GeoWASH Atlas, a Spatially-Augmented ML (SA-ML) framework that injects Moran Eigenvector Maps (MEMs) as regression features alongside seven covariates (sanitation, socioeconomic and Worldwide Governance Indicators), applies established spatially blocked designs as Spatial Block Cross-Validation (SBlock-CV), and delivers an eight-analysis attribution and diagnostic suite spanning BMA-SHAP, Geographically Weighted SHAP, temporal SHAP dynamics, DirectLiNGAM causal Shapley decomposition, trajectory clustering, spatial counterfactual analysis, SHAP-LIME validation, and a residual autocorrelation diagnostic. Applied to the gap to universal safely managed drinking water in JMP 2025 data across 118 countries (2000–2024), SA-Ridge achieves CV R2 = 0.809 ± 0.011 over ten repeated 10-fold splits; MEMs are selected inside each fold, and their gain in R2 of 0.011–0.029 over standard features is not significant. Geographic-block cross-validation R2 lies 0.030–0.047 below the standard estimate, and MEMs significantly reduce geographic-block error only for SA-Ridge (Holm-adjusted p = 0.011). Region-block cross-validation drops to R2 = 0.61–0.70 with standard features (0.76 for SA-Ridge), exposing the extrapolation ceiling. GW-SHAP finds 21% of countries with locally distinct dominant drivers; Laos, Vietnam, and the Philippines carry geographic penalties of 9.7–11.0 pp relative to their mean prediction over observed locations. Results apply to countries with JMP safely managed estimates, which are on average better off than those without.",
+    "topics": [
+      "Prediction",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"cross-view matching\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7255381536",
+    "source": "OpenAlex",
+    "title": "From Skin (LST) to 320 cm Depth: Seamless Near ‐ Real ‐ Time Intelligent Thermal Sensing of China's Land Surface and Subsurface Using Satellite and Dense In Situ Data",
+    "authors": [
+      "Zhaoliang Zeng",
+      "Zhanxiang Zhao",
+      "ChaoYue Wang",
+      "Zhaohua Liu",
+      "Ke Gui",
+      "Yaqiang Wang",
+      "Huizheng Che"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Earth's Future",
+    "url": "https://doi.org/10.1029/2026ef009692",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026EF009692",
+    "doi": "10.1029/2026ef009692",
+    "abstract": "Deep soil temperature integrates long‐term land–atmosphere energy exchange and preserves critical signals of climate change, yet continuous large‐scale monitoring of subsurface thermal conditions remains a major observational challenge. Sparse in situ networks and coarse‐resolution reanalysis products cannot resolve the spatial heterogeneity or support near‐real‐time applications over the Chinese region east of 80°E, where the terrain is highly diverse. Here we develop an AI‐based framework that integrates 10‐min multi‐channel observations from the Himawari geostationary satellite, high‐density measurements from 2,263 meteorological stations, and a LightGBM model to generate seamless estimates of land surface and soil temperature from the surface to a depth of 320 cm at 5‐km spatial resolution. The model achieves R 2 ≥ 0.98 for all nine depth layers, with 0.98 at the surface and ≥0.99 for the soil layers, and an RMSE of 1.85°C at the surface and 0.09°C–0.14°C at depths of 80–320 cm. The 5‐km/10‐min product resolves the seasonal thermal lag with depth and the downward propagation of event‐scale signals from the surface to depth—processes previously documented mainly from sparse measurements—and reveals the spatial variability of both over that region. The framework operates without external reanalysis data and is computationally efficient, making it suitable for near‐real‐time operational deployment. Applications include permafrost degradation monitoring, deep carbon pool stability assessment, geothermal resource evaluation, and extreme event detection. This work provides an observational foundation for understanding China's subsurface thermal regime and its response to ongoing climate change.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"image retrieval\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7252943392",
+    "source": "OpenAlex",
+    "title": "Fine-scale evidence-gated routing for traffic object detection in unmanned aerial vehicle imagery",
+    "authors": [
+      "Junbo Yang",
+      "Sijing Cai"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Journal of Highway and Transportation Research and Development (English Edition)",
+    "url": "https://doi.org/10.26599/htrd.2026.9480125",
+    "pdf_url": "https://www.sciopen.com/local/article_pdf/10.26599/HTRD.2026.9480125.pdf",
+    "doi": "10.26599/htrd.2026.9480125",
+    "abstract": "Unmanned aerial vehicle (UAV) traffic monitoring requires detection of small road users and vehicles in cluttered aerial scenes. The standard P3-P5 decoder hierarchy of real-time detection transformer (RT-DETR) does not directly incorporate P2-derived high-resolution cues. This paper presents EGR-RTDETR, a decoder-preserving neck adaptation combining bidirectional feature routing, spatially adaptive branch reweighting and P2-to-P3 evidence-gated routing. Robust downsampling prepares P2 features for channel-gated residual injection at the existing P3 decoder interface while the decoder, query formulation, matching and loss remain unchanged. On VisDrone2019-DET test-dev, EGR-RTDETR achieves 39.96% mean average precision at an intersection over union threshold of 0.50 (mAP50) and 23.49% mAP50-95, with respective gains of 2.37/1.73 percentage points over RT-DETR-R18 and 0.81/0.64 percentage points over BiFPN-adaptive. Structural controls, class- and size-conditioned analyses, and latency measurements characterize the associated accuracy–cost trade-offs. These results support fine-scale feature routing for UAV traffic object detection, providing upstream visual information for traffic monitoring and subsequent road-safety analysis.",
+    "topics": [
+      "Segmentation",
+      "Detection",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"vision-language\" geospatial"
+  },
+  {
+    "id": "https://openalex.org/W7255376089",
+    "source": "OpenAlex",
+    "title": "Explainable AI for Securing Next-Generation ICT Infrastructure: A Survey of Methods, Applications, and Open Challenges",
+    "authors": [
+      "Ali H. Alhazmi",
+      "M. E. Abo"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Journal of information and communication convergence engineering",
+    "url": "https://doi.org/10.56977/jicce.2026.24.4.443",
+    "pdf_url": "https://www.jicce.org/journal/download_pdf.php?doi=10.56977/jicce.2026.24.4.443",
+    "doi": "10.56977/jicce.2026.24.4.443",
+    "abstract": "Machine learning underpins much of the information and communications technology (ICT) infrastructure we depend on, including 5G/6G cores, software-defined networks, edge and fog platforms, and Internet of Things (IoT) endpoints. These models strengthen anomaly analysis and intrusion detection, yet operators often cannot tell why a model reached a decision. Explainable artificial intelligence (XAI) addresses this gap by identifying the factors behind an output. This survey examines XAI in ICT security settings, where real-time throughput, distributed deployment, limited edge resources, and heterogeneous protocols limit how explanations can be generated and used. A scoping search of work published up to July 2026 yielded 86 sources. Of the 37 primary empirical studies, 30 fall within the ICT-infrastructure scope and are coded in Appendix A. We review methods across security domains, discuss how useful explanations can expose detectors to adversaries, examine explanation-quality metrics, and outline research needs in real-time, federated, robust, and standardized XAI. Ordinal ratings reflect the authors’ qualitative synthesis, not validated scores.",
+    "topics": [
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "https://openalex.org/W7255405660",
+    "source": "OpenAlex",
+    "title": "Environmental Stress and Plant Disease in Arid Central Asian Agriculture: A Multi-Scale Analysis Using Remote Sensing Indices and Lightweight Convolutional Neural Network Classification",
+    "authors": [
+      "Sanim Sarsenbek"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Oxford Journal of Student Scholarship",
+    "url": "https://doi.org/10.65161/recqcwt2rw52b6zcq",
+    "pdf_url": "https://www.oxfordjss.org/_files/ugd/a9c49e_e7dd9d75e1444983821e7b00557bd243.pdf",
+    "doi": "10.65161/recqcwt2rw52b6zcq",
+    "abstract": "Lightweight convolutional neural networks (CNNs) such as MobileNetV2 make on-device plant disease detection technically feasible, but models trained on laboratory datasets like PlantVillage often lose substantial accuracy under field conditions, a problem known as domain shift. This study examines that problem in a specific arid agricultural setting, the Shymkent region of Kazakhstan, asking: how severe is the accuracy loss, does compressing the model for smartphone deployment make it worse, and is it worse in locations with greater environmental stress? A MobileNetV2 classifier was trained on 15 disease and healthy classes from PlantVillage using a leakagefree, plant-source-level split, then evaluated zero-shot on field photographs from the public PlantDoc dataset, then fine-tuned on a small set of field images to test whether accuracy could be recovered. Laboratory accuracy reached 93.2%. Zero-shot accuracy on unseen field images fell to 34.6%, a collapse of nearly 60 points, and brief fine-tuning on field images recovered accuracy to 73.53%, comparable to more elaborate published domain-adaptation methods. INT8 quantization and magnitude-based pruning cost an estimated 1.4 to 2.0 times as many accuracy points on field images as on laboratory images, though wide confidence intervals (including 1.0) mean the pattern is suggestive. Finally, evaluating the model on 75 GPS-tagged Shymkent photographs and comparing its confidence (the probability assigned to the predicted class) to satellite-measured vegetation health and surface temperature, the model was more confident in healthier, cooler locations (NDVI: r=0.542; SAVI: r=0.571; land surface temperature: r=-0.385; all p<0.001). Importantly, this relationship indicates regions of higher classifier certainty rather than increased accuracy. It should be interpreted as a statistically robust correlation, not a demonstrated causal link, given the lack of experimental control over environmental conditions and the absence of measurements for other influencing factors like image quality.",
+    "topics": [
+      "Remote Sensing",
+      "Agriculture",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" pretraining"
+  },
+  {
+    "id": "https://openalex.org/W7255401872",
+    "source": "OpenAlex",
+    "title": "ECOTOURISM RESEARCH IN THAILAND: BIBLIOMETRIC REVIEW OF SPATIAL PATTERNS AND SUSTAINABILITY PATHWAYS",
+    "authors": [
+      "Weerachon Sawangproh",
+      "Teerapong Teangsompong",
+      "Pornpawee Worasatepongsa",
+      "Chaloempon Sritong"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "GeoJournal of Tourism and Geosites",
+    "url": "https://doi.org/10.30892/gtg.694spl52-2006",
+    "pdf_url": "https://doi.org/10.30892/gtg.694spl52-2006",
+    "doi": "10.30892/gtg.694spl52-2006",
+    "abstract": "This study provides a comprehensive bibliometric and systematic review of ecotourism research in Thailand, synthesizing 200 Scopus-indexed publications published between 1990 and 2026 to examine publication trends, thematic development, geographic distribution, and sustainability contributions. Bibliometric analyses were conducted using Biblioshiny, and keyword co-occurrence networks were generated using VOSviewer, complemented by qualitative thematic synthesis. The results indicate a steady expansion of the field, with an annual growth rate of 4.57%, involving 479 authors across 118 sources, with an average of 2.79 co-authors per publication and 23% international collaboration. Journal articles dominate the literature (176 out of 200; 88%), with an average of 24.97 citations per document. Keyword analysis reveals four major thematic clusters: sustainability and governance, tourism systems and visitor dynamics, environmental conservation and ecological management, and marine and coastal tourism. Thematic classification shows that nature-based ecotourism accounts for 28% (56 occurrences), followed by community-based ecotourism at 20% (41 occurrences), and marine and coastal tourism at 14% (29 occurrences). Spatial analysis highlights a strong regional concentration in Southern Thailand (75 studies; 37%), compared to Northern (13%), Central (12%), and Northeastern (12%) regions. Alignment with the United Nations Sustainable Development Goals shows dominant contributions to SDG 8 (91.5%) and SDG 16 (87.0%), followed by SDG 11 (50.5%) and SDG 15 (36.5%), while goals related to climate action, inequality, and energy remain underrepresented (<10%). Temporal analysis indicates a shift from early conservation-focused studies to more interdisciplinary approaches integrating governance, visitor behavior, digital transformation, and sustainability transitions. Despite this progress, key gaps persist in regional representation, longitudinal impact assessment, and equity-focused research. Overall, this study provides a structured synthesis of ecotourism scholarship in Thailand and identifies priority directions for future research and policy development.",
+    "topics": [
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geospatial reasoning\""
+  },
+  {
+    "id": "https://openalex.org/W7255435882",
+    "source": "OpenAlex",
+    "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+    "authors": [
+      "Chengyun Zhou",
+      "Yonghe Sun",
+      "Hua Liao",
+      "Wenjia Xu",
+      "Kaichun Zhou",
+      "Mengjie Zhou",
+      "Weihua Dong",
+      "Zhiwei Wei"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://openalex.org/W7255435882",
+    "pdf_url": "https://arxiv.org/pdf/2612.49971",
+    "doi": "",
+    "abstract": "Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian optimization guided by four VLMs to refine four-class lightness configurations across three hues with fixed chroma. Final Top-25 palettes outperform initial Top-25 palettes by 7.74-8.01 percentage points (pp), with median lightness spans covering 95.9-97.5% of feasible ranges and contrast allocation varying across hues and models. On 100 independent maps, learned palettes achieve accuracy differences of +1.01, -1.14, and -3.74 pp relative to ColorBrewer Purples, YlGn, and GnBu, respectively, despite distinct lightness configurations and task-specific performance profiles. These findings demonstrate the potential of machine-reading feedback to discover alternative cartographic color encodings beyond human-oriented designs.",
+    "topics": [
+      "Vision-Language",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
+    "id": "https://openalex.org/W7255403266",
+    "source": "OpenAlex",
+    "title": "Cultural and Institutional Contexts of English Learning Preferences: A Comparative Study of Elementary Students in Indonesia and Thailand",
+    "authors": [
+      "Radiah Hamid",
+      "Irfayani",
+      "Siti Asriati AM",
+      "Silva Liani"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "International Journal of Educational Practice and Policy",
+    "url": "https://doi.org/10.66314/ijepp.v4i4.1743",
+    "pdf_url": "https://journal.globresco.com/index.php/IJEPP/article/download/1743/1188",
+    "doi": "10.66314/ijepp.v4i4.1743",
+    "abstract": "Elementary English learners in Indonesia and Thailand face persistent vocabulary and literacy challenges, yet classroom instruction often overlooks how institutional and cultural contexts relate to students' sensory learning preferences. Drawing on the VARK framework, this study examined differences in English learning style preferences and their contextual correlates across two elementary schools in Indonesia and Thailand. A descriptive comparative mixed-methods design was employed with purposively sampled cohorts of 30 fourth-grade students and one English teacher each from Telkom School Makassar, Indonesia, and Banhuayseit School, Krabi, Thailand. Data from a 20-item VARK questionnaire, four regular 60-minute classroom observations per site, and semi-structured teacher interviews were analyzed using Miles and Huberman's interactive model and methodological triangulation. Results revealed contrasting modal distributions: Makassar students predominantly favored visual (27/30) and auditory (27/30) styles over read/write and kinesthetic (7/30 each), coinciding with Merdeka Curriculum implementation, watching TV/videos, listening songs, and using posters, diagrams/graphs to learn English by collaborative project. Conversely, students at Banhuayseit School strongly favored kinesthetic learning (28/30), followed by auditory (13/30), visual (9/30), and read/write (5/30) preferences. This pattern was associated with observed hands-on classroom activities and teacher-reported extracurricular routines, including the weekly English Meeting and Art Performance. Rather than demonstrating direct national-level cultural effects, these site-specific associations reflect localized institutional practices operating within broader socio-cultural contexts. Practically, teachers may consider adopting culturally responsive, balanced multimodal instruction integrating underrepresented modalities.",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" multimodal"
+  },
+  {
+    "id": "https://openalex.org/W7255408484",
+    "source": "OpenAlex",
+    "title": "AlienSMART: WebGIS Decision-Support System to assist reporting and management of invasive alien species",
+    "authors": [
+      "Joana Raquel Vicente",
+      "Pedro Castro",
+      "Patrícia Correia-Pinto",
+      "Cândida Gomes Vale",
+      "Fernanda Alves‐Martins",
+      "Helen Elizabeth Roy",
+      "Joana Ribeiro",
+      "João Gonçalves",
+      "João Honrado",
+      "Joaquim Mamede Alonso",
+      "Jorge Ribeiro",
+      "Miguel Angel Carretero",
+      "Nuno Mouta",
+      "Pedro Moreira",
+      "Quentin John Groom",
+      "Eva Malta-Pinto"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Research Ideas and Outcomes",
+    "url": "https://doi.org/10.3897/rio.12.e224078",
+    "pdf_url": "https://riojournal.com/article/224078/download/pdf/",
+    "doi": "10.3897/rio.12.e224078",
+    "abstract": "Biological invasions are a major driver of global environmental change and a significant threat to biodiversity, ecosystem functioning and human well-being. Effective management of invasive alien species requires timely detection, coordinated monitoring and efficient mechanisms for reporting and decision-making. However, automated systems that translate scientific knowledge on invasive species detection, modelling and impacts into operational decision support information remain scarce. The AlienSMART project proposes the development of an innovative WebGIS Decision-Support System to support invasive alien species reporting and management in Portugal. At the national scale, the project will integrate species occurrence data, species distribution modelling outputs and other relevant information to generate indicators supporting reporting obligations and policy targets. At the regional scale, it will combine remote sensing-based detection methods, spatial information and management prioritisation tools to support place-based decision-making. AlienSMART is structured around three complementary innovation pillars: detection technologies, an integrated WebGIS Decision-Support System and socio-political action. Through a Living Lab approach, the project will engage stakeholders in the co-development and testing of decision-support tools, complemented by knowledge-transfer and capacity-building activities. By connecting technological innovation with participatory approaches, AlienSMART aims to strengthen evidence-based decision-making, stakeholder collaboration and national capacity for implementing invasive alien species reporting and management requirements.",
+    "topics": [
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Ecology"
+    ],
+    "category": "Downstream Task",
+    "query": "\"image retrieval\" satellite"
+  },
+  {
+    "id": "https://openalex.org/W7255409377",
+    "source": "OpenAlex",
+    "title": "ASSESSMENT OF THE LANDSCAPE NATURAL AND RECREATIONAL POTENTIAL OF THE TENIZ-KORGALZHYN DEPRESSION (KAZAKHSTAN)",
+    "authors": [
+      "Yerdaulet TULEGENOV",
+      "Meruyert Omar",
+      "Ardak ALDASHEVA",
+      "Tolganay Bakelekova",
+      "Zhanerke TOKENOVA",
+      "Kamoliddin Khakimov",
+      "Aidyn Altay",
+      "Nurkuigan AUEZOVA",
+      "Yerzhan N. SAGATBAYEV"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "GeoJournal of Tourism and Geosites",
+    "url": "https://doi.org/10.30892/gtg.694spl61-2015",
+    "pdf_url": "https://doi.org/10.30892/gtg.694spl61-2015",
+    "doi": "10.30892/gtg.694spl61-2015",
+    "abstract": "This article proposes an integrated methodology for assessing the landscape-anthropogenic and recreational potential of the Teniz-Korgalzhyn depression, one of the most valuable natural regions of Central Kazakhstan. The methodology combines landscape analysis, environmental assessment, and anthropogenic impact evaluation within a GIS-based framework. Natural components, including relief, climate, hydrographic network, vegetation, biodiversity, and protected areas, are analyzed together with anthropogenic factors such as transport accessibility, land use, settlement patterns, and infrastructure development. A weighted multi-criteria assessment is applied to determine the recreational suitability of different landscapes and to identify areas with the highest tourism development potential. Spatial analysis enables the delineation of recreational zones and the evaluation of resource accessibility, environmental sensitivity, and current land-use intensity. The proposed approach ensures a balanced consideration of both natural values and human influence, supporting sustainable territorial planning. The assessment results allow the classification and ranking of landscapes according to their recreational attractiveness and suitability for ecological, educational, scientific, and nature-based tourism. The developed methodology can be used by regional authorities and environmental planners for tourism management, conservation planning, and the rational use of recreational resources. The proposed framework is applicable not only to the Teniz-Korgalzhyn depression but also to other protected and recreational territories with similar environmental conditions, contributing to sustainable tourism development and evidence-based landscape management.",
+    "topics": [
+      "Geospatial AI",
+      "Ecology"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" landslide model"
+  },
+  {
+    "id": "https://openalex.org/W7255432670",
+    "source": "OpenAlex",
+    "title": "ADAPTIVE MONITORING FRAMEWORK FOR NATURAL-TECHNOGENIC SYSTEMS OF HERITAGE SITES BASED ON THE BOCR ANALYSIS",
+    "authors": [
+      "Tetiana V. Kril",
+      "Iryna Cherevko"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Geological Journal",
+    "url": "https://doi.org/10.30836/igs.1025-6814.2026.4.383877",
+    "pdf_url": "https://geojournal.igs-nas.org.ua/article/download/383877/368407",
+    "doi": "10.30836/igs.1025-6814.2026.4.383877",
+    "abstract": "The article presents a concept of adaptive monitoring of natural-technogenic systems in historic urban areas, developed for the first time through the integration of multi-criteria BOCR analysis and the Analytic Hierarchy Process (AHP) to rank different types of monitoring methods. The aim of the study was to develop a concept of adaptive monitoring of natural-technogenic systems in historic urban areas based on BOCR analysis and AHP, in order to scientifically substantiate the priorities assigned to monitoring methods, their multi-level organization, and their differentiated application depending on the condition of the geological environment and cultural heritage sites. The concept was tested using the National Preserve of Kyiv-Pechersk Lavra as a case study, drawing on long-term monitoring data. For the first time, a three-level hierarchical model was developed to evaluate eight monitoring methods (reconnaissance, hydrogeological, geophysical, geodetic, vibrometric, microclimatic, hydrophysical, and remote sensing methods) against 24 individual criteria. The weighting results revealed the dominant role of the Opportunities block (O = 57.74%), reflecting the priority assigned to predictive information and the integration of monitoring data into mathematical models. The integrated synthesis of local priorities using the additive-subtractive model identified a group of highest-priority methods, comprising hydrogeological (0.1227), geodetic (0.1127), and remote sensing (0.0991) monitoring. A comparison of different synthesis models (Spearman’s rank correlation coefficient, ρ = 0.357) supported the choice of the additive-subtractive approach for accounting for the strategic weights of the BOCR blocks. Based on these findings, a multi-level concept of adaptive monitoring was proposed, comprising baseline area monitoring, diagnosis of detected anomalies, and specialized investigation of individual components of the natural-technogenic system. A stepwise algorithm for introducing monitoring methods and a system of indicators for transitions between monitoring levels were developed. The scientific novelty lies in substantiating the principle of differentiated application of monitoring methods based on their multi-criteria priorities and the results of previous observations. The practical significance of the study lies in its potential to optimize monitoring systems in historic urban areas, ensure the rational allocation of resources, and facilitate the timely detection of changes that may threaten the preservation of cultural heritage sites.",
+    "topics": [
+      "Remote Sensing",
+      "Urban"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" landslide model"
+  },
+  {
+    "id": "https://openalex.org/W7255367383",
+    "source": "OpenAlex",
+    "title": "A Lightweight Multimodal Framework for Joint Urban Building Extraction and Height Estimation from Remote Sensing",
+    "authors": [
+      "Yong Wang",
+      "Xinyi Cheng",
+      "Zetong Wang"
+    ],
+    "published": "2026-12-31",
+    "updated": "2027-01-01",
+    "venue": "Buildings",
+    "url": "https://doi.org/10.3390/buildings0004679215",
+    "pdf_url": "",
+    "doi": "10.3390/buildings0004679215",
+    "abstract": "Accurate extraction of building footprints and height information from multimodal remote sensing imagery is essential for urban mapping, building inventory generation, and large-scale three-dimensional urban characterization. However, existing methods still face several challenges, including semantic discrepancies across heterogeneous modalities, progressive loss of high-level semantics during decoding, insufficient interaction between building extraction and height estimation, and severe interference from background pixels in height regression. To address these issues, this study proposes LMMNet, a lightweight collaborative framework for multimodal building extraction and height estimation from remote sensing imagery. The proposed framework adopts a dual-stream encoder and task-specific prediction heads built upon a lightweight shared decoder, and integrates four collaborative components to jointly improve multimodal feature fusion, semantic propagation, cross-task interaction, and building-oriented height supervision. Specifically, the Multimodal Differential Feature Fusion (MDFF) module enhances cross-modal feature fusion, the High-level Feature Semantic Transfer (HFST) scheme strengthens semantic propagation during decoding, the Multitask Shared Knowledge Learning (MSKL) strategy improves shared knowledge interaction between the two tasks, and the Masked Loss Strategy (MLS) constrains height supervision to building-related regions. Extensive experiments on one self-constructed UAV-based dataset (CZBD) and two public datasets (IEEE and Potsdam) acquired from satellite and airborne platforms demonstrate that LMMNet achieves F1 scores of 91.52%, 90.44%, and 97.60%, and δ1 values of 94.31%, 84.21%, and 77.61%, respectively. The results confirm that the proposed lightweight collaborative framework provides an effective and scalable solution for multimodal building information extraction across different Earth observation platforms.",
+    "topics": [
+      "Vision-Language",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"earth observation\" \"self-supervised learning\""
+  },
+  {
     "id": "https://openalex.org/W7255224474",
     "source": "OpenAlex",
     "title": "SPATIOTEMPORAL DYNAMICS OF AQUATIC MACROPHYTES IN LAC DE GUIERS, SENEGAL, FROM 1972 TO 2025",
@@ -5684,6 +6451,34 @@
     "query": "\"earth observation\" multimodal"
   },
   {
+    "id": "2612.50793v1",
+    "source": "arXiv",
+    "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+    "authors": [
+      "Huaiyuan Peng",
+      "Bimei Wang",
+      "Jingwen Zhao",
+      "Wenjun Ma"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.50793v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50793v1",
+    "doi": "",
+    "abstract": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Agriculture"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing foundation model\""
+  },
+  {
     "id": "https://openalex.org/W7255226370",
     "source": "OpenAlex",
     "title": "Enhanced YOLOv8 Classroom Behavior Analysis Method via Bidirectional Feature Pyramid Network",
@@ -5709,6 +6504,35 @@
     ],
     "category": "Downstream Task",
     "query": "\"earth observation\" multimodal"
+  },
+  {
+    "id": "2612.50437v1",
+    "source": "arXiv",
+    "title": "EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight",
+    "authors": [
+      "Chunyu Li",
+      "Haolong Wang",
+      "Chao Chen",
+      "Junhui Liu",
+      "Jiaqi Jiang",
+      "Jiayuan Shan",
+      "Jianan Wang",
+      "Ziyang Meng"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "venue": "arXiv",
+    "url": "http://arxiv.org/abs/2612.50437v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50437v1",
+    "doi": "",
+    "abstract": "Navigating without global navigation satellite system (GNSS) updates is challenging during takeoff and landing. At low altitudes, downward-facing cameras cover little ground. Tilting a fisheye camera forward extends coverage but increases viewpoint mismatch with satellite imagery. EdgeVPS renders satellite views from the estimated camera pose, selecting tiles by image scale and camera footprint. Our dense-to-sparse distillation method transfers MINIMA-RoMa predictions to LightGlue through quality-weighted soft assignments, preserving sparse inference onboard. A verified homography assigns map coordinates to existing visual-inertial odometry tracks. Covariance intersection fuses subsequent observations without maintaining state-landmark cross-covariances. These updates constrain drift between successful registrations. On the hard subset of GeoVINS-TD, distillation raised MINIMA-LightGlue's 20-m localization success rate from 22.6% to 82.4%. Compared with GeoVINS, EdgeVPS reduced median backend time per call by 51.1% and mean per-sequence 3-D position root-mean-square error by 20.0% on GeoVINS-TD and 55.8% on MUN-FRL. The compact map reduced peak resident memory by 58.3%. On an RK3588 rated at 6 trillion operations per second, EdgeVPS delivers 10-Hz estimates with asynchronous 1-Hz registration requests. In a flight replay, map updates began about 20 m above takeoff. After one position and heading fix, the flight controller used EdgeVPS from takeoff to landing without switching to GNSS.",
+    "topics": [
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"ground to satellite\" image"
   },
   {
     "id": "https://openalex.org/W7255254524",
@@ -6917,6 +7741,230 @@
     "query": "\"geo-localization\" satellite"
   },
   {
+    "id": "https://openalex.org/W7255371416",
+    "source": "OpenAlex",
+    "title": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
+    "authors": [
+      "Hongyang Zhang",
+      "Hongrui Yin",
+      "Maonan Wang",
+      "Ziyi Wang",
+      "Man On Pun"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.48975",
+    "pdf_url": "https://arxiv.org/pdf/2612.48975",
+    "doi": "10.48550/arxiv.2612.48975",
+    "abstract": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL.",
+    "topics": [
+      "Foundation Models",
+      "Geo-localization",
+      "Retrieval",
+      "Remote Sensing"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7255281226",
+    "source": "OpenAlex",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+    "authors": [
+      "Di Yin",
+      "Junru Lu",
+      "Xinyi Dai",
+      "Lingfeng Qiao",
+      "Yunjia Xi",
+      "Qinglong Zhang",
+      "Yun Liu",
+      "Haoyu Cao",
+      "Zhijun Chen"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.47699",
+    "pdf_url": "https://arxiv.org/pdf/2612.47699",
+    "doi": "10.48550/arxiv.2612.47699",
+    "abstract": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These distinctions guide the choice of evaluation splits, the interpretation of redistribution terms and comparisons of training exposure across recordings and trajectories.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Segmentation",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7255371800",
+    "source": "OpenAlex",
+    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+    "authors": [
+      "Noé Y. Flandre",
+      "Ananthu Aniraj",
+      "Roberto Interdonato",
+      "Hugo Riffaud de Turckheim",
+      "Sara Beery",
+      "Sylvain Lobry",
+      "Diego Marcos"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.48898",
+    "pdf_url": "https://arxiv.org/pdf/2612.48898",
+    "doi": "10.48550/arxiv.2612.48898",
+    "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7255280615",
+    "source": "OpenAlex",
+    "title": "Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface",
+    "authors": [
+      "Fang Xu",
+      "Ao Sun",
+      "Zhiang Xu",
+      "Huijin Fu",
+      "Ming Wang",
+      "Gui-Song Xia"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.47857",
+    "pdf_url": "https://arxiv.org/pdf/2612.47857",
+    "doi": "10.48550/arxiv.2612.47857",
+    "abstract": "Understanding the Moon's surface from remote sensing data is crucial for the rapidly evolving field of lunar exploration. In this work, we move toward a versatile foundation model for lunar remote sensing data analysis. The lunar surface is characterized by homogeneous textures with sparsely distributed geological structures. Meanwhile, these structures (particularly impact craters), whose actual sizes span multiple orders of magnitude, can appear morphologically similar across multi-resolution remote sensing data, posing challenges for learning geologically informative representations. To this end, we strengthen the bridge between multi-source remote sensing data and diverse lunar interpretation tasks with three key components: (1) Moonward-Pretrain, a large-scale lunar remote sensing pretraining dataset. It comprises approximately 3.29 million samples curated from optical imagery, topographic elevation data, and radar backscatter measurements, spanning sub-meter to hundred-meter resolutions. (2) Moonward-FM, a versatile foundation model capable of yielding representations that better characterize lunar landforms. It explicitly incorporates spatial resolution as metadata to condition visual encoding, and is pretrained with a geology-aware masking strategy. This strategy leverages sparse geological structures as both contextual cues and reconstruction targets to mitigate reconstruction bias toward homogeneous textures. (3) Moonward-Bench, a comprehensive benchmark comprising 12 downstream datasets. It supports standardized evaluation of lunar foundation models across diverse sensors, spatial scales, prediction granularities, and interpretation objectives. Comparisons with representative terrestrial and planetary foundation models show that Moonward-FM achieves strong performance across diverse downstream tasks, providing versatile representations to support lunar science and engineering.",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Prediction",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"masked autoencoder\""
+  },
+  {
+    "id": "https://openalex.org/W7255250865",
+    "source": "OpenAlex",
+    "title": "Knowledge-constrained pseudo-absence generation with a Wasserstein GAN over admissible covariate supports: A wildfire susceptibility case study",
+    "authors": [
+      "Hooman Razavi",
+      "Hossein Bonakdari",
+      "Amir Hossein Zaji",
+      "Mohammad Hamed Mozaffari",
+      "Noureddine Bénichou"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "Knowledge-Based Systems",
+    "url": "https://doi.org/10.1016/j.knosys.2026.117554",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S095070512602280X/pdf",
+    "doi": "10.1016/j.knosys.2026.117554",
+    "abstract": "Presence-only modeling requires synthesizing a negative class, yet what values it may legitimately take is often left unconstrained. Where covariates are reclassified into ordinal levels, as in susceptibility mapping, only a finite set of values is admissible, yet interpolated pseudo-absences fall outside it. A scalar carrying no environmental information, distance to the nearest admissible level, separates the classes perfectly in every unconstrained strategy tested, so such AUC is not by itself evidence of environmental discrimination. We ask whether that support can be enforced during generation rather than repaired afterwards, and whether enforcing it improves discrimination against observed absences. Each covariate’s admissible support is encoded in the generator and audited before any performance metric is reported. AP-WGAN carries one ordinal head per reclassified covariate, so samples satisfy it by construction; downstream metrics are reported only after the diagnostic satisfies the prespecified acceptance criterion. Ten strategies are compared across five classifiers under spatial block cross-validation: five seeds on 3370 Alberta presences and 58 covariates, three on 1042 Quebec records with observed non-fire points. Restoring admissibility moves decision-tree AUC by up to 0.096, and AUC against interpolated pseudo-absences far exceeds AUC against observed non-fire records. Admissibility is a validity requirement for presence-only evaluation rather than a route to better prediction. Code: https://doi.org/10.5281/zenodo.21903737 .",
+    "topics": [
+      "Segmentation",
+      "Prediction",
+      "Geospatial AI",
+      "Disaster"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7255280740",
+    "source": "OpenAlex",
+    "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
+    "authors": [
+      "Bertrand Philippe Gerard Rouet-Leduc",
+      "Claudia L. Hulbert"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.47679",
+    "pdf_url": "https://arxiv.org/pdf/2612.47679",
+    "doi": "10.48550/arxiv.2612.47679",
+    "abstract": "Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using deep learning generally requires experts to annotate large numbers of images for each new application. Here we show that vision-language models can interpret written descriptions of environmental targets and supply the training labels of satellite image classifiers. We distil the interpretations of four vision-language models into lightweight classifiers and evaluate them against independent expert observations. Across seven selected applications, the classifiers achieve a mean area under the receiver operating characteristic curve of 0.84-0.86, compared with 0.86 when trained directly on expert labels. In a separate test specified before labelling, our approach outperforms four alternative methods on three of four targets. Our results suggest that knowledge expressed in natural language can reduce the need for expert annotation when developing new applications of satellite imagery.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7255371375",
+    "source": "OpenAlex",
+    "title": "Adapt Part of the Way: Class Text as a Prior for Few-Shot Self-Supervised Vision Models",
+    "authors": [
+      "Daniel Shalam",
+      "Simon Korman"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "arXiv",
+    "url": "https://doi.org/10.48550/arxiv.2612.48575",
+    "pdf_url": "https://arxiv.org/pdf/2612.48575",
+    "doi": "10.48550/arxiv.2612.48575",
+    "abstract": "Few-shot classification with vision-language models is dominated by jointly trained encoder pairs such as CLIP, whose shared space allows an image to be compared directly with text. Self-supervised vision encoders such as DINOv3 now give stronger visual representations than the CLIP image tower, but they have no text tower: they are adapted from the support images alone and ignore the class name, a prior about the class that does not depend on which, or how many, support images are available. We introduce TAP (Text-Anchored Partial transport), which supplies this prior to a self-supervised encoder using only few-shot supervision. TAP aligns the class-name embeddings of an independently pre-trained text encoder to the visual space with a closed-form orthogonal alignment estimated from the support prototypes, trains a lightweight residual map from support images onto their aligned class names, and applies the map only part of the way at inference: the query moves a fraction of the way toward the map's output while each class name moves the complementary fraction toward its support mean. Adapting part of the way is what makes the learned map useful. On ImageNet, its distribution-shifted variants and the standard 11-dataset few-shot benchmark, TAP outperforms a linear probe, by 10.0 points at 1 shot on ImageNet, with the largest gains in the low-shot regime and under distribution shift, with frozen encoders, a single short training run and no validation labels. Text-only encoders also supply this prior, which on ImageNet strengthens with their size, while text encoders trained with images, such as CLIP and SigLIP2, provide the strongest prior at low shot. Class names are thus a valuable source of accuracy, and TAP delivers it at negligible inference cost. Code is available at https://github.com/DanielShalam/TAP.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "https://openalex.org/W7212272739",
+    "source": "OpenAlex",
+    "title": "A knowledge-grounded and rule-constrained large language model for compliance-oriented decision support in whole-region comprehensive land consolidation",
+    "authors": [
+      "Xiaoqiang Zhang",
+      "Fu-Ming Xie",
+      "Yueming Hu",
+      "Hao Yang",
+      "Lu Wang",
+      "Yuejiao Ji",
+      "Qicai Xie"
+    ],
+    "published": "2026-12-30",
+    "updated": "2027-01-01",
+    "venue": "Array",
+    "url": "https://doi.org/10.1016/j.array.2026.101734",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S259000562601057X/pdf",
+    "doi": "10.1016/j.array.2026.101734",
+    "abstract": "Whole-Region Comprehensive Land Consolidation (WCLC) has emerged as a central spatial instrument for territorial pattern optimization, farmland preservation, and sustainable rural revitalization. However, building reliable decision-support systems for WCLC remains challenging due to the heterogeneity of multi-source geospatial, socio-economic, and regulatory data, as well as the susceptibility of general large language models (LLMs) to factual hallucinations and policy drift. To address these limitations, this study proposes a knowledge-grounded and rule-constrained multi-agent decision-support framework tailored for compliance-oriented spatial governance. The framework first establishes a county-level spatiotemporal data standardization pipeline and a hard-constrained knowledge distillation paradigm with immutable anchor locking, which are integrated with LoRA-based parameter-efficient fine-tuning to align foundation models with statutory land-governance logic. Building on this adapted backbone, a decoupled multi-agent reasoning architecture coordinates an Assessor Agent, an Agricultural Auditor (Sinong Agent), a Dual-Track Retrieval-Augmented Generation (RAG) and Web-Search Agent, a General Logic Monitor, and a priority-governed Synthesizer Agent under a dynamic \"Triple-Check\" supervision mechanism. To rigorously validate the framework, we conducted a comprehensive suite of empirical evaluations across county and township consolidation archives in Guangdong Province, encompassing baseline comparisons against foundational, RAG, and dense fine-tuned models, component-level ablation studies, statutory compliance and evidence-attribution audits, double-blind multidisciplinary expert evaluations, cross-regional generalization tests across pilot and non-pilot jurisdictions, and fine-grained sub-task analyses. Results confirm that the proposed architecture substantially improves policy compliance, factual traceability, reasoning interpretability, and cross-regional stability compared with monolithic alternatives, offering an auditable and scalable decision-support paradigm for modern territorial spatial governance.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Retrieval",
+      "Geospatial AI",
+      "Agriculture"
+    ],
+    "category": "Foundation Model",
+    "query": "\"earth observation\" pretraining"
+  },
+  {
     "id": "https://openalex.org/W7255241462",
     "source": "OpenAlex",
     "title": "Using Web-based cartographic resources for research-oriented learning activities in grade 8 geography",
@@ -6936,38 +7984,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial reasoning\""
-  },
-  {
-    "id": "https://openalex.org/W7255281226",
-    "source": "OpenAlex",
-    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-    "authors": [
-      "Di Yin",
-      "Junru Lu",
-      "Xinyi Dai",
-      "Lingfeng Qiao",
-      "Yunjia Xi",
-      "Qinglong Zhang",
-      "Yun Liu",
-      "Haoyu Cao",
-      "Zhijun Chen"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-31",
-    "venue": "arXiv",
-    "url": "https://openalex.org/W7255281226",
-    "pdf_url": "https://arxiv.org/pdf/2612.47699",
-    "doi": "",
-    "abstract": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These distinctions guide the choice of evaluation splits, the interpretation of redistribution terms and comparisons of training exposure across recordings and trajectories.",
-    "topics": [
-      "Foundation Models",
-      "Vision-Language",
-      "Segmentation",
-      "Geospatial AI",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "https://openalex.org/W7255032152",
@@ -7220,33 +8236,6 @@
     "query": "\"multimodal\" satellite"
   },
   {
-    "id": "2612.48975v1",
-    "source": "arXiv",
-    "title": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
-    "authors": [
-      "Hongyang Zhang",
-      "Hongrui Yin",
-      "Maonan Wang",
-      "Ziyi Wang",
-      "Man On Pun"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2612.48975v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.48975v1",
-    "doi": "",
-    "abstract": "Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL.",
-    "topics": [
-      "Foundation Models",
-      "Geo-localization",
-      "Retrieval",
-      "Remote Sensing"
-    ],
-    "category": "Foundation Model",
-    "query": "\"geo-localization\" satellite"
-  },
-  {
     "id": "10.1021/acsami.6c20872",
     "source": "Crossref",
     "title": "Unambiguous Proximity-Pressure Sensing via Magneto-Piezoelectric and Stress-Concentrated Mechanoluminescent Coupling",
@@ -7390,67 +8379,6 @@
     "query": "\"remote sensing\" pretraining"
   },
   {
-    "id": "2612.48898v1",
-    "source": "arXiv",
-    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-    "authors": [
-      "Noé Y. Flandre",
-      "Ananthu Aniraj",
-      "Roberto Interdonato",
-      "Hugo Riffaud de Turckheim",
-      "Sara Beery",
-      "Sylvain Lobry",
-      "Diego Marcos"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2612.48898v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.48898v1",
-    "doi": "",
-    "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.",
-    "topics": [
-      "Vision-Language",
-      "Remote Sensing",
-      "Geospatial AI",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Foundation Model",
-    "query": "\"vision-language\" \"remote sensing\""
-  },
-  {
-    "id": "2612.47857v1",
-    "source": "arXiv",
-    "title": "Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface",
-    "authors": [
-      "Fang Xu",
-      "Ao Sun",
-      "Zhiang Xu",
-      "Huijin Fu",
-      "Ming Wang",
-      "Gui-Song Xia"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2612.47857v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.47857v1",
-    "doi": "",
-    "abstract": "Understanding the Moon's surface from remote sensing data is crucial for the rapidly evolving field of lunar exploration. In this work, we move toward a versatile foundation model for lunar remote sensing data analysis. The lunar surface is characterized by homogeneous textures with sparsely distributed geological structures. Meanwhile, these structures (particularly impact craters), whose actual sizes span multiple orders of magnitude, can appear morphologically similar across multi-resolution remote sensing data, posing challenges for learning geologically informative representations. To this end, we strengthen the bridge between multi-source remote sensing data and diverse lunar interpretation tasks with three key components: (1) Moonward-Pretrain, a large-scale lunar remote sensing pretraining dataset. It comprises approximately 3.29 million samples curated from optical imagery, topographic elevation data, and radar backscatter measurements, spanning sub-meter to hundred-meter resolutions. (2) Moonward-FM, a versatile foundation model capable of yielding representations that better characterize lunar landforms. It explicitly incorporates spatial resolution as metadata to condition visual encoding, and is pretrained with a geology-aware masking strategy. This strategy leverages sparse geological structures as both contextual cues and reconstruction targets to mitigate reconstruction bias toward homogeneous textures. (3) Moonward-Bench, a comprehensive benchmark comprising 12 downstream datasets. It supports standardized evaluation of lunar foundation models across diverse sensors, spatial scales, prediction granularities, and interpretation objectives. Comparisons with representative terrestrial and planetary foundation models show that Moonward-FM achieves strong performance across diverse downstream tasks, providing versatile representations to support lunar science and engineering.",
-    "topics": [
-      "Foundation Models",
-      "Segmentation",
-      "Prediction",
-      "Remote Sensing",
-      "Geospatial AI",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing foundation model\""
-  },
-  {
     "id": "https://openalex.org/W7214076690",
     "source": "OpenAlex",
     "title": "Geometry-referenced 3D mapping of thermographic anomalies on bronze objects using thermography-oriented super-resolution",
@@ -7503,28 +8431,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"large multimodal model\" \"remote sensing\""
-  },
-  {
-    "id": "2612.47679v1",
-    "source": "arXiv",
-    "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
-    "authors": [
-      "Bertrand Rouet-Leduc",
-      "Claudia Hulbert"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2612.47679v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.47679v1",
-    "doi": "",
-    "abstract": "Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using deep learning generally requires experts to annotate large numbers of images for each new application. Here we show that vision-language models can interpret written descriptions of environmental targets and supply the training labels of satellite image classifiers. We distil the interpretations of four vision-language models into lightweight classifiers and evaluate them against independent expert observations. Across seven selected applications, the classifiers achieve a mean area under the receiver operating characteristic curve of 0.84-0.86, compared with 0.86 when trained directly on expert labels. In a separate test specified before labelling, our approach outperforms four alternative methods on three of four targets. Our results suggest that knowledge expressed in natural language can reduce the need for expert annotation when developing new applications of satellite imagery.",
-    "topics": [
-      "Vision-Language",
-      "Remote Sensing"
-    ],
-    "category": "Foundation Model",
-    "query": "\"satellite\" \"vision-language\""
   },
   {
     "id": "10.20944/preprints202612.3312.v1",
@@ -8890,6 +9796,36 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial foundation model\""
+  },
+  {
+    "id": "https://openalex.org/W7255055163",
+    "source": "OpenAlex",
+    "title": "On terrain-conditioned self-supervised learning for concealed geochemical anomaly mapping in covered terrain",
+    "authors": [
+      "Bo Zhao",
+      "Gang Wang",
+      "Junyuan Shi",
+      "Liang Shao",
+      "Huiyu Zhou",
+      "Yifei Meng",
+      "Zhaodi Guo",
+      "Hou Hongxing",
+      "Dehui Zhang"
+    ],
+    "published": "2026-12-29",
+    "updated": "2027-01-01",
+    "venue": "Ore Geology Reviews",
+    "url": "https://doi.org/10.1016/j.oregeorev.2026.107785",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0169136826006864/pdf",
+    "doi": "10.1016/j.oregeorev.2026.107785",
+    "abstract": "We combine terrain-conditioned self-supervised reconstruction and element-wise residual error analysis for geochemical anomaly mapping in the covered terrain. A variational U-Net jointly reconstructs W, Sn, Bi, Mo, Cu, Pb, Zn and Ag, with terrain conditioning (T), a multi-directional feature scanning module (A), and the deformable multi-scaled regularization (R). T is used to scale the reconstructed values in the loss, A processes the features along eight directions, and R constrains the decoder responses across different observing scales. For each element, the absolute residual percentile maps are averaged over three training runs. Principal component analysis and varimax rotation of the obtained maps produce two residual factors whose anomalous regions are then merged. At Weilasituo, Northeastern China, the combined factor map selects 9.91% of the local gridded field as anomalies and reaches all 19 known occurrences within 500 m. At the same place and distance, the eight-element mean-residual-error map reaches 14. At 10% selected area and 500 m, the three-run factor ensembles reach 19 occurrences with all three modules enabled and 15 each for the all-disabled variational model and the plain/baseline U-Net. The four-element ablation reaches 10 with automatic factor selection and 14 with two factors. Factor mapping on the eight inputs reaches 14–15 at the same area and distance. The concentration-area fractal results also reach 19 within 500 m and select 73.03% of the local grid as anomalies. Besides, 2 boreholes intersect Tin-mineralized bedrock beneath 44.4 and 62.50 m of unconsolidated cover, with both collars inside our combined factor map",
+    "topics": [
+      "Foundation Models",
+      "Segmentation",
+      "Geospatial AI"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" \"masked autoencoder\""
   },
   {
     "id": "https://openalex.org/W7255036554",
@@ -115788,31 +116724,6 @@
     "query": "\"ground to satellite\" image"
   },
   {
-    "id": "10.26599/htrd.2026.9480122",
-    "source": "Crossref",
-    "title": "Autonomous Collision Avoidance for eVTOL in Air-Ground Coordination Based on Rule-Constrained Dynamic Velocity Obstacle",
-    "authors": [
-      "Yuetan Zhang",
-      "Honghai Zhang",
-      "Wei Pan",
-      "Yulin Yuan"
-    ],
-    "published": "2026-11-10",
-    "updated": "2026-11-10",
-    "venue": "Journal of Highway and Transportation Research and Development (English Edition)",
-    "url": "https://doi.org/10.26599/htrd.2026.9480122",
-    "pdf_url": "",
-    "doi": "10.26599/htrd.2026.9480122",
-    "abstract": "Abstract Autonomous collision avoidance for electric vertical takeoff and landing (eVTOL) aircraft in structured urban low-altitude airspace must satisfy both physical collision-prevention requirements and operational rules. This study proposes a rule-constrained dynamic velocity vector optimization (RC-DVVO) framework. First, urban low-altitude operational rules, including no-fly zones, flight corridors, altitude layers, and speed limits, are decomposed and mapped into a time-varying rule-feasible domain in velocity space. Second, this domain and the kinematically executable domain are incorporated into a three-dimensional dynamic velocity obstacle model, with collision probability and time to collision used to construct a risk term. Neighboring aircraft intentions and ground-recommended velocities are then integrated into a multi-objective cooperative optimization model, which is solved in real time using rule-based pruning, risk prediction, and local continuous optimization. Simulations of multiple crossing conflicts in an urban canyon show that RC-DVVO achieves a collision-avoidance success rate of 99%, a rule-violation rate of 0.8%, a mean curvature of 0.0132 rad/m, and a mean decision time of 12.3 ms. Compared with classical DVVO, the success rate increases by 5 percentage points, the rule-violation rate decreases by 88.9%, and the mean curvature decreases by 28.6%, while the decision time meets the requirements of 20 Hz control. These results indicate that the method enables safe and smooth autonomous eVTOL collision avoidance within modeled compliance boundaries and provides a basis for incorporating computable rules into collision-avoidance decisions in low-altitude intelligent networks.",
-    "topics": [
-      "Prediction",
-      "Geospatial AI",
-      "Urban"
-    ],
-    "category": "Downstream Task",
-    "query": "\"ground to satellite\" image"
-  },
-  {
     "id": "10.3390/s26227109",
     "source": "Crossref",
     "title": "AsymLoc: Asymmetric Point Supervision for Cross-Dataset Zero-Shot 3D Anomaly Localization",
@@ -137011,34 +137922,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"foundation model\" urban"
-  },
-  {
-    "id": "https://openalex.org/W7224163028",
-    "source": "OpenAlex",
-    "title": "Towards Noisy-Reference Paragraph Change Captioning: A Weakly Supervised Detection-Guided Historical-Cascaded Network for Remote-Sensing Images",
-    "authors": [
-      "Qingming Chen",
-      "Lvhao Chen",
-      "Yaoliang Chen",
-      "Zhijian Xie",
-      "Keyan Fang",
-      "Kunping Yang"
-    ],
-    "published": "2026-10-29",
-    "updated": "2026-10-30",
-    "venue": "Remote Sensing",
-    "url": "https://doi.org/10.3390/rs18213732",
-    "pdf_url": "",
-    "doi": "10.3390/rs18213732",
-    "abstract": "Remote-sensing image change captioning (RSICC) generally assumes correctly paired bitemporal images and focuses on isolated sentence descriptions, limiting applicability to archives where the correct temporal counterpart may be unknown. We introduce the Noisy-Reference Paragraph-Level Change-Captioning (NRP-CC) task, which requires retrieving the post-change observation from a noisy candidate pool before generating a coherent multi-statement paragraph. We construct the SECOND-ParCap dataset with image-level semantic annotations and paragraph-level change descriptions, and propose a Weakly Supervised Detection-Guided Historical-Cascaded Network (WSDHC-Net). WSDHC-Net leverages Dual Similarity Matching (DS-Matching) for retrieval from noisy candidate pools and employs weakly supervised detection to mine semantic cues for the Historical-Cascaded Paragraph Refinement Change-Captioning (HCPR-CC) module, which generates multi-statement paragraphs describing scene changes. We further introduce SA-ROUGE to evaluate sentence-level correspondence across the generated statements. On SECOND-ParCap, WSDHC-Net achieves Acc@1 scores of 99.53%, 99.29%, and 98.52% under appearance-hard retrieval with 5, 10, and 20 candidates, respectively. In a separate captioning benchmark using identical frozen retrieved inputs across all compared methods, WSDHC-Net attains ROUGE-L and SA-ROUGE scores of 0.5017 and 0.5016, respectively, under reference-assisted sentence-level evaluation; the corresponding paragraph-level scores are 0.2749 and 1.9305. These results support the feasibility of integrating temporal-correspondence retrieval with paragraph-level change description in NRP-CC.",
-    "topics": [
-      "Vision-Language",
-      "Retrieval",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Benchmark",
-    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "https://openalex.org/W7224132634",
@@ -212642,33 +213525,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial foundation model\""
-  },
-  {
-    "id": "https://openalex.org/W7213241347",
-    "source": "OpenAlex",
-    "title": "A Domain-Specific Memory Bank-Enhanced Framework for Remote Sensing Image Captioning",
-    "authors": [
-      "Dongdong Bu",
-      "Lei Liu",
-      "Zhuli Xie",
-      "Gang Wan"
-    ],
-    "published": "2026-09-15",
-    "updated": "2026-09-16",
-    "venue": "Preprints.org",
-    "url": "https://doi.org/10.20944/preprints202609.1269.v1",
-    "pdf_url": "",
-    "doi": "10.20944/preprints202609.1269.v1",
-    "abstract": "Remote sensing image captioning enables automated interpretation of remote sensing data for applications such as environmental monitoring and urban planning. However, general-purpose multimodal models exhibit suboptimal adaptability on remote sensing imagery due to domain discrepancies in data distribution, resolution, and rotation invariance. We propose a domain-specific memory bank-enhanced framework for remote sensing image caption, built upon the lightweight EVCap architecture with three core innovations: (1) a remote sensing specific visual memory bank providing domain-representative visual-semantic alignment; (2) a staged transfer training strategy that leverages pre-trained knowledge while mitigating overfitting from limited remote sensing data; and (3) a K-means clustering-based few-shot memory bank that preserves performance while reducing memory footprint for resource-constrained deployment. Extensive experiments on NWPU, RSICD, and Sydney datasets demonstrate substantial improvements over baselines. Specifically, CIDEr increases by 3.3% on RSICD (0.2735 to 0.2825) and 11.7% on Sydney (0.1422 to 0.1589). The proposed method also achieves competitive performance against state-of-the-art methods while maintaining favorable computational efficiency.",
-    "topics": [
-      "Vision-Language",
-      "Remote Sensing",
-      "Urban",
-      "Ecology",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "https://openalex.org/W7213340734",
@@ -323064,32 +323920,6 @@
     "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
-    "id": "10.1109/jiot.2026.3686418",
-    "source": "Crossref",
-    "title": "Multiscale Spatial–Temporal Representation Learning for mmWave Radar 3-D Human Pose Estimation",
-    "authors": [
-      "Yaxin Li",
-      "Jun Wang",
-      "Changshun Yuan",
-      "Xiaoming Yuan",
-      "Yuquan Luo",
-      "Song Liang"
-    ],
-    "published": "2026-07-15",
-    "updated": "2026-04-22",
-    "venue": "IEEE Internet of Things Journal",
-    "url": "https://doi.org/10.1109/jiot.2026.3686418",
-    "pdf_url": "",
-    "doi": "10.1109/jiot.2026.3686418",
-    "abstract": "",
-    "topics": [
-      "Foundation Models",
-      "Geospatial AI"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" \"self-supervised learning\""
-  },
-  {
     "id": "https://openalex.org/W7169682357",
     "source": "OpenAlex",
     "title": "ScaleFusion: hierarchical feature aggregation for unified multiscale object detection",
@@ -359372,35 +360202,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"geospatial foundation model\""
-  },
-  {
-    "id": "2606.27410v1",
-    "source": "arXiv",
-    "title": "DFM: Difference Feature Modeling with Text-Guided Gated Contrastive Loss for Remote Sensing Image Change Captioning",
-    "authors": [
-      "Yelin Wang",
-      "Zijia Song",
-      "Chuanguang Yang",
-      "Miaoyu Wang",
-      "Zhulin An",
-      "Libo Huang",
-      "Yongjun Xu"
-    ],
-    "published": "2026-06-25",
-    "updated": "2026-06-25",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2606.27410v1",
-    "pdf_url": "https://arxiv.org/pdf/2606.27410v1",
-    "doi": "",
-    "abstract": "The primary goal of Remote Sensing Image Change Captioning (RSICC) is to automatically generate descriptions of changes between remote sensing images captured at different time points. Existing models still rely on a single autoregressive generation paradigm, which tends to prioritize learning easily generated vocabulary over capturing discriminative differences between images. To address this, we reframe the training paradigm and propose a novel Difference Feature Modeling (DFM) framework. Specifically, we introduce a Text-guided Gated Contrastive Loss (TGCL) to guide the vision encoder to extract critical features from a text-modal perspective. Additionally, we incorporate a pre-trained Change Detection model to transfer stable change detection knowledge. In order to further enhance the representation, we design a Joint Feature Modeling (JFM) module to achieve the fusion of multi-scale difference representations, thereby capturing comprehensive spatiotemporal variations between multi-temporal images. Extensive experiments on multiple datasets demonstrate the effectiveness of our approach.",
-    "topics": [
-      "Vision-Language",
-      "Segmentation",
-      "Remote Sensing",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" \"representation learning\""
   },
   {
     "id": "10.3390/make8070175",
@@ -429016,37 +429817,6 @@
     ],
     "category": "Downstream Task",
     "query": "\"image retrieval\" satellite"
-  },
-  {
-    "id": "2605.15024v1",
-    "source": "arXiv",
-    "title": "HiSem: Hierarchical Semantic Disentangling for Remote Sensing Image Change Captioning",
-    "authors": [
-      "Man Wang",
-      "Chenyang Liu",
-      "Wenjun Li",
-      "Feng Ni",
-      "Bing Jia",
-      "Baoqi Huang",
-      "Riting Xia",
-      "Zhenwei Shi"
-    ],
-    "published": "2026-05-14",
-    "updated": "2026-05-14",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2605.15024v1",
-    "pdf_url": "https://arxiv.org/pdf/2605.15024v1",
-    "doi": "",
-    "abstract": "Remote sensing image change captioning (RSICC) aims to achieve high-level semantic understanding of genuine changes occurring between bi-temporal images. Despite notable progress, existing methods are fundamentally limited by a shared modeling assumption: changed and unchanged image pairs, which have intrinsically different semantic granularities, are processed under a unified modeling strategy. This modeling inconsistency leads to semantic entanglement between coarse-grained change existence judgment and fine-grained semantic understanding.To address the above limitation, we propose a novel hierarchical semantic disentangling network (HiSem) that explicitly disentangles semantic representations of different granularities. Specifically, we first introduce the Bidirectional Differential Attention Modulation (BDAM) module that leverages discrepancy-aware attention to enhance cross-temporal interactions, thereby amplifying true change signals while suppressing irrelevant variations. Building upon this, we design a Hierarchical Adaptive Semantic Disentanglement (HASD) module that performs adaptive routing at two hierarchical levels: a coarse-grained image-level routing mechanism distinguishes changed and unchanged image pairs, while a fine-grained token-level Mixture-of-Experts (MoE) block models diverse and heterogeneous change semantics for changed samples. Extensive experiments on two benchmark datasets demonstrate that HiSem outperfoms previous methods, achieving a significant improvement of +7.52\\% BLEU-4 on the WHU-CDC dataset. More importantly, our approach provides a structured perspective for RSICC by explicitly aligning model design with the intrinsic semantic heterogeneity of bi-temporal scenes. The code will be available at https://github.com/Man-Wang-star/HiSem",
-    "topics": [
-      "Vision-Language",
-      "Segmentation",
-      "Remote Sensing",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Benchmark",
-    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "10.3390/rs18101577",
@@ -500681,43 +501451,6 @@
     "query": "\"remote sensing foundation model\""
   },
   {
-    "id": "2601.00998v1",
-    "source": "arXiv",
-    "title": "DVGBench: Implicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models",
-    "authors": [
-      "Yue Zhou",
-      "Jue Chen",
-      "Zilun Zhang",
-      "Penghui Huang",
-      "Ran Ding",
-      "Zhentao Zou",
-      "PengFei Gao",
-      "Yuchen Wei",
-      "Ke Li",
-      "Xue Yang",
-      "Xue Jiang",
-      "Hongxin Yang",
-      "Jonathan Li"
-    ],
-    "published": "2026-01-02",
-    "updated": "2026-01-02",
-    "venue": "arXiv",
-    "url": "http://arxiv.org/abs/2601.00998v1",
-    "pdf_url": "https://arxiv.org/pdf/2601.00998v1",
-    "doi": "",
-    "abstract": "Remote sensing (RS) large vision-language models (LVLMs) have shown strong promise across visual grounding (VG) tasks. However, existing RS VG datasets predominantly rely on explicit referring expressions-such as relative position, relative size, and color cues-thereby constraining performance on implicit VG tasks that require scenario-specific domain knowledge. This article introduces DVGBench, a high-quality implicit VG benchmark for drones, covering six major application scenarios: traffic, disaster, security, sport, social activity, and productive activity. Each object provides both explicit and implicit queries. Based on the dataset, we design DroneVG-R1, an LVLM that integrates the novel Implicit-to-Explicit Chain-of-Thought (I2E-CoT) within a reinforcement learning paradigm. This enables the model to take advantage of scene-specific expertise, converting implicit references into explicit ones and thus reducing grounding difficulty. Finally, an evaluation of mainstream models on both explicit and implicit VG tasks reveals substantial limitations in their reasoning capabilities. These findings provide actionable insights for advancing the reasoning capacity of LVLMs for drone-based agents. The code and datasets will be released at https://github.com/zytx121/DVGBench",
-    "topics": [
-      "Vision-Language",
-      "Remote Sensing",
-      "Urban",
-      "Disaster",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Foundation Model",
-    "query": "\"vision-language\" \"remote sensing\""
-  },
-  {
     "id": "https://openalex.org/W7172021195",
     "source": "OpenAlex",
     "title": "Physics-Informed Deep Learning for Wildfire Spread Simulation Using Geospatial Foundation Models",
@@ -501104,6 +501837,34 @@
     "query": "\"remote sensing\" visual question answering"
   },
   {
+    "id": "2d99d234f17d01f5ffe931def897dcba29ae21e7",
+    "source": "Semantic Scholar",
+    "title": "Towards Noisy-Reference Paragraph Change Captioning: A Weakly Supervised Detection-Guided Historical-Cascaded Network for Remote-Sensing Images",
+    "authors": [
+      "Qing-Ming Chen",
+      "Lvhao Chen",
+      "Yao-Liang Chen",
+      "Zhi-Jian Xie",
+      "Ke-Yan Fang",
+      "Kun-Ping Yang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/2d99d234f17d01f5ffe931def897dcba29ae21e7",
+    "pdf_url": "https://doi.org/10.3390/rs18213732",
+    "doi": "10.3390/rs18213732",
+    "abstract": "Remote-sensing image change captioning (RSICC) generally assumes correctly paired bitemporal images and focuses on isolated sentence descriptions, limiting applicability to archives where the correct temporal counterpart may be unknown. We introduce the Noisy-Reference Paragraph-Level Change-Captioning (NRP-CC) task, which requires retrieving the post-change observation from a noisy candidate pool before generating a coherent multi-statement paragraph. We construct the SECOND-ParCap dataset with image-level semantic annotations and paragraph-level change descriptions, and propose a Weakly Supervised Detection-Guided Historical-Cascaded Network (WSDHC-Net). WSDHC-Net leverages Dual Similarity Matching (DS-Matching) for retrieval from noisy candidate pools and employs weakly supervised detection to mine semantic cues for the Historical-Cascaded Paragraph Refinement Change-Captioning (HCPR-CC) module, which generates multi-statement paragraphs describing scene changes. We further introduce SA-ROUGE to evaluate sentence-level correspondence across the generated statements. On SECOND-ParCap, WSDHC-Net achieves Acc@1 scores of 99.53%, 99.29%, and 98.52% under appearance-hard retrieval with 5, 10, and 20 candidates, respectively. In a separate captioning benchmark using identical frozen retrieved inputs across all compared methods, WSDHC-Net attains ROUGE-L and SA-ROUGE scores of 0.5017 and 0.5016, respectively, under reference-assisted sentence-level evaluation; the corresponding paragraph-level scores are 0.2749 and 1.9305. These results support the feasibility of integrating temporal-correspondence retrieval with paragraph-level change description in NRP-CC.",
+    "topics": [
+      "Vision-Language",
+      "Retrieval",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "8ac186264231f4bbfafdc7e0ed17efe5981403e1",
     "source": "Semantic Scholar",
     "title": "Towards Discriminative and Consistent Cross-Modal Alignment for Remote Sensing Image–Text Retrieval",
@@ -501386,6 +502147,35 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "4efd94c2f50e0b40ee61bb76d3863fcd33b2f72d",
+    "source": "Semantic Scholar",
+    "title": "Spatial-Semantic Alignment and Change-Aware Network for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Zhi-Gang Yang",
+      "Hui-Guang Yao",
+      "Jun-Zheng Wu",
+      "Lin Tian",
+      "W. Ni",
+      "Qiang Li",
+      "Qi Wang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/4efd94c2f50e0b40ee61bb76d3863fcd33b2f72d",
+    "pdf_url": "",
+    "doi": "10.1109/TGRS.2026.3690564",
+    "abstract": "Remote sensing image change captioning aims to generate natural language descriptions of dynamic changes between bitemporal images. This task faces challenges of aligning high-level semantics with sparse change regions and modeling long-range dependencies in diverse change patterns. To alleviate these limitations, we propose the spatial-semantic alignment and change-aware network, dubbed SACNet. It introduces a semantic-spatial collaborative encoding module synergizing a CNN-based spatial encoder with a CLIP-based semantic encoder, using precise spatial cues to refine global semantic features. A change-driven adaptive feature calibration module emphasizes discriminative change signals via intertemporal feature dissimilarity modeling, suppressing background noise and highlighting key changes. In addition, a multipath state space model (SSM)-guided spatial representation module is designed to capture diverse complex spatial change topologies. Extensive experiments on the LEVIR-CC and WHU-CDC datasets demonstrate that SACNet achieves state-of-the-art performance, generating both high-precision textual descriptions and approximate change masks. Code will be available at https://github.com/CVer-Yang/SACNet",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "5fab6235edef943144ec535fe82a194e6bf59685",
     "source": "Semantic Scholar",
     "title": "Spatial-Frequency Contrastive Learning for Self-Supervised Semantic Segmentation of Remote Sensing Images",
@@ -501621,6 +502411,36 @@
     "query": "\"place recognition\" satellite"
   },
   {
+    "id": "09ec240f2cb59375290709ac251f311a38c1ea29",
+    "source": "Semantic Scholar",
+    "title": "SCNet: Lightweight Spatial–Channel Attention Network for Remote Sensing Change Captioning",
+    "authors": [
+      "Dong-Wei Sun",
+      "Yuduo Wang",
+      "Jing Yao",
+      "Wei-Kang Yu",
+      "Xiang-Yong Cao",
+      "Pedram Ghamisi"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/09ec240f2cb59375290709ac251f311a38c1ea29",
+    "pdf_url": "",
+    "doi": "10.1109/TGRS.2026.3665436",
+    "abstract": "Change captioning has become essential for accurately describing changes in multitemporal remote sensing data, providing an intuitive way to monitor Earth’s dynamics through natural language. However, existing change captioning methods face two key challenges. First, the use of multistage feature fusion strategies aims to achieve better change detection results by combining information from multiple stages. This approach leads to high computational demands, as it requires intensive processing across different feature levels. Second, previous methods mainly focus on feature extraction and fusion along the image spatial dimensions, overlooking the importance of channel-wise information. This leads to insufficient semantic extraction, resulting in inadequate detail in object descriptions and limiting the ability to fully capture the changes. To solve these challenges, we propose a spatial–channel attention encoder (SCE) based on the transformer model for remote sensing change captioning, which is named SCNet. In particular, SCNet integrates an SCE, a difference-guided fusion module, and a caption decoder. Compared to typical models that require multistage fusion in the transformer encoder and fusion module. By jointly modeling spatial and channel information in SCE, our approach significantly enhances the model’s ability to extract semantic information from objects in multitemporal remote sensing images. Extensive experiments validate the effectiveness of SCNet, achieving CIDEr scores of 140.23% on the LEVIR-CC dataset and 97.74% on the DUBAI-CC dataset, surpassing current state-of-the-art (SOTA) methods. The code and pretrained models will be available at SCNet",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "2dc9dda0ae3cc7153d2aae66db976e5c45f983e5",
     "source": "Semantic Scholar",
     "title": "S2EDL: Selective Semantic Efficient Distillation Learning for Large-Scale Remote Sensing Representation",
@@ -501780,7 +502600,7 @@
     "updated": "",
     "venue": "Remote Sensing",
     "url": "https://www.semanticscholar.org/paper/1e1786f38b4744473c1a79dc455f6c5da5c56b2b",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.3390/rs18060846",
     "doi": "10.3390/rs18060846",
     "abstract": "Effective interpretation of coherent and usable information from aerial images (e.g., satellite imagery or high-altitude drone photography) can greatly reduce human effort in many situations, both natural (e.g., earthquakes, forest fires, tsunamis) and man-made (e.g., highway pile-ups, traffic congestion), particularly in disaster management. This research proposes a novel encoder–decoder framework for captioning of remote sensing images that integrates self-supervised DINOv3 visual features with a hybrid Transformer–LSTM decoder. Unlike existing approaches that rely on supervised CNN-based encoders (e.g., ResNet, VGG), the proposed method leverages DINOv3’s self-supervised learning capabilities to extract dense, semantically rich features from aerial images without requiring domain-specific labeled pretraining. The proposed hybrid decoder combines Transformer layers for global context modeling with LSTM layers for sequential caption generation, producing coherent and context-aware descriptions. Feature extraction is performed using the DINOv3 model, which employs the gram-anchoring technique to stabilize dense feature maps. Captions are generated through a hybrid of Transformer with Long Short-Term Memory (LSTM) layers, which adds contextual meaning to captions through sequential hidden layer modeling with gated memory. The model is first evaluated on two traditional remote sensing image captioning datasets: RSICD and UCM-Captions. Multiple evaluation metrics like Bilingual Evaluation Understudy (BLEU), Consensus-based Image Description Evaluation (CIDEr), Recall-Oriented Understudy for Gisting Evaluation (ROUGE-L), and Metric for Evaluation of Translation with Explicit Ordering (METEOR), are used to quantify the performance and robustness of the proposed DINOv3 hybrid model. The proposed model outperforms conventional Convolutional Neural Network (CNN) and Vision Transformers (ViT)-based models by approximately 9–12% across most evaluation metrics. Attention heatmaps are also employed to qualitatively validate the proposed model when identifying and describing key spatial elements. In addition, the proposed model is evaluated on advanced remote sensing datasets, including RSITMD, DisasterM3, and GeoChat. The results demonstrate that self-supervised vision transformers are robust encoders for multi-modal understanding in remote sensing image analysis and captioning.",
     "topics": [
@@ -501792,7 +502612,7 @@
       "Data"
     ],
     "category": "Foundation Model",
-    "query": "\"remote sensing\" \"self-supervised learning\""
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "2760dcb73fbe1636b977d71dc322639ff0f6db55",
@@ -501987,6 +502807,32 @@
     "query": "\"large vision model\" \"remote sensing\""
   },
   {
+    "id": "a142b121f92a3fa2535549636967255d58147f98",
+    "source": "Semantic Scholar",
+    "title": "RMNet: Dual-Dimensional Difference Recalibration-Guided CNN-VMamba Synergistic Network for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Xin-Tong Cao",
+      "Wen-Qian Dong",
+      "Jiahui Qu",
+      "Yun-Song Li"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/a142b121f92a3fa2535549636967255d58147f98",
+    "pdf_url": "",
+    "doi": "10.1109/TGRS.2026.3658213",
+    "abstract": "Global surface changes are increasingly monitored using multitemporal remote sensing (RS) technologies. As an emerging technology, change captioning (CC) can organically integrate the location information of changed regions with the semantic analysis of regional attributes to generate natural language descriptions of changes, providing critical support for the intuitive interpretation of RS monitoring results. However, the existing methods have two key limitations: first, single-stream CNNs fail to extract spatiotemporal information sufficiently, which leads to the easy omission of subtle changes, while single-stream transformers suffer from relatively high parameter counts; second, using pixel-level difference information directly causes the model to focus on pseudo-changes induced by illumination or noise, reducing the accuracy of real change characterization and subsequent description. To address these issues, this article proposes recalibration-guided CNN-VMamba synergistic network (RMNet), which is a dual-dimensional difference recalibration ( $\\text {D}^{3}\\text {R}$ )-guided CNN-VMamba synergistic network, with two core innovations: 1) a dual-stream architecture adopted that combines the strong local feature extraction capability of CNNs with the powerful global context modeling ability of VMamba, further enhanced by a channelwise spatial window attention mechanism; and 2) a $\\text {D}^{3}\\text {R}$ mechanism that optimizes features by highlighting core changes and suppressing pseudo-changes through dimension-specific enhancement strategies. Extensive experiments on the LEVIR-CC dataset demonstrate significant performance improvements across all evaluation metrics, validating the effectiveness of RMNet in overcoming current limitations in RS CC tasks. The code is available at https://github.com/Jiahuiqu/RMNet",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "9edd0977bb1f93c3e9eaaa96bab7f3c3e8c71533",
     "source": "Semantic Scholar",
     "title": "Quantile Transfer for Reliable Operating Point Selection in Visual Place Recognition",
@@ -502039,6 +502885,34 @@
     ],
     "category": "Foundation Model",
     "query": "\"vision-language\" geospatial"
+  },
+  {
+    "id": "1ecbb9175b559b31a237c96d42c1efe63dc4a1ed",
+    "source": "Semantic Scholar",
+    "title": "Prototype-Based Meta-Prompt Tuning: Toward Rehearsal-Free Few-Shot Class-Incremental Learning for Multimodal Remote Sensing Image",
+    "authors": [
+      "Yuan-Bo Yang",
+      "Jiahui Qu",
+      "Wen-Qian Dong",
+      "Ling Huang",
+      "Yun-Song Li"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Image Processing",
+    "url": "https://www.semanticscholar.org/paper/1ecbb9175b559b31a237c96d42c1efe63dc4a1ed",
+    "pdf_url": "",
+    "doi": "10.1109/TIP.2025.3650395",
+    "abstract": "Recent research on the joint classification of multimodal remote sensing data has achieved outstanding performance in tasks within predefined label spaces. However, surface conditions are dynamic and change over time, resulting in variations in land cover classes collected from the same region at different time points. As a result, when new classes are discovered, the previous works must use a combination of old and new class data to retrain the model, which incurs high computational costs and raises concerns about data privacy. In this work, we propose the prototype-based meta-prompt tuning (PMPT) framework, which fine-tunes only a few session-relevant visual prompts to adapt to incremental classes, while simultaneously learning prototype embeddings for each class to preserve historical knowledge. Specifically, the PMPT consists of a meta-learning-based feature representation backbone and an incrementally updated nearest-class-mean (NCM) classifier. The backbone is trained on base class data to learn shared and stable global knowledge, then frozen, with only the prompts fine-tuned to extract sessions-specific local knowledge from incremental sessions. The NCM classifier is a globally shared classifier that measures the similarity between test samples and prototypes, effectively alleviating the issues of knowledge forgetting and overfitting. Additionally, we propose an incremental prototype contrastive loss to reduce semantic drift and prototype overlap in the embedding space. During the testing phase, the PMPT reproduces the complete embedding function by matching samples, class prototypes, and visual prompts, thereby enabling accurate classification of unknown samples. The method has been tested on widely used multimodal remote sensing datasets, demonstrating the effectiveness of the proposed PMPT in addressing the dilemma of stability-plasticity with limited incremental samples. The code is available at https://github.com/Jiahuiqu/PMPT",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Urban",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" \"representation learning\""
   },
   {
     "id": "3826b7afb437412c18057880a8ac8ef688bdb24b",
@@ -502452,28 +503326,6 @@
     ],
     "category": "Benchmark",
     "query": "\"place recognition\" satellite"
-  },
-  {
-    "id": "f553c4a9c37262826b0c7700b0958f7b90f8f702",
-    "source": "Semantic Scholar",
-    "title": "NGPS: GPS-Denied Aerial Geo-Localization and 2.5D Reconstruction via Deep Satellite Image Matching and Multi-Rate Sensor Fusion",
-    "authors": [
-      "Sanket Sharma"
-    ],
-    "published": "2026-01-01",
-    "updated": "",
-    "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
-    "url": "https://www.semanticscholar.org/paper/f553c4a9c37262826b0c7700b0958f7b90f8f702",
-    "pdf_url": "https://arxiv.org/pdf/2607.18936",
-    "doi": "10.1109/IROS61738.2026.11776216",
-    "abstract": "We present NGPS (Next-Generation Positioning System), a visual geo-localization framework for high-altitude UAVs that provides GPS-free absolute positioning by matching down-facing images to georeferenced satellite imagery with deep features. The system combines (1) adaptive confidence-weighted UKF fusion, where NGPS covariance is modulated by RANSAC inlier ratio, reprojection error, and match confidence; (2) velocity-predictive kernel extraction, using VIO velocity to predict the satellite search region; and (3) an asynchronous multi-rate temporal priority queue that interleaves absolute position (1–2 Hz), VIO (10–20 Hz), and IMU (100–200 Hz) updates in chronological order. Globally optimized poses from VINS pose-graph optimization, anchored by NGPS corrections, further enable real-time 2.5D georeferenced orthomosaic reconstruction. On five flight sequences (60–150 m AGL), NGPS achieves 2.94 m position RMSE, with worst-case ATE 6.04 m at 150 m AGL and 2 m/s, yielding a 3.5× improvement over standalone monocular VIO. The system runs in real time on an NVIDIA Jetson Orin NX. Code will be open-sourced upon acceptance.",
-    "topics": [
-      "Geo-localization",
-      "Remote Sensing",
-      "Urban"
-    ],
-    "category": "Downstream Task",
-    "query": "\"geo-localization\" satellite"
   },
   {
     "id": "8548d256270e77cfa1b30421d11f5f50d8f28ff4",
@@ -502935,6 +503787,34 @@
     "query": "\"cross-view matching\" satellite"
   },
   {
+    "id": "caa8662bc2d8546ec011933a94904f4e918cca50",
+    "source": "Semantic Scholar",
+    "title": "Learning to Change by Critique and Correction: A Synergistic Framework for Remote Sensing Change Detection and Captioning",
+    "authors": [
+      "Hua-Feng Li",
+      "Ya-Min Zhang",
+      "Yun-Bin Tu",
+      "Ya-Fei Zhang",
+      "Wen Wang",
+      "Liang Li"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Image Processing",
+    "url": "https://www.semanticscholar.org/paper/caa8662bc2d8546ec011933a94904f4e918cca50",
+    "pdf_url": "",
+    "doi": "10.1109/TIP.2026.3713472",
+    "abstract": "Change Detection (CD) and Change Captioning (CC) are two core tasks for understanding land-cover evolution in remote sensing imagery. Existing approaches have explored CD–CC joint modeling through shared representations, task-specific decoding, feature interaction, and semantic guidance. However, the lack of explicit cross-task feedback mechanisms often leads to mutual interference, making it difficult to achieve both accurate detection and expressive descriptions. To address this issue, we propose the Learning to Change by Critique and Correction (LCCC) framework, which reformulates CD and CC as a critique–correction closed-loop process. In LCCC, CD and CC no longer passively share features but interact through bidirectional critique and correction: the CD task provides explicit spatial constraints for CC, and CC, in turn, supervises CD via a Text-Guided Critique Attention (TGCA) mechanism, establishing a synergistic relationship where both tasks act as critics and correctors. Furthermore, we design a Reciprocal Suppression and Enhancement (RSE) module to purify cross-task representations and propose a Key Complementary Feature Fusion (KCFF) mechanism to bridge the gap between high-level semantics and low-level visual features, ensuring a balance between task specialization and cross-task enhancement. Extensive experiments demonstrate that LCCC significantly outperforms existing methods in both detection accuracy and description quality, validating the effectiveness and generality of the proposed critique–correction paradigm for synergistic multi-task modeling. The code of the proposed method is available at https://github.com/Throb16/Lccc",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Geospatial AI"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "5c52f03837727a1f3f8ee71378858c127005ad2b",
     "source": "Semantic Scholar",
     "title": "Large Model in Low-Altitude Economy: Applications and Challenges",
@@ -502959,6 +503839,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"large multimodal model\" \"remote sensing\""
+  },
+  {
+    "id": "ab8046c788e987a029df0ea03b9a068c30eed112",
+    "source": "Semantic Scholar",
+    "title": "Large Language Model-Guided Structural Alignment Domain Adaptation for Open-Set Remote Sensing Scene Classification",
+    "authors": [
+      "Yang Zhao",
+      "Ge-Fei Zhang",
+      "Jia-Qi Liang",
+      "Han-Cheng Ma",
+      "Li-Biao Guo",
+      "Yi-Fan Dong",
+      "Ping-Ping Huang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/ab8046c788e987a029df0ea03b9a068c30eed112",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx8/4609443/11278119/11636211.pdf?arnumber=11636211",
+    "doi": "10.1109/JSTARS.2026.3719314",
+    "abstract": "For open-set domain adaptation (OSDA) in remote sensing scene classification, it is essential to establish precise semantic boundaries for different scenes. Existing vision–language models usually achieve OSDA with fixed templates based on category labels. However, such templates lead to coarse category representations, which make it difficult to describe the diverse scene information within the same category and cause confusion among similar scenes. Furthermore, the fragmented and interleaved background increases scene complexity and interferes with interdomain category knowledge transfer. Inspired by the above-mentioned issues, this article proposes a novel large language model-guided structural alignment (LLMSA) method. Specifically, an LLM-driven semantic generation module is introduced to establish diverse and scalable fine-grained attribute descriptions, which effectively handles the intraclass diversity of scenes by leveraging comprehensive representation capability of LLMs. Under the guidance of scalable attributes, the structural alignment module is employed to mine the relative relationship of structural elements, which alleviates the interference from complex backgrounds and effectively suppresses negative knowledge transfer. Experiments on six cross-domain scenarios with three widely used public datasets demonstrate that LLMSA delineates the semantic boundaries clearly and achieves a favorable balance between classification accuracy on known category and unknown category recognition.",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"large vision model\" \"remote sensing\""
   },
   {
     "id": "a4d5977b6dd4b8162f56028085e09649b141397b",
@@ -503362,6 +504271,37 @@
     "query": "\"Earth observation foundation model\""
   },
   {
+    "id": "3216ed88af0277fc49997b58ab8fcf87bc0cf920",
+    "source": "Semantic Scholar",
+    "title": "HiSem: Hierarchical Semantic Disentangling for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Man Wang",
+      "Chen-Yang Liu",
+      "Wenjun Li",
+      "Feng Ni",
+      "Bing Jia",
+      "Baoqi Huang",
+      "Riting Xia",
+      "Zhenwei Shi"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/3216ed88af0277fc49997b58ab8fcf87bc0cf920",
+    "pdf_url": "https://arxiv.org/pdf/2605.15024",
+    "doi": "10.1109/TGRS.2026.3705251",
+    "abstract": "Remote sensing image change captioning (RSICC) aims to achieve high-level semantic understanding of genuine changes occurring between bitemporal images. Despite notable progress, existing methods are fundamentally limited by a shared modeling assumption: changed and unchanged image pairs, which have intrinsically different semantic granularities, are processed under a unified modeling strategy. This modeling inconsistency leads to semantic entanglement between coarse-grained change existence judgment and fine-grained semantic understanding. To address the above limitation, we propose a novel hierarchical semantic disentanglement network (HiSem) that explicitly disentangles semantic representations of different granularities. Specifically, we first introduce the bidirectional differential attention modulation (BDAM) module that leverages discrepancy-aware attention to enhance cross-temporal interactions, thereby amplifying true change signals while suppressing irrelevant variations. Building upon this, we design a hierarchical adaptive semantic disentanglement (HASD) module that performs adaptive routing at two hierarchical levels: a coarse-grained image-level routing mechanism distinguishes changed and unchanged image pairs, while a fine-grained token-level mixture-of-experts (MoE) block models diverse and heterogeneous change semantics for changed samples. Extensive experiments on two benchmark datasets demonstrate that HiSem outperforms previous methods, achieving a significant improvement of +7.52% BLEU-4 on the WHU-CDC dataset. More importantly, our approach provides a structured perspective for RSICC by explicitly aligning model design with the intrinsic semantic heterogeneity of bitemporal scenes. The code will be available at: https://github.com/Man-Wang-star/HiSem",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "0c2a0e097aa62104218a1420d84958af7a144c30",
     "source": "Semantic Scholar",
     "title": "Heterogeneous Optical–SAR Representation Learning via Asymmetric Masking and Mutual Reconstruction",
@@ -503470,6 +504410,32 @@
     ],
     "category": "Downstream Task",
     "query": "\"remote sensing\" visual question answering"
+  },
+  {
+    "id": "4d5ccae1c137257dcf4ee2ca3c90bddbdbf5d421",
+    "source": "Semantic Scholar",
+    "title": "HCDFNet: hybrid cross-attention with dynamic perception-aware fusion for remote sensing change captioning",
+    "authors": [
+      "Lan-Xue Dang",
+      "Deng-Xiang Chen",
+      "Hui-Yu Mu",
+      "Yi Xie"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Journal of Applied Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/4d5ccae1c137257dcf4ee2ca3c90bddbdbf5d421",
+    "pdf_url": "",
+    "doi": "10.1117/1.JRS.20.018502",
+    "abstract": "Abstract. Remote Sensing Image Change Captioning (RSICC) generates descriptive sentences for content differences in bitemporal remote sensing images. However, current methods have some weaknesses in dynamic spatial hierarchy modeling. To address limited multi-scale fusion and weak local-global interaction, we propose a Hybrid Cross-Attention Dynamic Fusion Network (HCDFNet), which leverages hybrid attention-guided feature interaction to enhance the representation and semantic coherence of change regions. First, ResNet101 was used to extract features from bi-temporal images, whereas a differential encoder selectively captured critical change information between temporal features; second, a stacked hybrid cross-attention transformer architecture was constructed. Through a dual-branch collaborative mechanism combining global contextual modeling and local detail refinement, this synergistic processing strategy not only improves the semantic coherence of remote sensing image change interpretation but also significantly enhances boundary delineation accuracy in complex scenarios; then, the dynamic perception-aware fusion module was designed, which implemented cross-scale information integration via feature splicing and attention-based weighting, thereby significantly improving expressive accuracy and contextual comprehension of change regions. Through extensive experiments conducted on the LEVIR-CC dataset, HCDFNet demonstrated superior performance over state-of-the-art methods in terms of computational efficiency and the comprehensive evaluation metric Sm*, achieving an improvement of 2.23 over the baseline in the Sm*. We will make our codebase publicly available to facilitate future research at https://github.com/chendengxiang/HCDFNet",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "258156c4ac0bc9010a2aa5ca31e07b67619b9e55",
@@ -504051,6 +505017,33 @@
     "query": "\"Earth observation foundation model\""
   },
   {
+    "id": "ad67522f1e61505bd90939f946d1e15b82d2ed95",
+    "source": "Semantic Scholar",
+    "title": "Frequency-Spatial Semantic Decoupling for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Chaoyong Peng",
+      "Fan Wu",
+      "Wen-Wei Song",
+      "Zhi-Xue Wang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/ad67522f1e61505bd90939f946d1e15b82d2ed95",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx8/4609443/11278119/11491848.pdf?arnumber=11491848",
+    "doi": "10.1109/JSTARS.2026.3686499",
+    "abstract": "This article proposes a frequency-spatial semantic decoupling network (D3-Net: dual-domain semantic decoupling) for remote sensing image change captioning, aiming to effectively model semantic differences between bitemporal images through explicit frequency-spatial feature decoupling. Specifically, D3-Net decomposes image representations into the frequency and spatial domains to enhance change-aware feature learning. A frequency domain processing module transforms features into the Fourier domain to capture global structural variations and large-scale change semantics, whereas a spatial domain processing module equipped with dense residual convolutions focuses on local structural details and fine-grained textures. The complementary representations from both domains are further refined via a cross-attention–based difference modeling mechanism. In addition, a multiscale dual-domain fusion module integrates multiscale change features while suppressing irrelevant visual disturbances, thereby strengthening semantic consistency in change description generation. Extensive experiments conducted on the LEVIR-CC and Dubai-CC datasets demonstrate that D3-Net achieves state-of-the-art performance. On the LEVIR-CC dataset, the proposed model achieves 65.68% in BLEU-4, 40.74% in METEOR, 75.82% in ROUGE-L, and 140.52% in CIDEr, yielding improvements of +3.96% in CIDEr and +1.45% in S*m over the leading competitive method. Furthermore, visualization analysis indicates that D3-Net accurately captures genuine change regions while effectively suppressing pseudochanges, maintaining high descriptive accuracy even under complex environmental conditions.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Urban",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "fee488d4114ebba6f2d45f1efb88f5cbf18b046b",
     "source": "Semantic Scholar",
     "title": "Foundation Model–Driven Semantic Change Detection in Remote Sensing Imagery",
@@ -504445,6 +505438,31 @@
     "query": "\"foundation model\" \"remote sensing\""
   },
   {
+    "id": "a7559ccb65adb6d6295e967269821ca7b92b5801",
+    "source": "Semantic Scholar",
+    "title": "Exploring Difference Semantic Prior Guidance for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Yun-Peng Li",
+      "Xiang-Rong Zhang",
+      "Guan-Chun Wang",
+      "Tian-Yang Zhang"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/a7559ccb65adb6d6295e967269821ca7b92b5801",
+    "pdf_url": "https://www.mdpi.com/2072-4292/18/2/232/pdf?version=1768124708",
+    "doi": "10.3390/rs18020232",
+    "abstract": "Understanding complex change scenes is a crucial challenge in remote sensing field. Remote sensing image change captioning (RSICC) task has emerged as a promising approach to translate appeared changes between bi-temporal remote sensing images into textual descriptions, enabling users to make accurate decisions. Current RSICC methods frequently encounter difficulties in consistency for contextual awareness and semantic prior guidance. Therefore, this study explores difference semantic prior guidance network to reason context-rich sentence for capturing appeared vision changes. Specifically, the context-aware difference module is introduced to guarantee the consistency of unchanged/changed context features, strengthening multi-level changed information to improve the ability of semantic change feature representation. Moreover, to effectively mine higher-level cognition ability to reason salient/weak changes, we employ difference comprehending with shallow change information to realize semantic change knowledge learning. In addition, the designed parallel cross refined attention in Transformer decoder can balance vision difference and semantic knowledge for implicit knowledge distilling, enabling fine-grained perception changes of semantic details and reducing pseudochanges. Compared with advanced algorithms on the LEVIR-CC and Dubai-CC datasets, experimental results validate the outstanding performance of the designed model in RSICC tasks. Notably, on the LEVIR-CC dataset, it reaches a CIDEr score of 143.34%, representing a 3.11% improvement over the most competitive SAT-cap.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "3a9a40b919e215742c21633a4a8df99b592cd70d",
     "source": "Semantic Scholar",
     "title": "Enhancing anomaly detection in satellite imagery using self-supervised learning techniques",
@@ -504582,6 +505600,61 @@
     ],
     "category": "Foundation Model",
     "query": "\"Earth observation foundation model\""
+  },
+  {
+    "id": "f5fde41b0c4f3d106ce72b601235c2f2efe157ef",
+    "source": "Semantic Scholar",
+    "title": "DualFocus-CapNet: A Dual-Stream Network for Real Change and Interscale Relationship-Aware Change Captioning in Remote Sensing Images",
+    "authors": [
+      "Xian-Qi Meng",
+      "Yue-Feng Zhao",
+      "Kaifa Cao",
+      "Qi-Fei Wang",
+      "Jun-Jie Wang",
+      "Nan-Nan Hu"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/f5fde41b0c4f3d106ce72b601235c2f2efe157ef",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx8/4609443/11278119/11297771.pdf?arnumber=11297771",
+    "doi": "10.1109/JSTARS.2025.3642993",
+    "abstract": "Remote sensing image change captioning (RSICC) aims to generate textual descriptions of changes between bitemporal images. However, accurately describing fine-grained changes while capturing interscale relationships as well as distinguishing real changes from spurious changes (e.g., illumination, seasonal variations) are still major challenges for current methods. To address these issues, we propose DualFocus-CapNet, a novel model tailored for RSICC. DualFocus-CapNet employs a dual-stream architecture, where each stream is dedicated to processing a distinct pair of bitemporal features. Crucially, we introduce a scale-wise progressive convolution (ScalePro Conv) that employs a progressive scale-specific approach to decompose remote sensing features into pixel-level variations, regional continuities, and linear structures. Unlike conventional parallel multiscale processing methods, ScalePro Conv adopts a serial progressive structure to establish interscale relationships, thereby avoiding the fragmentation of feature information. Then, the bi-directional difference guided transformer (BDiGTrans) is proposed to eliminate interference from spurious changes by dynamically masking invariant regions and extracting bidirectional differential features. Furthermore, the cross-temporal adaptive fusion module (CTAF) is introduced to dynamically balance bitemporal features using learnable gating to enhance change discrimination and robust caption generation. Comprehensive experiments on the benchmark datasets LEVIR-CC and WHU-CDC show that our DualFocus-CapNet surpasses state-of-the-art change captioning methods in various evaluation metrics.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
+    "id": "b9feaa4aedf77176f48c9c07a3b45c8938212780",
+    "source": "Semantic Scholar",
+    "title": "Dual-Prompt-Aware Cross-Modal Semantic Interaction and Fusion Network for Remote Sensing Image Captioning",
+    "authors": [
+      "Lan-Xiao Wang",
+      "Heqian Qiu",
+      "Min-Jian Zhang",
+      "Fan-Man Meng",
+      "Qing-Bo Wu",
+      "Hong-Liang Li"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/b9feaa4aedf77176f48c9c07a3b45c8938212780",
+    "pdf_url": "",
+    "doi": "10.1109/TGRS.2025.3648057",
+    "abstract": "Recently, remote sensing image captioning (RSIC) has become an emerging research hot spot that requires models to understand and describe remote sensing images (RSIs). However, the huge modal gap between vision and text makes it difficult to achieve accurate cross-modal transformation for RSIC. Existing methods usually directly transform the vision modal into the text modal based on the multitask learning strategy or visual attention mechanism, which do not make full use of existing prior information to build explicit cross-modal knowledge for vision and text transformation. Considering to utilize the ability of cross-modal alignment in the vision-language model (VLM), we propose a novel dual-prompt-aware cross-modal semantic interaction and fusion network for RSIC. It can explicitly dig out potential entity concepts and predict scene class in the images. And it further builds dual prompts to achieve cross-modal interaction and fusion, which can build a cross-modal common semantic space to provide prior information for caption generation. Specifically, we first introduce an entity-concept exporter (ECE) to obtain explicit entity concepts in the image based on presetting entity space. Next, we design a multiscale scene predictor (MSP) to obtain fine-grained visual semantic features and scene class. Then, we propose a prompt-aware cross-modal interaction (PCI) module to build a cross-modal common semantic space as an intermediate connection for caption generation. Finally, we further design a prompt-aware attention fusion module for the transformer decoder, which can utilize cross-modal prompt features to generate accurate captions. We conduct extensive experiments on three challenging datasets, including UCM-Captions, RSICD, and NWPU-Captions, and our method achieves state-of-the-art (SoTA) performance. In the typical RSIC dataset, RSICD, our method achieves 3.3% and 20.0% improvement in BLEU@4 and CIDEr, respectively, which shows the effectiveness of our method.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "69e10daa001deb369defd6e5d42df47dfd2d548a",
@@ -504758,6 +505831,30 @@
     "query": "\"vision-language\" geospatial"
   },
   {
+    "id": "2d6f6bd6ddb34d20068151d9426d424c31d8e8bf",
+    "source": "Semantic Scholar",
+    "title": "Describing Land Cover Changes via Multi-Temporal Remote Sensing Image Captioning Using LLM, ViT, and LoRA",
+    "authors": [
+      "Javier Lamar León",
+      "V. Nogueira",
+      "Pedro A. Salgueiro",
+      "P. Quaresma"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/2d6f6bd6ddb34d20068151d9426d424c31d8e8bf",
+    "pdf_url": "https://www.mdpi.com/2072-4292/18/1/166/pdf",
+    "doi": "10.3390/rs18010166",
+    "abstract": "Describing land cover changes from multi-temporal remote sensing imagery requires capturing both visual transformations and their semantic meaning in natural language. Existing methods often struggle to balance visual accuracy with descriptive coherence. We propose MVLT-LoRA-CC (Multi-modal Vision Language Transformer with Low-Rank Adaptation for Change Captioning), a framework that integrates a Vision Transformer (ViT), a Large Language Model (LLM), and Low-Rank Adaptation (LoRA) for efficient multi-modal learning. The model processes paired temporal images through patch embeddings and transformer blocks, aligning visual and textual representations via a multi-modal adapter. To improve efficiency and avoid unnecessary parameter growth, LoRA modules are selectively inserted only into the attention projection layers and cross-modal adapter blocks rather than being uniformly applied to all linear layers. This targeted design preserves general linguistic knowledge while enabling effective adaptation to remote sensing change description. To assess performance, we introduce the Complementary Consistency Score (CCS) framework, which evaluates both descriptive fidelity for change instances and classification accuracy for no change cases. Experiments on the LEVIR-CC test set demonstrate that MVLT-LoRA-CC generates semantically accurate captions, surpassing prior methods in both descriptive richness and temporal change recognition. The approach establishes a scalable solution for multi-modal land cover change description in remote sensing applications.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "50707060bbd38c5668def8cd0aaaa2b34ec0cf33",
     "source": "Semantic Scholar",
     "title": "DepthGeoLoc: Learning Structure-Aware Depth Priors for Robust UAV-Satellite Cross-View Geo-Localization",
@@ -504837,6 +505934,72 @@
     "query": "\"earth observation\" \"representation learning\""
   },
   {
+    "id": "d9981c2c68c5bf789c2b0edba06d0338d854daf8",
+    "source": "Semantic Scholar",
+    "title": "DVGBench: Implicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models",
+    "authors": [
+      "Yue Zhou",
+      "Jue Chen",
+      "Zilun Zhang",
+      "P. Huang",
+      "Ran Ding",
+      "Zhen-Tao Zou",
+      "Peng-Fei Gao",
+      "Yuchen Wei",
+      "Ke Li",
+      "Xue Yang",
+      "Xue Jiang",
+      "Hong-Xin Yang",
+      "Jonathan Li"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Isprs Journal of Photogrammetry and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/d9981c2c68c5bf789c2b0edba06d0338d854daf8",
+    "pdf_url": "https://arxiv.org/pdf/2601.00998",
+    "doi": "10.1016/j.isprsjprs.2026.01.005",
+    "abstract": "Remote sensing (RS) large vision-language models (LVLMs) have shown strong promise across visual grounding (VG) tasks. However, existing RS VG datasets predominantly rely on explicit referring expressions-such as relative position, relative size, and color cues-thereby constraining performance on implicit VG tasks that require scenario-specific domain knowledge. This article introduces DVGBench, a high-quality implicit VG benchmark for drones, covering six major application scenarios: traffic, disaster, security, sport, social activity, and productive activity. Each object provides both explicit and implicit queries. Based on the dataset, we design DroneVG-R1, an LVLM that integrates the novel Implicit-to-Explicit Chain-of-Thought (I2E-CoT) within a reinforcement learning paradigm. This enables the model to take advantage of scene-specific expertise, converting implicit references into explicit ones and thus reducing grounding difficulty. Finally, an evaluation of mainstream models on both explicit and implicit VG tasks reveals substantial limitations in their reasoning capabilities. These findings provide actionable insights for advancing the reasoning capacity of LVLMs for drone-based agents. The code and datasets will be released at https://github.com/zytx121/DVGBench",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Urban",
+      "Disaster",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"large vision model\" \"remote sensing\""
+  },
+  {
+    "id": "2465152f03bdaceff068a96fe4c5ff433058ca5b",
+    "source": "Semantic Scholar",
+    "title": "DPPF: Dual-Path Prefusion With Semantic-Guided Encoding for Remote Sensing Image Captioning",
+    "authors": [
+      "Chang-Zhi Wang",
+      "Guowei Zheng",
+      "Ren-Yu Zhang",
+      "Yu-Han Zhu",
+      "Feng-Jun Zhou",
+      "Xing Liu"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/2465152f03bdaceff068a96fe4c5ff433058ca5b",
+    "pdf_url": "https://doi.org/10.1109/jstars.2026.3682864",
+    "doi": "10.1109/JSTARS.2026.3682864",
+    "abstract": "Generating accurate and contextually coherent descriptions in remote sensing image captioning (RSIC) remains a formidable challenge, owing to the complex spatial structures of aerial and satellite imagery, as well as the requirement for high-level semantic interpretation. Conventional RSIC models predominantly rely on visual features alone, thereby overlooking rich linguistic priors that could significantly improve narrative consistency and scene understanding. To address this, we propose Dual-Path Prefusion (DPPF) with Semantic-Guided Encoding, a novel framework that integrates visual and semantic modalities at an early stage to leverage their complementary strengths. Specifically, we first employ the CLIP vision encoder to extract fine-grained patch-level visual features, which are fed as key–value pairs into the cross-attention layers of a transformer decoder, offering precise spatial grounding for word-level generation. Parallelly, we generate a scene-level caption using a pre-trained large language model and encode it into a global semantic vector via the CLIP text encoder. Crucially, we further introduce a prefusion mechanism that concatenates this semantic vector with word embeddings to construct the input sequence for the decoder’s masked self-attention, thereby allowing the language model to generate captions conditioned on holistic scene semantics from the outset. By separating visual and semantic encoding while injecting semantic context early, our method achieves balanced and effective multimodal interaction. Comprehensive experiments on three benchmark RSIC datasets show that DPPF achieves competitive performance compared to current state-of-the-art approaches, demonstrating the advantages of semantic-guided prefusion for RSIC.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Geospatial AI",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
+  },
+  {
     "id": "74fd7ca1a38c6b9cb242062d5d3366a71368eca3",
     "source": "Semantic Scholar",
     "title": "DINOv3-Powered Multi-Task Foundation Model for Quantitative Remote Sensing Estimation (Student Abstract)",
@@ -504863,6 +506026,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"self-supervised\" \"remote sensing\" \"foundation model\""
+  },
+  {
+    "id": "ae1f9a17b7c28b65086db5dfaa7070024b7e7fef",
+    "source": "Semantic Scholar",
+    "title": "DFM: Difference Feature Modeling with Text-Guided Gated Contrastive Loss for Remote Sensing Image Change Captioning",
+    "authors": [
+      "Ye-Lin Wang",
+      "Zi-Jia Song",
+      "Chuan-Guang Yang",
+      "Miao-Yu Wang",
+      "Zhu-Lin An",
+      "Li-Bo Huang",
+      "Yong-Jun Xu"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE International Conference on Multimedia and Expo",
+    "url": "https://www.semanticscholar.org/paper/ae1f9a17b7c28b65086db5dfaa7070024b7e7fef",
+    "pdf_url": "https://arxiv.org/pdf/2606.27410",
+    "doi": "10.1109/ICME66108.2026.11791570",
+    "abstract": "The primary goal of Remote Sensing Image Change Captioning (RSICC) is to automatically generate descriptions of changes between remote sensing images captured at different time points. Existing models still rely on a single autoregressive generation paradigm, which tends to prioritize learning easily generated vocabulary over capturing discriminative differences between images. To address this, we reframe the training paradigm and propose a novel Difference Feature Modeling (DFM) framework. Specifically, we introduce a Text-guided Gated Contrastive Loss (TGCL) to guide the vision encoder to extract critical features from a text-modal perspective. Additionally, we incorporate a pre-trained Change Detection model to transfer stable change detection knowledge. In order to further enhance the representation, we design a Joint Feature Modeling (JFM) module to achieve the fusion of multi-scale difference representations, thereby capturing comprehensive spatiotemporal variations between multi-temporal images. Extensive experiments on multiple datasets demonstrate the effectiveness of our approach.",
+    "topics": [
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "8b99fc185e4b6448a567778a5d69efd3c8eca9e4",
@@ -504952,6 +506144,30 @@
     ],
     "category": "Foundation Model",
     "query": "\"remote sensing\" \"self-supervised learning\""
+  },
+  {
+    "id": "eb53ddab306e91c2ed40f819f3b5649620b6d0dc",
+    "source": "Semantic Scholar",
+    "title": "DAGeo: Unified ground-to-aerial object geo-localization with satellite and drone references",
+    "authors": [
+      "Xing-Tao Ling",
+      "Ying-Chen Tan",
+      "Shu-Han Hu",
+      "Ying-Ying Zhu"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Knowledge-Based Systems",
+    "url": "https://www.semanticscholar.org/paper/eb53ddab306e91c2ed40f819f3b5649620b6d0dc",
+    "pdf_url": "",
+    "doi": "10.1016/j.knosys.2026.117522",
+    "abstract": "",
+    "topics": [
+      "Geo-localization",
+      "Remote Sensing"
+    ],
+    "category": "Downstream Task",
+    "query": "\"geo-localization\" satellite"
   },
   {
     "id": "1fbb558b09554e4a9a63df15e699513f87f1a074",
@@ -505658,35 +506874,6 @@
     "query": "\"remote sensing\" visual question answering"
   },
   {
-    "id": "cdaa316c22b0af1e9454791c57d37cc8ed19af35",
-    "source": "Semantic Scholar",
-    "title": "A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures",
-    "authors": [
-      "Timothy Agboada",
-      "Shikha V. Chandel",
-      "Yadav Raj Ghimire",
-      "L. Hashemi-Beni"
-    ],
-    "published": "2026-01-01",
-    "updated": "",
-    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
-    "url": "https://www.semanticscholar.org/paper/cdaa316c22b0af1e9454791c57d37cc8ed19af35",
-    "pdf_url": "https://arxiv.org/pdf/2606.19277",
-    "doi": "10.1109/IGARSS60577.2026.11730619",
-    "abstract": "Visual Question Answering (VQA) in the Remote Sensing (RS) domain presents unique challenges due to the high resolution, multi-scale object distribution, and semantic complexity of aerial imagery. While general-domain Foundation Models have achieved remarkable success, their direct application to RS-VQA is hindered by massive domain shifts and the computationally prohibitive nature of full fine-tuning. This study presents a comparative analysis of RSAdapter, a Parameter-Efficient Fine-Tuning (PEFT) strategy, applied across three distinct Vision-Language Model (VLM) architectures: the Dual-Encoder CLIP, the Encoder-Decoder BLIP, and the Hybrid FLAVA. We introduce a unified \"architectural surgery\" pipeline that injects lightweight bottleneck adapters into the attention and MLP layers of frozen backbones, enabling rapid adaptation with less than 5% of trainable parameters. Experimental results on the high-resolution RSVQAx dataset demonstrate that while all adapted models achieve convergence, the Hybrid FLAVA architecture offers a superior balance of multimodal reasoning and retrieval capabilities compared to its unimodal counterparts. Our findings establish a new baseline for resource-efficient VQA in disaster assessment and urban monitoring.",
-    "topics": [
-      "Foundation Models",
-      "Vision-Language",
-      "Retrieval",
-      "Remote Sensing",
-      "Urban",
-      "Disaster",
-      "Data"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" visual question answering"
-  },
-  {
     "id": "8101765c78c35a4823ef94d857350b1ab12b9ddf",
     "source": "Semantic Scholar",
     "title": "A Systematic Study on Pretraining Strategies for Low-Label Remote Sensing Image Semantic Segmentation",
@@ -505714,6 +506901,33 @@
     ],
     "category": "Foundation Model",
     "query": "\"self-supervised\" \"remote sensing\" \"foundation model\""
+  },
+  {
+    "id": "8dc03d83fc598870dcd85758a7fc00b6391ab0b3",
+    "source": "Semantic Scholar",
+    "title": "A Size-Aware Graph Embedding Approach to Remote Sensing Image Captioning With Object Relative Size Information",
+    "authors": [
+      "Zihao Ni",
+      "Ying-Hao Xu",
+      "Wei-Bo Zhang",
+      "Z. Zong",
+      "Peng Ren"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/8dc03d83fc598870dcd85758a7fc00b6391ab0b3",
+    "pdf_url": "",
+    "doi": "10.1109/TGRS.2026.3650788",
+    "abstract": "Remote sensing image captioning is the task of automatically generating descriptive texts for remotely sensed scenes and objects. A common shortcoming of existing methods is the inadequate consideration of object size, which often leads to captions that either omit size information or provide imprecise size descriptions. To overcome this deficiency, we develop a novel framework composed of three modules: 1) an object confirmation and relative size estimation module; 2) a graph construction and graph convolution module; and 3) a caption generation module. Our framework comprehensively characterizes object size to generate more quantitatively informative captions. Furthermore, we introduce a new evaluation metric, SizeNum-Meteor, designed to explicitly evaluate the correctness of object count and relative size information in generated captions. This provides a more comprehensive assessment, as standard metrics typically neglect the evaluation of object size. In addition, we construct extended benchmarks by enriching existing datasets with explicit annotations of object count and relative size. Extensive experiments on three existing benchmark datasets (i.e., UC Merced (UCM), Sydney, and remote sensing image captioning dataset (RSICD)] and the benchmarks we construct (i.e., UCM-N-S, Sydney-N-S, and RSICD-N-S) demonstrate that our framework achieves superior performance on both standard metrics and the proposed SizeNum-Meteor.",
+    "topics": [
+      "Vision-Language",
+      "Remote Sensing",
+      "Data",
+      "Benchmark"
+    ],
+    "category": "Benchmark",
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "f04905964fb9ceeeb8163521e8778665e62e464b",
@@ -505939,6 +507153,35 @@
     ],
     "category": "Foundation Model",
     "query": "\"earth observation\" \"self-supervised learning\""
+  },
+  {
+    "id": "72ecd63468259822223ca323629b7413380f3f06",
+    "source": "Semantic Scholar",
+    "title": "A Domain-Specific Memory Bank-Enhanced Framework for Remote Sensing Image Captioning",
+    "authors": [
+      "Dong-Dong Bu",
+      "Lei Liu",
+      "Zhu-Li Xie",
+      "Gang Wan"
+    ],
+    "published": "2026-01-01",
+    "updated": "",
+    "venue": "Remote Sensing",
+    "url": "https://www.semanticscholar.org/paper/72ecd63468259822223ca323629b7413380f3f06",
+    "pdf_url": "https://www.mdpi.com/2072-4292/18/21/3792/pdf",
+    "doi": "10.3390/rs18213792",
+    "abstract": "Remote sensing image captioning enables automated interpretation of remote sensing data for applications such as environmental monitoring and urban planning. However, general-purpose multimodal models exhibit suboptimal adaptability on remote sensing imagery due to domain discrepancies in data distribution, resolution, and rotation invariance. We propose a domain-specific memory bank-enhanced framework for remote sensing image caption, built upon the lightweight EVCap architecture with three core innovations: (1) a remote sensing-specific visual memory bank providing domain-representative visual–semantic alignment; (2) a staged transfer training strategy that leverages pretrained knowledge while mitigating overfitting from limited remote sensing data; and (3) a K-means clustering-based small-sample memory bank that preserves performance while reducing memory footprint for resource-constrained deployment. Extensive experiments on the NWPU, RSICD, and Sydney datasets demonstrate substantial improvements over baselines. On the test sets, the domain-specific memory bank (R1) improves CIDEr by 1.87% on RSICD (0.3255 to 0.3316), and the clustering-based variant (R4) by 11.7% on Sydney (0.1422 to 0.1589) using only 39% of the full bank, despite decreases on NWPU and RSICD, with about 3.97 million trainable parameters.",
+    "topics": [
+      "Foundation Models",
+      "Vision-Language",
+      "Segmentation",
+      "Remote Sensing",
+      "Urban",
+      "Ecology",
+      "Data"
+    ],
+    "category": "Foundation Model",
+    "query": "\"remote sensing\" captioning"
   },
   {
     "id": "2512.24591v1",
@@ -523048,32 +524291,6 @@
     "query": "\"remote sensing foundation model\""
   },
   {
-    "id": "f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
-    "source": "Semantic Scholar",
-    "title": "Redundancy-Aware Pretraining of Vision-Language Foundation Models in Remote Sensing",
-    "authors": [
-      "Mathis Jürgen Adler",
-      "Leonard W. Hackel",
-      "Gencer Sumbul",
-      "B. Demir"
-    ],
-    "published": "2025-01-01",
-    "updated": "",
-    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
-    "url": "https://www.semanticscholar.org/paper/f1f065489d2fe9e53f096a50b3c485fd5e9f9bbf",
-    "pdf_url": "https://arxiv.org/pdf/2505.11121",
-    "doi": "10.1109/IGARSS55030.2025.11243285",
-    "abstract": "The development of foundation models through pre-training of vision-language models (VLMs) has recently attracted great attention in remote sensing (RS). VLM pretraining aims to learn image and language alignments from a large number of image-text pairs. Each pretraining image is often associated with multiple captions with redundant information due to repeated or semantically similar phrases that result in increased pretraining and inference time of VLMs. To overcome this, we introduce a weighted feature aggregation (WFA) strategy for VLM pretraining in RS. Our strategy aims to extract and exploit complementary information from multiple captions per image, while reducing redundancies through feature aggregation with importance weighting. To calculate adaptive importance weights for different captions of each image, we propose two different techniques: i) non-parametric uniqueness; and ii) learning-based attention. In the first technique, importance weights are calculated based on the bilingual evaluation understudy (BLEU)-scores of the captions to emphasize unique sentences while removing the influence of repetitive sentences. In the second technique, importance weights are learned through an attention mechanism instead of relying on hand-crafted features. The effectiveness of the proposed WFA strategy with the two techniques is analyzed in terms of downstream performance on text-to-image retrieval in RS. Experimental results show that the proposed strategy enables efficient and effective pretraining of VLMs in RS. Based on the experimental analysis, we derive guidelines for the proper selection of techniques, considering downstream task requirements and resource constraints. The code of this work is publicly available at https://git.tu-berlin.de/rsim/redundacy-aware-rs-vlm.",
-    "topics": [
-      "Foundation Models",
-      "Vision-Language",
-      "Retrieval",
-      "Remote Sensing"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" pretraining"
-  },
-  {
     "id": "3ed5b5b367e8ac68c142f87b58e29a6aeb98086f",
     "source": "Semantic Scholar",
     "title": "Recurrent Semantic Change Detection in VHR Remote Sensing Images Using Visual Foundation Models",
@@ -527009,34 +528226,6 @@
       "Retrieval",
       "Geospatial AI",
       "Urban"
-    ],
-    "category": "Foundation Model",
-    "query": "\"vision-language\" geospatial"
-  },
-  {
-    "id": "015998f1dc216d1e9e950ea707093aac850cd273",
-    "source": "Semantic Scholar",
-    "title": "Geo3DVQA: Evaluating Vision-Language Models for 3D Geospatial Reasoning from Aerial Imagery",
-    "authors": [
-      "Mai Tsujimoto",
-      "Jun-Jue Wang",
-      "Weihao Xuan",
-      "Naoto Yokoya"
-    ],
-    "published": "2025-01-01",
-    "updated": "",
-    "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
-    "url": "https://www.semanticscholar.org/paper/015998f1dc216d1e9e950ea707093aac850cd273",
-    "pdf_url": "https://arxiv.org/pdf/2512.07276",
-    "doi": "10.1109/WACV61042.2026.00485",
-    "abstract": "Three-dimensional geospatial analysis is critical to applications in urban planning, climate adaptation, and environmental assessment. Current methodologies depend on costly, specialized sensors (e.g., LiDAR and multispectral), which restrict global accessibility. Existing sensor-based and rule-driven methods further struggle with tasks requiring the integration of multiple 3D cues, handling diverse queries, and providing interpretable reasoning. We hereby present Geo3DVQA, a comprehensive benchmark for evaluating vision-language models (VLMs) in height-aware, 3D geospatial reasoning using RGB-only remote sensing imagery. Unlike conventional sensor-based frameworks, Geo3DVQA emphasizes realistic scenarios that integrate elevation, sky view factors, and land cover patterns. The benchmark encompasses 110k curated question–answer pairs spanning 16 task categories across three complexity levels: single-feature inference, multi-feature reasoning, and application-level spatial analysis. The evaluation of ten state-of-the-art VLMs highlights the difficulty of RGB-to-3D reasoning. GPT-4o and Gemini-2.5-Flash achieved only 28.6% and 33.0% accuracy respectively, while domain-specific fine-tuning of Qwen2.5-VL-7B achieved 49.6% (+24.8 points). These results reveal both the limitations of current VLMs and the effectiveness of domain adaptation. Geo3DVQA introduces a new frontier of challenges for scalable, accessible, and holistic 3D geospatial analysis. The dataset and code will be released upon publication at https://github.com/mm1129/Geo3DVQA.",
-    "topics": [
-      "Vision-Language",
-      "Remote Sensing",
-      "Geospatial AI",
-      "Urban",
-      "Data",
-      "Benchmark"
     ],
     "category": "Foundation Model",
     "query": "\"vision-language\" geospatial"
@@ -549056,35 +550245,6 @@
     ],
     "category": "Foundation Model",
     "query": "\"remote sensing foundation model\""
-  },
-  {
-    "id": "d78e1a7889d05bcb49078fe3bea068280b16a217",
-    "source": "Semantic Scholar",
-    "title": "FireRisk: A Remote Sensing Dataset for Fire Risk Assessment with Benchmarks Using Supervised and Self-supervised Learning",
-    "authors": [
-      "Shu-Chang Shen",
-      "Sachith Seneviratne",
-      "Xinye Wanyan",
-      "M. Kirley"
-    ],
-    "published": "2023-01-01",
-    "updated": "",
-    "venue": "International Conference on Digital Image Computing: Techniques and Applications",
-    "url": "https://www.semanticscholar.org/paper/d78e1a7889d05bcb49078fe3bea068280b16a217",
-    "pdf_url": "https://arxiv.org/pdf/2303.07035",
-    "doi": "10.1109/DICTA60407.2023.00034",
-    "abstract": "In recent decades, wildfires have caused tremendous property losses, fatalities, and extensive damage to forest ecosystems. Inspired by the abundance of publicly available remote sensing projects and the burgeoning development of deep learning in computer vision, our research focuses on assessing fire risk using remote sensing imagery.In this work, we propose a novel remote sensing dataset, FireRisk, consisting of 7 fire risk classes with a total of 91872 labelled images for fire risk assessment. This dataset is labelled with the fire risk classes supplied by the Wildfire Hazard Potential (WHP) raster dataset [9], and remote sensing images are collected using the National Agriculture Imagery Program (NAIP) [27], a high-resolution remote sensing imagery program. On FireRisk, we present benchmark performance for supervised and self-supervised representations, with Masked Autoencoders (MAE) [16] pre-trained on ImageNet1k [8] achieving the highest classification accuracy, 65.29%.This remote sensing dataset, FireRisk, provides a new direction for fire risk assessment, and we make it publicly available on https://github.com/CharmonyShen/FireRisk.",
-    "topics": [
-      "Foundation Models",
-      "Remote Sensing",
-      "Agriculture",
-      "Disaster",
-      "Ecology",
-      "Data",
-      "Benchmark"
-    ],
-    "category": "Foundation Model",
-    "query": "\"remote sensing\" \"self-supervised learning\""
   },
   {
     "id": "8ad7600c2f49291f8c4ed6a5119dd2fea2fc404f",
